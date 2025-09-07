@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Physics C Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Physics C</h2>
+        <p>13 Units</p>
+      </div>
+
+
+   <a href="apphysicscunit1les.html" class="unit-link">Unit 1: Kinematics</a>
+    <a href="apphysicscunit2les.html" class="unit-link">Unit 2: Force and Translational Dynamics</a>
+     <a href="apphysicscunit3les.html" class="unit-link">Unit 3: Work, Energy, and Power</a>
+   <a href="apphysicscunit4les.html" class="unit-link">Unit 4: Linear Momentum</a>
+    <a href="apphysicscunit5les.html" class="unit-link">Unit 5: Torque and Rotational Dynamics</a>
+ <a href="apphysicscunit6les.html" class="unit-link">Unit 6: Energy and Momentum of Rotating Systems</a>
+<a href="apphysicscunit7les.html" class="unit-link">Unit 7: Oscillations</a>
+<a href="apphysicscunit8les.html" class="unit-link">Unit 8: Electric Charges, Fields, and Gauss' Law</a>
+<a href="apphysicscunit9les.html" class="unit-link">Unit 9: Electric Potential</a>
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 10: Conductors and Capacitors</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apphysicscunit10les.html">Lesson</a>
+              <a href="apphysicscunit10.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+          </div>
+<a href="apphysicscunit11les.html" class="unit-link">Unit 11: Electric Circuits</a>
+<a href="apphysicscunit12les.html" class="unit-link">Unit 12: Magnetic Fields and Electromagnetism</a>
+<a href="apphysicscunit13les.html" class="unit-link">Unit 13: Electromagnetic Induction</a>
+  </div>
+    </aside>
+
+<!-------- Notes ----------->
+<div class="quiz">
+  <h1>Unit 10: Conductors and Capacitors</h1>
+  <p>This unit explores the behavior of conductors in electrostatic conditions and introduces the physics of capacitors, which store energy by maintaining a separation of charge. Students learn how conductors respond to electric fields, how electrostatic equilibrium is established, and how capacitance depends on physical properties and configurations. The unit also examines the role of dielectrics, the energy stored in electric fields, and how capacitors behave in series and parallel combinations. Mastery of these topics prepares students to solve advanced circuit problems and analyze energy transformations in electric systems.</p>
+
+<div class='note-section'>
+  <h3><strong>Behavior of Conductors in Electrostatics</strong></h3>
+
+  <h4><strong>Free Movement of Charge in Conductors</strong></h4>
+  <ul class="bullet-list">
+    <li>In electrostatics, a **conductor** is a material that contains free electrons which can move throughout the substance. These mobile charges rearrange themselves in response to any internal electric field until they reach a configuration where the internal field is zero. This movement of charge occurs almost instantaneously on macroscopic timescales.</li>
+
+    <li>As a result, **the electric field inside a conductor in electrostatic equilibrium is always zero**. If any field remained, the free charges would continue to move, contradicting the assumption that the system is at rest. This is one of the most fundamental ideas in electrostatics and is often tested conceptually.</li>
+
+    <li>Once equilibrium is reached, any **excess charge resides entirely on the surface** of the conductor. Charges distribute themselves in such a way that they cancel the field inside and repel each other as much as possible, often concentrating more at points of higher curvature (like sharp edges or tips).</li>
+  </ul>
+
+  <h4><strong>Field Behavior at the Surface of Conductors</strong></h4>
+  <ul class="bullet-list">
+    <li>The electric field just outside the surface of a conductor in electrostatic equilibrium is always **perpendicular** to the surface. If it had any parallel component, surface charges would feel a force and continue moving, which violates equilibrium.</li>
+
+    <li>The magnitude of the electric field just outside a conductor’s surface is related to the **surface charge density** by the formula:  
+    \[
+    E = \frac{\sigma}{\varepsilon_0}
+    \]  
+    where \( \sigma \) is the charge per unit area and \( \varepsilon_0 \) is the vacuum permittivity constant. This formula is derived from Gauss’s Law using a “pillbox” surface straddling the boundary.</li>
+
+    <li>Understanding surface behavior is key when analyzing shielding, induced charge, and how conductors respond to nearby electric fields. These concepts lay the groundwork for understanding capacitors, especially when the conductors form two oppositely charged plates.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Electrostatic Equilibrium and Induced Charge</strong></h3>
+
+  <h4><strong>What Electrostatic Equilibrium Means</strong></h4>
+  <ul class="bullet-list">
+    <li>A conductor is in **electrostatic equilibrium** when there is no net motion of charge within it. This occurs when the electric field inside the conductor is zero and the charges have reached a stable configuration. At this point, no further redistribution of charge occurs unless an external field or charge is introduced.</li>
+
+    <li>This condition has several consequences: (1) the electric field inside the conductor is zero, (2) all excess charge resides on the outer surface, and (3) the field just outside the conductor is perpendicular to the surface. These rules apply to both isolated conductors and conductors connected to other systems like capacitors or circuits.</li>
+
+    <li>These properties help simplify complex field calculations — for example, we never have to integrate field lines through a conductor when using Gauss’s Law. Instead, we can treat the conductor as a boundary with known field behavior at its surface.</li>
+  </ul>
+
+  <h4><strong>Induced Charge and Grounding</strong></h4>
+  <ul class="bullet-list">
+    <li>When a charged object is brought near a neutral conductor, it causes the charges in the conductor to rearrange without direct contact. This phenomenon is called **induction**. For example, a nearby positive charge attracts free electrons within the conductor toward the near side, creating a negative region close to the source and a positive region on the far side.</li>
+
+    <li>If the conductor is grounded (connected to the Earth), electrons can enter or leave the conductor freely. Grounding allows excess charge to escape, resulting in the conductor acquiring a **net charge** through induction. This is often used in real-world devices like Van de Graaff generators or electrostatic shielding systems.</li>
+
+    <li>Once the external charge is removed or the grounding is disconnected, the induced charge distribution may remain “frozen” in place. The ability to manipulate charge this way without contact is useful for sensitive charge manipulation in physics labs and for understanding capacitor behavior in later topics.</li>
+  </ul>
+
+  <h4><strong>Shielding and Hollow Conductors</strong></h4>
+  <ul class="bullet-list">
+    <li>A hollow conductor (such as a metal shell) can shield its interior from external electric fields. This is because any field trying to penetrate the conductor induces surface charges that rearrange to cancel the field inside. The result is a perfect electrostatic shield known as a **Faraday cage**.</li>
+
+    <li>This shielding effect means that even if there are large external charges or fields, the interior of a closed conductor remains completely field-free. This is why sensitive electronics are often enclosed in conductive boxes and why sitting inside a metal car protects you from lightning.</li>
+
+    <li>AP Physics C may test your understanding of these effects using conceptual setups — for example, asking what happens when a charged rod is brought near a conducting shell, or whether the field inside a cavity is zero. Always use the logic of induced charges and electrostatic equilibrium to analyze these situations.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Capacitance and Definition of a Capacitor</strong></h3>
+
+  <h4><strong>What Is a Capacitor?</strong></h4>
+<img src="https://i.ibb.co/6RSqxfzX/Screen-Shot-2025-08-08-at-5-54-00-PM.png" width="400">
+  <ul class="bullet-list">
+    <li>A **capacitor** is a device designed to store electric charge and energy by maintaining a separation of charge between two conductors. Typically, this involves two parallel plates with equal and opposite charges, separated by an insulating material (or vacuum). When connected to a battery or voltage source, electrons flow from one plate to the other, creating a potential difference between them.</li>
+
+    <li>The key feature of a capacitor is that it allows charges to build up while preventing current from flowing across the gap. As more charge accumulates, the voltage between the plates increases. Capacitors are widely used in circuits to store energy, smooth signals, or control timing, and their behavior is governed by the relationship between charge and voltage.</li>
+
+    <li>Physically, the electric field inside a parallel-plate capacitor is nearly uniform, pointing from the positive to the negative plate. The field stores energy in the space between the plates and exerts a force on any charge placed inside. The uniformity and control of the field make capacitors useful for experimental setups and applications in electronics.</li>
+  </ul>
+
+  <h4><strong>Definition of Capacitance</strong></h4>
+  <ul class="bullet-list">
+    <li>The **capacitance** of a system is a measure of how much charge it can store per unit of electric potential difference. It is defined as:  
+    \[
+    C = \frac{Q}{\Delta V}
+    \]  
+    where \( Q \) is the magnitude of charge on one plate and \( \Delta V \) is the voltage between the plates. Capacitance reflects the ability of a capacitor to store charge for a given applied voltage.</li>
+
+    <li>Capacitance depends only on the **geometry** of the capacitor and the material between the plates — not on how much charge is currently stored. For example, increasing the plate area increases \( C \), while increasing the separation between the plates decreases \( C \), because a larger gap makes it harder to accumulate charge at a given voltage.</li>
+
+    <li>The SI unit of capacitance is the **farad (F)**, where  
+    \[
+    1 \, \text{F} = 1 \, \frac{\text{C}}{\text{V}}
+    \]  
+    In practice, farads are very large units, so most real-world capacitors are measured in microfarads (μF), nanofarads (nF), or picofarads (pF). Capacitors in AP Physics problems usually range from fractions of a microfarad to a few μF.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Parallel-Plate Capacitors</strong></h3>
+
+  <h4><strong>Physical Structure and Setup</strong></h4>
+  <ul class="bullet-list">
+    <li>A **parallel-plate capacitor** consists of two large, flat conducting plates placed a short distance apart, with a uniform insulating material (usually air or vacuum) between them. One plate holds a positive charge \( +Q \) and the other holds an equal and opposite charge \( -Q \), maintained by an external power supply. This setup produces a nearly uniform electric field between the plates.</li>
+
+    <li>The field between the plates can be found using Gauss’s Law. For a uniform surface charge density \( \sigma = Q/A \), the field between the plates is:  
+    \[
+    E = \frac{\sigma}{\varepsilon_0} = \frac{Q}{\varepsilon_0 A}
+    \]  
+    where \( A \) is the area of each plate and \( \varepsilon_0 \) is the vacuum permittivity constant. This result assumes edge effects are negligible — a good approximation when the plates are large compared to their separation.</li>
+
+    <li>The potential difference between the plates is related to the electric field by the equation  
+    \[
+    \Delta V = E \cdot d
+    \]  
+    where \( d \) is the separation between the plates. Because the field is uniform, the voltage increases linearly with distance across the gap, and this relationship is used to derive the formula for capacitance.</li>
+  </ul>
+
+  <h4><strong>Capacitance of a Parallel-Plate Capacitor</strong></h4>
+  <ul class="bullet-list">
+    <li>By combining the equations \( C = \frac{Q}{\Delta V} \), \( E = \frac{Q}{\varepsilon_0 A} \), and \( \Delta V = Ed \), we can derive the capacitance of a parallel-plate capacitor:  
+    \[
+    C = \frac{\varepsilon_0 A}{d}
+    \]  
+    This formula shows that capacitance increases with plate area and decreases with plate separation. It also emphasizes that capacitance is independent of the stored charge or voltage — it depends only on geometry and the space between the plates.</li>
+
+    <li>Physically, increasing the plate area allows more charge to accumulate without increasing the field strength, while decreasing the distance brings opposite charges closer together, making it easier to store more charge for a given voltage. This is why capacitors are often designed with tightly packed, large surface areas inside their compact cases.</li>
+
+    <li>This idealized model of a parallel-plate capacitor serves as the basis for many theoretical problems and lab setups in AP Physics C. It is also the foundation for more advanced topics like dielectrics and energy storage, which are covered later in this unit.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Energy Stored in a Capacitor</strong></h3>
+
+  <h4><strong>Work Done to Store Charge</strong></h4>
+  <ul class="bullet-list">
+    <li>As charge is transferred from one plate to another in a capacitor, work must be done against the electric field that builds up. Each additional unit of charge experiences a growing repulsive force from like charges already on the plate, so it requires more energy to move. The total work done to assemble this charge configuration becomes the energy stored in the capacitor.</li>
+
+    <li>This energy is stored in the **electric field** between the plates. Even though no current flows through the capacitor once it’s charged, the potential energy remains until the capacitor discharges. This ability to store and later release energy makes capacitors essential components in electronic circuits, especially for timing, filtering, and power smoothing.</li>
+
+    <li>The energy is spread throughout the field between the plates, which allows us to define an energy density for the field. Understanding where this energy goes and how it scales with field strength is key to solving energy-based capacitor problems, particularly when dielectrics or partial charging are involved.</li>
+  </ul>
+
+  <h4><strong>Formulas for Energy Stored</strong></h4>
+  <ul class="bullet-list">
+    <li>The energy \( U \) stored in a capacitor can be expressed in three equivalent ways, depending on what quantities are known:
+      \[
+      U = \frac{1}{2} Q \Delta V = \frac{1}{2} C (\Delta V)^2 = \frac{Q^2}{2C}
+      \]
+      These formulas all come from integrating the incremental work done to move charge against the growing electric potential difference.</li>
+
+    <li>Each version of the energy formula is useful in different contexts. For example, \( U = \frac{1}{2} C (\Delta V)^2 \) is best when you know the capacitance and voltage from a circuit, while \( U = \frac{Q^2}{2C} \) is useful when analyzing problems that focus on charge distributions or isolated capacitors.</li>
+
+    <li>In multi-capacitor systems or circuits, energy does not always add up simply due to redistribution of charge during connection. This can lead to conceptual traps in which some energy appears "lost" — in reality, that energy may have been dissipated as heat or radiated during transitions. Students must pay careful attention to conservation principles.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Dielectrics</strong></h3>
+<img src="https://i.ibb.co/9HRdXYz8/Screen-Shot-2025-08-08-at-5-57-26-PM.png" width="300">
+
+  <h4><strong>What Is a Dielectric?</strong></h4>
+  <ul class="bullet-list">
+    <li>A **dielectric** is an insulating material placed between the plates of a capacitor that increases its capacitance. Common dielectric materials include glass, plastic, mica, and ceramic. These materials do not allow free charges to flow but can become polarized in the presence of an electric field, meaning that their internal charges shift slightly to oppose the applied field.</li>
+
+    <li>When a dielectric is inserted between charged plates, the polarized molecules reduce the effective electric field between the plates. This means a smaller field is needed to maintain the same potential difference, allowing the capacitor to store more charge for the same voltage. This effect is quantified by the **dielectric constant** \( \kappa \), a dimensionless number greater than 1 that measures how much the material reduces the field.</li>
+
+    <li>Capacitors with dielectrics can store more energy in the same space, which is critical for designing compact electronic devices. Dielectrics also prevent electrical breakdown by increasing the maximum voltage that a capacitor can withstand before sparking or failure. However, dielectric materials must be carefully chosen to avoid loss, leakage, and long-term degradation.</li>
+  </ul>
+
+  <h4><strong>Effect on Capacitance and Electric Field</strong></h4>
+  <ul class="bullet-list">
+    <li>Inserting a dielectric increases the capacitance of a parallel-plate capacitor by a factor of the dielectric constant \( \kappa \). The new capacitance becomes:  
+    \[
+    C_{\text{new}} = \kappa \cdot \frac{\varepsilon_0 A}{d}
+    \]
+    where \( \kappa \) is always greater than or equal to 1. For example, if \( \kappa = 4 \), the capacitor can store four times as much charge at the same voltage.</li>
+
+    <li>If the capacitor is **connected to a battery**, the voltage \( \Delta V \) remains fixed, so the dielectric allows more charge to be stored: \( Q_{\text{new}} = \kappa Q \). The energy stored increases by a factor of \( \kappa \), since both \( C \) and \( U \) increase while voltage stays the same.</li>
+
+    <li>If the capacitor is **isolated** (battery disconnected), the charge \( Q \) remains fixed, but the dielectric reduces the electric field and voltage across the plates. As a result, the energy stored **decreases**, since  
+    \[
+    U = \frac{Q^2}{2C}
+    \]
+    and \( C \) increases. This subtle distinction is frequently tested in AP problems and requires careful attention to what's held constant.</li>
+  </ul>
+</div>
+
+<div class="notes-section">
+  <h3><strong>Practice Problem 1: Conductors in Electrostatic Equilibrium</strong></h3>
+  <p><strong>Question:</strong> A hollow, uncharged conducting sphere is placed in a uniform external electric field. After equilibrium is reached, what is the electric field inside the cavity?</p>
+
+  <h4><strong>Solution Steps</strong></h4>
+  <ul class="bullet-list">
+    <li>Because the sphere is a conductor, free electrons within the material rearrange in response to the external field until electrostatic equilibrium is established.</li>
+    <li>At equilibrium, the electric field inside the conducting material (and any cavity within it) must be zero. If it weren’t, charges would continue to move.</li>
+    <li>This is a consequence of Gauss’s Law applied inside a conductor, and the fact that electric fields cannot exist in the electrostatic interior of a conductor.</li>
+    <li>Therefore, the electric field inside the cavity of the hollow sphere is exactly zero, regardless of the external field.</li>
+  </ul>
+</div>
+
+<div class="notes-section">
+  <h3><strong>Practice Problem 2: Energy Stored in a Capacitor</strong></h3>
+  <p><strong>Question:</strong> A parallel-plate capacitor with a capacitance of 6.0 μF is charged to a potential difference of 12 V. How much energy is stored in the capacitor?</p>
+
+  <h4><strong>Solution Steps</strong></h4>
+  <ul class="bullet-list">
+    <li>Use the energy formula for capacitors: \( U = \frac{1}{2} C V^2 \).</li>
+    <li>Substitute the given values: \( C = 6.0 \times 10^{-6} \, \text{F} \), \( V = 12 \, \text{V} \).</li>
+    <li>Calculate: \( U = \frac{1}{2} \times 6.0 \times 10^{-6} \times (12)^2 = \frac{1}{2} \times 6.0 \times 144 \times 10^{-6} \).</li>
+    <li>That gives \( U = 432 \times 10^{-6} \, \text{J} = 4.32 \times 10^{-4} \, \text{J} \).</li>
+    <li>The capacitor stores <strong>0.432 mJ</strong> of energy.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Common Misconceptions — Conductors and Capacitors</strong></h3>
+
+  <ul class="bullet-list">
+    <li><strong>Misconception:</strong> Students often think that a conductor in electrostatic equilibrium has an electric field everywhere inside it, not realizing that the field is zero inside the conductor.  
+    <br><strong>Clarification:</strong> When a conductor reaches electrostatic equilibrium, excess charges rearrange themselves such that the electric field inside the conducting material is zero. Any remaining field would cause further charge motion, violating the definition of equilibrium. However, this does not mean the field is zero everywhere in space—fields still exist outside the conductor and in non-conducting regions.</li>
+
+    <li><strong>Misconception:</strong> Students frequently confuse charge storage with energy storage in capacitors and incorrectly believe more charge always means more energy.  
+    <br><strong>Clarification:</strong> The energy stored in a capacitor depends on both charge and voltage, and whether the system is isolated or connected to a battery. For instance, inserting a dielectric while the capacitor is disconnected actually reduces the energy stored, even though the capacitance increases. It’s important to distinguish between fixed-charge and fixed-voltage scenarios.</li>
+
+    <li><strong>Misconception:</strong> Some students believe dielectric materials "store charge" themselves rather than affecting the capacitor's ability to hold charge.  
+    <br><strong>Clarification:</strong> Dielectrics are insulators; they don’t conduct charge but become polarized in an electric field. This polarization reduces the effective field, allowing the plates to hold more charge for the same voltage. The dielectric doesn't contribute free charge—it simply alters the field and capacitance behavior.</li>
+
+    <li><strong>Misconception:</strong> Students may incorrectly assume that connecting two capacitors in series gives a larger capacitance, similar to how resistors add in series.  
+    <br><strong>Clarification:</strong> The opposite is true. Capacitors in series result in a lower equivalent capacitance because the effective separation between charges increases. The correct formula for series capacitors is \( \frac{1}{C_{\text{eq}}} = \frac{1}{C_1} + \frac{1}{C_2} + \cdots \), which reflects that less charge is stored for a given voltage.</li>
+
+    <li><strong>Misconception:</strong> Students sometimes think inserting a dielectric always increases stored energy.  
+    <br><strong>Clarification:</strong> This is only true if the capacitor is connected to a voltage source. If the capacitor is isolated (no battery), inserting a dielectric increases capacitance but decreases voltage, which lowers the energy stored. Understanding which quantity is held constant—charge or voltage—is critical to answering these questions correctly.</li>
+  </ul>
+</div>
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

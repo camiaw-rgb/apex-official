@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Calculus BC Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+  <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Calculus BC</h2>
+        <p>10 Units</p>
+      </div>
+
+  <a href="apcalcbcunit1les.html" class="unit-link">Unit 1: Limits and Continuity</a>
+    <a href="apcalcbcunit2les.html" class="unit-link">Unit 2: Differentiation: Definition and Fundamental Properties</a>
+ <a href="apcalcbctunit3les.html" class="unit-link">Unit 3: Differentiation: Composite, Implicit, and Inverse Functions</a>
+       <a href="apcalcbcunit4les.html" class="unit-link">Unit 4: Contextual Applications of Differentiation</a>
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 5: Analytical Applications of Differentiation</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apcalcbcunit5les.html">Notes</a>
+              <a href="apcalcbcunit5.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apcalcbcunit6les.html" class="unit-link">Unit 6: Integration and Accumulation of Change</a>
+ <a href="apcalcbcunit7les.html" class="unit-link">Unit 7: Differential Equations</a>
+<a href="apcalcbcunit8les.html" class="unit-link">Unit 8: Applications of Integration</a>
+<a href="apcalcbcunit9les.html" class="unit-link">Unit 9: Parametric Equations, Polar Coordinates, and Vector-Valued Functions</a>
+<a href="apcalcbcunit10les.html" class="unit-link">Unit 10: Infinite Sequences and Series</a>
+      </div>
+    </aside>
+
+
+<!----- Notes Section -------->
+
+
+<div class="quiz">
+<h1><strong>Unit 5: Analytical Applications of Differentiation</strong></h1>
+<p>Students will apply calculus to solve optimization problems after exploring relationships among the graphs of a function and its derivatives.</p>
+
+<div class='note-section'>
+  <h3><strong>Mean Value Theorem (MVT)</strong></h3>
+
+  <h4><strong>Definition and Conditions</strong></h4>
+  <ul class="bullet-list">
+    <li>The Mean Value Theorem states that if a function \( f(x) \) is continuous on the closed interval \([a, b]\) and differentiable on the open interval \((a, b)\), then there exists at least one number \( c \in (a, b) \) such that \( f'(c) = \frac{f(b) - f(a)}{b - a} \). This slope represents the average rate of change over the interval.</li>
+    <li>Continuity ensures there are no breaks or jumps in the graph, while differentiability ensures there are no sharp corners or vertical tangents. Without these, MVT does not apply.</li>
+    <li>The slope of the secant line between \( a \) and \( b \) equals the slope of the tangent line at \( c \). This means the graph has at least one point where its instantaneous rate of change matches its average rate of change.</li>
+    <li>MVT is an extension of Rolle’s Theorem, which is the special case where \( f(a) = f(b) \) and thus \( f'(c) = 0 \). If \( f(a) \neq f(b) \), the tangent slope matches the secant slope instead of zero.</li>
+    <li>In applications, MVT is used to prove that certain speeds or rates must have occurred during an interval, often in motion, population growth, or economics problems.</li>
+  </ul>
+
+  <h4><strong>Example Problem</strong></h4>
+  <p>Suppose a car travels 120 km in 2 hours. The average speed is \( \frac{120}{2} = 60 \) km/h. If the car’s speed is continuous and differentiable over the trip, MVT guarantees there was at least one moment when the car’s instantaneous speed was exactly 60 km/h.</p>
+</div>
+<div class='note-section'>
+  <h3><strong>Extreme Value Theorem (EVT)</strong></h3>
+
+  <h4><strong>Definition and Conditions</strong></h4>
+  <ul class="bullet-list">
+    <li>The Extreme Value Theorem states that if a function \( f(x) \) is continuous on a closed interval \([a, b]\), then \( f(x) \) must attain both an absolute maximum and an absolute minimum value on that interval. These extrema may occur at critical points or at the endpoints.</li>
+    <li>Continuity is essential; without it, the function could have holes or jumps that prevent certain extreme values from existing. The requirement of a closed interval ensures the range is bounded and includes its endpoints.</li>
+    <li>The process to find extrema involves finding \( f'(x) \), setting it to zero to find critical points, and then evaluating \( f(x) \) at these points and at the endpoints. The largest value is the absolute maximum, and the smallest is the absolute minimum.</li>
+    <li>EVT does not require differentiability; corners and cusps are allowed as long as the function is continuous. However, differentiability is required for certain optimization methods.</li>
+    <li>EVT is often applied in real-world contexts such as finding maximum profit, minimum cost, or highest elevation within a given range of inputs.</li>
+  </ul>
+
+  <h4><strong>Example Problem</strong></h4>
+  <p>Find the absolute extrema of \( f(x) = x^2 - 4x + 1 \) on \([0, 5]\).</p>
+  <p><strong>Solution:</strong></p>
+  <ul class="bullet-list">
+    <li>Step 1: Differentiate: \( f'(x) = 2x - 4 \).</li>
+    <li>Step 2: Set \( f'(x) = 0 \) → \( 2x - 4 = 0 \) → \( x = 2 \) (critical point).</li>
+    <li>Step 3: Evaluate \( f(x) \) at \( x = 0, 2, 5 \):
+      <ul>
+        <li>\( f(0) = 0^2 - 4(0) + 1 = 1 \)</li>
+        <li>\( f(2) = (2)^2 - 4(2) + 1 = -3 \)</li>
+        <li>\( f(5) = (5)^2 - 4(5) + 1 = 6 \)</li>
+      </ul>
+    </li>
+    <li>Step 4: The absolute minimum is \( -3 \) at \( x = 2 \), and the absolute maximum is \( 6 \) at \( x = 5 \).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Finding Absolute Extrema</strong></h3>
+
+  <h4><strong>Definition and Concept</strong></h4>
+  <ul class="bullet-list">
+    <li>Absolute extrema are the highest (absolute maximum) or lowest (absolute minimum) values of a function on a given interval, considering both interior points and endpoints. These points represent the extreme vertical values the function can reach over the specified domain.</li>
+    <li>Unlike relative extrema, which only compare a point to nearby values, absolute extrema compare a point to every other point on the interval. They are the “global” highest and lowest points, not just local peaks or valleys.</li>
+    <li>The Extreme Value Theorem guarantees that a continuous function on a closed interval \([a,b]\) has both an absolute maximum and an absolute minimum somewhere on the interval.</li>
+    <li>Absolute extrema can occur at critical points inside the interval (where \( f'(x) = 0 \) or \( f'(x) \) is undefined) or at the endpoints \(x = a\) and \(x = b\).</li>
+    <li>Finding absolute extrema is essential in real-world applications where you need to optimize over a fixed range, such as determining the maximum profit, highest stress on a beam, or lowest temperature in a 24-hour cycle.</li>
+  </ul>
+
+  <h4><strong>Procedure for Finding Absolute Extrema</strong></h4>
+  <ul class="bullet-list">
+    <li>Ensure the function is continuous on the given interval. If it’s not, the Extreme Value Theorem does not apply and extrema may not exist.</li>
+    <li>Find all critical points in the open interval \((a,b)\) by solving \( f'(x) = 0 \) or identifying where \( f'(x) \) is undefined but \( f(x) \) is defined.</li>
+    <li>Evaluate the original function \( f(x) \) at each critical point and at both endpoints \(a\) and \(b\).</li>
+    <li>Compare all obtained function values. The largest value is the absolute maximum, and the smallest value is the absolute minimum.</li>
+    <li>Always check endpoints — many absolute extrema occur there, especially when the slope does not change sign within the interval.</li>
+  </ul>
+
+  <h4><strong>Common Mistakes</strong></h4>
+  <ul class="bullet-list">
+    <li>Forgetting to check endpoints, leading to missing the true absolute extrema.</li>
+    <li>Using \( f'(x) \) values instead of \( f(x) \) values when comparing heights of points.</li>
+    <li>Assuming the existence of extrema without checking continuity; a discontinuity may prevent the Extreme Value Theorem from applying.</li>
+    <li>Only finding relative extrema and thinking they are absolute without verifying against all points in the interval.</li>
+    <li>Not considering intervals that include vertical asymptotes or undefined regions where the function may approach infinity.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Rolle’s Theorem and Connections to the Mean Value Theorem (MVT)</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>Rolle’s Theorem</strong> states that if a function \( f(x) \) is continuous on the closed interval \([a,b]\), differentiable on the open interval \((a,b)\), and \( f(a) = f(b) \), then there exists at least one \( c \in (a,b) \) such that \( f'(c) = 0 \). This guarantees a horizontal tangent within the interval.</li>
+    <li>To apply Rolle’s Theorem, you must first verify all three conditions: continuity on \([a,b]\), differentiability on \((a,b)\), and equal function values at the endpoints. Skipping any check may lead to incorrect assumptions.</li>
+    <li>The <strong>Mean Value Theorem (MVT)</strong> generalizes Rolle’s Theorem by removing the requirement that \( f(a) = f(b) \). MVT states that if \( f \) is continuous on \([a,b]\) and differentiable on \((a,b)\), there exists a point \( c \) such that \( f'(c) = \frac{f(b)-f(a)}{b-a} \).</li>
+    <li>In applied contexts, MVT tells us that there is some instant where the instantaneous rate of change equals the average rate of change over the interval. For example, in motion problems, there’s a time where instantaneous velocity equals average velocity.</li>
+    <li>Rolle’s Theorem is essentially a special case of MVT when the average rate of change is zero. Graphically, it means there’s a flat tangent line somewhere in the interval if the function starts and ends at the same height.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>First Derivative Test for Relative Extrema</strong></h3>
+  <ul class="bullet-list">
+    <li>The <strong>First Derivative Test</strong> uses sign changes in \( f'(x) \) around critical points to determine whether those points are relative minima, maxima, or neither. Critical points occur where \( f'(x) = 0 \) or \( f'(x) \) is undefined, provided \( f(x) \) is continuous there.</li>
+    <li>If \( f'(x) \) changes from positive to negative at a critical point \( c \), \( f(c) \) is a relative maximum. If \( f'(x) \) changes from negative to positive, \( f(c) \) is a relative minimum.</li>
+    <li>If \( f'(x) \) does not change sign across \( c \), the critical point is not a relative extremum — it could be a point of inflection or a plateau.</li>
+    <li>This test is especially useful for functions where the second derivative is complex or undefined, making the Second Derivative Test difficult to apply.</li>
+    <li>When sketching graphs, the First Derivative Test provides directional behavior before and after critical points, helping identify peaks and valleys quickly without computing second derivatives.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Second Derivative Test for Concavity and Inflection Points</strong></h3>
+  <ul class="bullet-list">
+    <li>The <strong>Second Derivative Test</strong> evaluates \( f''(x) \) at critical points to classify them: if \( f''(c) > 0 \), \( f(c) \) is a local minimum; if \( f''(c) < 0 \), \( f(c) \) is a local maximum. If \( f''(c) = 0 \), the test is inconclusive.</li>
+    <li>Concavity describes how a curve bends: \( f''(x) > 0 \) means the function is concave up (cup-shaped), and \( f''(x) < 0 \) means concave down (cap-shaped).</li>
+    <li><strong>Inflection points</strong> occur where the concavity changes from up to down or vice versa. At these points, \( f''(x) \) is typically zero or undefined, but a sign change in \( f''(x) \) is necessary to confirm an actual change in concavity.</li>
+    <li>The Second Derivative Test is quicker than the First Derivative Test if the function’s second derivative is easy to compute and evaluate.</li>
+    <li>In applications, concavity reveals acceleration trends in motion problems, curvature in design and engineering, and cost/revenue acceleration in economics, making inflection points critical for optimization.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Sketching Graphs Using First and Second Derivatives</strong></h3>
+  <ul class="bullet-list">
+    <li>First derivatives \( f'(x) \) indicate where a function is increasing (\( f'(x) > 0 \)) or decreasing (\( f'(x) < 0 \)). These intervals help identify local maxima and minima when combined with critical points. This is crucial for determining turning points and general graph structure.</li>
+    <li>Second derivatives \( f''(x) \) reveal concavity: concave up when \( f''(x) > 0 \) and concave down when \( f''(x) < 0 \). Points where \( f''(x) = 0 \) and concavity changes are inflection points.</li>
+    <li>To sketch a graph: first find critical points from \( f'(x) = 0 \) or undefined, then test intervals for increasing/decreasing behavior. Use \( f''(x) \) to determine concavity and locate inflection points.</li>
+    <li>End behavior is determined from limits as \( x \to \pm \infty \), often influenced by leading terms in polynomials or asymptotic behavior in rational/exponential functions.</li>
+    <li>By combining increasing/decreasing intervals, concavity, asymptotes, and intercepts, you can create an accurate representation of a function without plotting many points.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Optimization Problems (Applied Max/Min)</strong></h3>
+  <ul class="bullet-list">
+    <li>Optimization problems require finding the maximum or minimum value of a quantity under given constraints. They are common in physics, economics, and engineering.</li>
+    <li>The process involves defining a function for the quantity to be optimized, expressing it in terms of a single variable (using constraints), and finding its critical points by solving \( f'(x) = 0 \) or undefined.</li>
+    <li>Check both critical points and endpoints (if applicable) to determine absolute extrema. Use first or second derivative tests to verify whether a point is a maximum or minimum.</li>
+    <li>Units must be consistent, and constraints are often geometric (e.g., perimeter, area, volume) or cost/efficiency-based in real-world applications.</li>
+    <li>Clear labeling of variables and translating word problems into equations is essential for solving optimization problems accurately.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Connecting Derivatives to Shape of a Graph</strong></h3>
+  <ul class="bullet-list">
+    <li>The first derivative \( f'(x) \) controls the slope of the tangent line at any point on the graph. Positive slopes create upward trends, negative slopes create downward trends.</li>
+    <li>The second derivative \( f''(x) \) indicates the acceleration of change in the slope, giving insight into the “bending” of the graph.</li>
+    <li>Changes from positive to negative in \( f'(x) \) indicate local maxima; changes from negative to positive indicate local minima.</li>
+    <li>Concave up shapes (\( f''(x) > 0 \)) open like a cup and are associated with minima, while concave down shapes (\( f''(x) < 0 \)) open like a cap and are associated with maxima.</li>
+    <li>Understanding both derivatives together allows you to describe the entire behavior of a graph without relying solely on raw plotting — this is critical in modeling and predicting real-world trends.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Analyzing Curves Defined by Equations (Implicit Relations)</strong></h3>
+  <ul class="bullet-list">
+    <li>Some curves are defined by equations that cannot be easily written in explicit form \( y = f(x) \), such as circles \( x^2 + y^2 = r^2 \) or ellipses. In these cases, implicit differentiation is used to find derivatives without first isolating \( y \).</li>
+    <li>To differentiate implicitly, take the derivative of both sides of the equation with respect to \( x \), applying the chain rule to any \( y \)-terms since \( y \) is a function of \( x \). This introduces \( \frac{dy}{dx} \) into the equation, which can then be solved for explicitly.</li>
+    <li>Implicit differentiation is particularly important for relations that represent physical constraints or geometric shapes where solving for \( y \) is cumbersome or impossible.</li>
+    <li>Once \( \frac{dy}{dx} \) is found, it can be used to analyze slopes of tangents, identify horizontal or vertical tangents, and study the shape of the curve.</li>
+    <li>Applications include finding slopes of tangent lines in conic sections, related rates involving circular motion, and analyzing special curves like cardioids or lemniscates.</li>
+  </ul>
+<h4><strong>Analyzing Curves Defined by Equations (Implicit Relations) – How To</strong></h4> 
+<ul class="bullet-list"> 
+<li><strong>Step 1:</strong> Identify that the curve is not written explicitly as \( y = f(x) \) but is instead given by an equation involving both \( x \) and \( y \), such as \( x^2 + xy + y^2 = 7 \).</li> 
+<li><strong>Step 2:</strong> Differentiate both sides of the equation with respect to \( x \), treating \( y \) as a function of \( x \). Apply the chain rule when differentiating terms with \( y \) (e.g., \( \frac{d}{dx}[y^2] = 2y \frac{dy}{dx} \)).</li> 
+<li><strong>Step 3:</strong> Collect all terms involving \( \frac{dy}{dx} \) on one side of the equation, and all other terms on the opposite side.</li> <li><strong>Step 4:</strong> Factor out \( \frac{dy}{dx} \) and solve algebraically for it to find the slope of the tangent line at any point on the curve.</li> 
+<li><strong>Step 5:</strong> To find the slope at a specific point, substitute both \( x \) and \( y \) values into the \( \frac{dy}{dx} \) formula you found.</li>
+ </ul>
+
+
+<div class='note-section'>
+  <h3><strong>Applying Derivatives to Problems Involving Rates of Change in Other Contexts</strong></h3>
+  <ul class="bullet-list">
+    <li>Rates of change problems use derivatives to model how one quantity changes relative to another over time or space. Common examples include population growth, cooling rates, and chemical reaction speeds.</li>
+    <li>In applied settings, derivatives often connect two or more changing quantities. By relating these variables with an equation and differentiating both sides, you can determine unknown rates.</li>
+    <li>When solving, it’s crucial to track units and signs, as they reveal direction and magnitude of change. A negative rate indicates a decrease over time, while a positive rate indicates growth.</li>
+    <li>To solve a rate of change problem, clearly identify what is given, what is changing, and what rate is sought. Use related rates, implicit differentiation, or direct derivative computation depending on the context.</li>
+  </ul>
+<h4><strong>Applying Derivatives to Problems Involving Rates of Change in Other Contexts – How To</strong></h4> 
+<ul class="bullet-list"> 
+<li><strong>Step 1:</strong> Carefully read the problem to identify what is changing over time and what the rates are (e.g., volume change, population growth, temperature variation).</li> 
+<li><strong>Step 2:</strong> Write an equation that relates all the variables involved. The equation can be geometric, physical, or contextual depending on the scenario.</li>
+ <li><strong>Step 3:</strong> Differentiate both sides with respect to time \( t \), using the chain rule when a variable depends on \( t \).</li> <li><strong>Step 4:</strong> Plug in all known values at the moment in time you are considering, including both variable values and any given rates.</li> <li><strong>Step 5:</strong> Solve for the unknown rate of change. Be mindful of units and whether your result should be positive (increasing) or negative (decreasing).</li> 
+</ul> 
+</div>
+
+
+<h4><strong>Applying Derivatives to Problems Involving Rates of Change in Other Contexts (Multi-Variable Situations) – How To</strong></h4> 
+<ul class="bullet-list"> 
+<li><strong>Step 1:</strong> For problems where multiple quantities depend on each other, make sure all variables are linked through one main equation before differentiating.</li> 
+<li><strong>Step 2:</strong> Differentiate implicitly if necessary, especially when the variables are not isolated (common in physics and engineering problems).</li> 
+<li><strong>Step 3:</strong> Always check dimensional consistency — this helps avoid plugging in mismatched units for rates (e.g., meters per second vs. feet per second).</li>
+ <li><strong>Step 4:</strong> In applied contexts, interpret the sign and magnitude of your result in terms of the real-world situation (e.g., speed increasing, tank draining).</li> 
+<li><strong>Step 5:</strong> Clearly state the final answer with correct units and a conclusion sentence describing what the result means physically.</li> </ul>
+
+</div>
+
+
+<div class="practice-section">
+  <h3><strong>Practice Problem 1 (Implicit Curve Analysis (Implicit Differentiation))</strong></h3>
+  <p><strong>Curve:</strong> \(x^3 + y^3 = 6xy\)</p>
+  <p><strong>Tasks:</strong> <br>(a) Find \(\frac{dy}{dx}\) in terms of \(x,y\). <br>(b) Find the slope of the tangent line and the equation of the tangent and normal lines at \((3,3)\). <br>(c) Determine where the curve has horizontal and vertical tangents.</p>
+
+  <h4><strong>Solution</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>(a- Step 1) Differentiate implicitly and solve for \(\frac{dy}{dx}\).</strong> Differentiate both sides w.r.t. \(x\): \(\frac{d}{dx}(x^3) + \frac{d}{dx}(y^3) = \frac{d}{dx}(6xy)\). This gives \(3x^2 + 3y^2\frac{dy}{dx} = 6\big(y + x\frac{dy}{dx}\big)\) using the chain rule on \(y^3\) and the product rule on \(6xy\). Collect \(\frac{dy}{dx}\) terms: \(3y^2\frac{dy}{dx} - 6x\frac{dy}{dx} = 6y - 3x^2\), so \(\displaystyle \frac{dy}{dx} = \frac{6y - 3x^2}{3y^2 - 6x} = \frac{2y - x^2/\,1.5}{y^2 - 2x} = \boxed{\frac{6y - 3x^2}{3y^2 - 6x}}.\)</li>
+    <li><strong>(b-Step 1) Slope at \((3,3)\).</strong> Substitute \(x=3, y=3\) into the derivative: numerator \(6(3) - 3(3)^2 = 18 - 27 = -9\). Denominator \(3(3)^2 - 6(3) = 27 - 18 = 9\). Thus \(\displaystyle \left.\frac{dy}{dx}\right|_{(3,3)} = -\frac{9}{9} = \boxed{-1}.\)</li>
+    <li><strong>(b- Step 2) Tangent and normal lines at \((3,3)\).</strong> Tangent slope \(m_t=-1\), so the tangent line is \(y - 3 = -1(x - 3)\Rightarrow \boxed{y = -x + 6}.\) The normal line slope is the negative reciprocal \(m_n=1\), so \(y - 3 = 1(x - 3)\Rightarrow \boxed{y = x}.\)</li>
+    <li><strong>(c- Step 1) Horizontal tangents (\(\frac{dy}{dx}=0\)).</strong> Require numerator \(6y - 3x^2 = 0\Rightarrow 2y = x^2\) <em>and</em> denominator \(\neq 0\). Impose the curve: substitute \(y = \tfrac{x^2}{2}\) into \(x^3 + y^3 = 6xy\): \(x^3 + \left(\frac{x^2}{2}\right)^3 = 6x\left(\frac{x^2}{2}\right)\). Simplify: \(x^3 + \frac{x^6}{8} = 3x^3 \Rightarrow \frac{x^6}{8} = 2x^3 \Rightarrow x^6 = 16x^3\Rightarrow x^3( x^3 - 16)=0\). Thus \(x=0\) or \(x=\sqrt[3]{16}\). For \(x=0\), \(2y = 0\Rightarrow y=0\) (but check denominator \(3y^2 - 6x=0\) ⇒ vertical/undefined slope there; exclude). For \(x=\sqrt[3]{16}\), \(y=\tfrac{x^2}{2} = \tfrac{(\sqrt[3]{16})^2}{2} = \tfrac{\sqrt[3]{256}}{2}\); denominator \(3y^2 - 6x\neq 0\) (you can verify numerically), so these points have horizontal tangents.</li>
+    <li><strong>(c- Step 2) Vertical tangents (denominator \(=0\), numerator \(\neq 0\)).</strong> Set \(3y^2 - 6x = 0 \Rightarrow y^2 = 2x\). Substitute into curve: \(x^3 + (2x)^{3/2} = 6x\sqrt{2x}\). Let \(x\ge 0\) to keep real roots; write \( (2x)^{3/2}= 2\sqrt{2}\,x^{3/2}\). Then equation becomes \(x^3 + 2\sqrt{2}\,x^{3/2} = 6\sqrt{2}\,x^{3/2}\Rightarrow x^3 = 4\sqrt{2}\,x^{3/2}\). If \(x>0\), divide by \(x^{3/2}\): \(x^{3/2} = 4\sqrt{2}\Rightarrow x = \big(4\sqrt{2}\big)^{2/3}\). Then \(y = \pm\sqrt{2x}\) give two vertical-tangent points with numerator \(6y - 3x^2\neq 0\) (check sign), so those are vertical tangents.</li>
+  </ul>
+</div>
+
+<div class="practice-section">
+  <h3><strong>Practice Problem 2 (Rates of Change in Other Contexts (Multi-Variable Chain Rule))</strong></h3>
+  <p><strong>Scenario:</strong> An ellipse has semi-axes \(a(t)\) and \(b(t)\) (centimeters) that change with time. Its area is \(A(t) = \pi a(t)\,b(t)\). At an instant, \(a=5\ \text{cm}\) and is increasing at \(\frac{da}{dt}=0.20\ \text{cm/s}\); \(b=8\ \text{cm}\) and is decreasing at \(\frac{db}{dt}=-0.10\ \text{cm/s}\).</p>
+  <p><strong>Tasks:</strong> (a) Compute \(\frac{dA}{dt}\) (cm\(^2\)/s) at that instant. (b) If later the area must be kept constant, find the relation between \(\frac{da}{dt}\) and \(\frac{db}{dt}\) at any time.</p>
+
+  <h4><strong>Solution</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>(a- Step 1) Differentiate the area formula using the product rule.</strong> With \(A=\pi ab\), treat \(a\) and \(b\) as functions of \(t\). Then \(\displaystyle \frac{dA}{dt}=\pi\Big(a\frac{db}{dt}+b\frac{da}{dt}\Big)\). This is a direct application of multi-variable chain/product rules for time-dependent dimensions.</li>
+    <li><strong>(a- Step 2) Substitute the instant’s values with units.</strong> Plug \(a=5\), \(b=8\), \(\frac{da}{dt}=0.20\), \(\frac{db}{dt}=-0.10\) (all in cm or cm/s): \(\displaystyle \frac{dA}{dt}=\pi\big(5(-0.10)+8(0.20)\big)=\pi(-0.5+1.6)=\pi(1.1)\). Thus \(\displaystyle \boxed{\frac{dA}{dt}=1.1\pi\ \text{cm}^2/\text{s}\approx 3.455\ \text{cm}^2/\text{s}}\) (area increasing).</li>
+    <li><strong>(b- Step 1) Keep area constant: set \(\frac{dA}{dt}=0\) and derive the relation.</strong> From \(\displaystyle 0=\pi\big(a\frac{db}{dt}+b\frac{da}{dt}\big)\), divide by \(\pi\neq 0\): \(a\frac{db}{dt}+b\frac{da}{dt}=0\). Solve for the unknown rate in terms of the other; e.g., \(\displaystyle \boxed{\frac{db}{dt}=-\frac{b}{a}\frac{da}{dt}}\).</li>
+    <li><strong>(b- Step 2) Interpret the constraint.</strong> The negative sign shows the semi-axes must vary in opposite directions to hold area constant: if \(a\) increases, \(b\) must decrease proportionally by the factor \(b/a\). This proportional relationship is typical in “constant product” constraints and appears across physics, biology, and economics contexts.</li>
+    <li><strong>(b- Step 3) (Optional check with the instant’s numbers).</strong> If we demanded \(\frac{dA}{dt}=0\) at \(a=5, b=8\) while keeping \(\frac{da}{dt}=0.20\), the required rate would be \(\displaystyle \frac{db}{dt}=-\frac{b}{a}\frac{da}{dt}=-\frac{8}{5}(0.20)=-0.32\ \text{cm/s}\). Since the actual \(\frac{db}{dt}=-0.10\ \text{cm/s}\) (in the given instant) is not that negative, area increases (as we computed in part (a)).</li>
+  </ul>
+</div>
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

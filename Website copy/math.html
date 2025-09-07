@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial scale=1.0">
+     <title>Math Courses | Free Study Materials</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+     rel="stylesheet">
+          <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 30px;
+  max-width: 1200px;    /* keeps grid neat, not too wide */
+  margin: 50px auto;    /* center the whole grid */
+}
+
+.course-card {
+  display: flex;                /* flex keeps content centered */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;          /* center image + text */
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 25px;
+  text-align: center;           /* center text */
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 220px;                /* consistent card height */
+}
+
+.course-card img {
+  width: 40px;
+  margin-bottom: 15px;
+}
+
+.course-card h3 {
+  font-size: 1rem;
+  margin: 0 0 8px;
+  font-weight: 600;
+  color: #001C57;               /* give headings a nice color */
+}
+
+.course-card p {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+}
+</style>
+
+     </head>
+    <body class="math-course">
+    <section class="sub-header">
+    <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+<i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSES</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+            </div>
+<i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+   <h1>Math Courses</h1>   
+</section>
+        
+<!---------- Math Courses Content -------->
+      
+<div class="course-grid">
+  <a href="apcalculusab.html" class="course-card">
+  <img src="https://i.ibb.co/vvzCf2pV/Screen-Shot-2025-08-26-at-12-01-18-AM.png" width="40" alt="AP Calculus AB" />
+    <h3>AP Calculus AB</h3>
+<p>Notes & Practice</p>
+  </a>
+
+  <a href="apcalculusbc.html" class="course-card">
+  <img src="https://i.ibb.co/W4Nq9yDX/Screen-Shot-2025-08-26-at-12-04-35-AM.png" width="40" alt="AP Calculus AB" />
+    <h3>AP Calculus BC</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+  <a href="apprecalculus.html" class="course-card">
+  <img src="https://i.ibb.co/ynVcnqLt/Screen-Shot-2025-08-26-at-12-07-23-AM.png" width="40" alt="AP Calculus AB" />
+    <h3>AP Precalculus</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+  <a href="apstatistics.html" class="course-card">
+ <img src="https://i.ibb.co/twyScx7d/Screen-Shot-2025-08-26-at-12-09-02-AM.png" width="40" alt="AP Calculus AB" />
+    <h3>AP Statistics</h3>
+    <p>Notes & Practice</p>
+  </a>
+</div>
+
+ <script>
+
+ var navLinks = document.getElementById("navLinks");
+function showMenu(){
+ navLinks.style.right = "0";
+}
+function hideMenu(){
+ navLinks.style.right = "-200px";
+}
+            </script>
+
+    </body>
+</html>

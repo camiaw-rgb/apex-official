@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Physics C Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Physics C</h2>
+        <p>13 Units</p>
+      </div>
+
+
+   <a href="apphysicscunit1les.html" class="unit-link">Unit 1: Kinematics</a>
+    <a href="apphysicscunit2les.html" class="unit-link">Unit 2: Force and Translational Dynamics</a>
+     <a href="apphysicscunit3les.html" class="unit-link">Unit 3: Work, Energy, and Power</a>
+   <a href="apphysicscunit4les.html" class="unit-link">Unit 4: Linear Momentum</a>
+    <a href="apphysicscunit5les.html" class="unit-link">Unit 5: Torque and Rotational Dynamics</a>
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 6: Energy and Momentum of Rotating Systems</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apphysicscunit6les.html">Lesson</a>
+              <a href="apphysicscunit6.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+          </div>
+ <a href="apphysicscunit7les.html" class="unit-link">Unit 7: Oscillations</a>
+<a href="apphysicscunit8les.html" class="unit-link">Unit 8: Electric Charges, Fields, and Gauss' Law</a>
+<a href="apphysicscunit9les.html" class="unit-link">Unit 9: Electric Potential</a>
+<a href="apphysicscunit10les.html" class="unit-link">Unit 10: Conductors and Capacitors</a>
+<a href="apphysicscunit11les.html" class="unit-link">Unit 11: Electric Circuits</a>
+<a href="apphysicscunit12les.html" class="unit-link">Unit 12: Magnetic Fields and Electromagnetism</a>
+<a href="apphysicscunit13les.html" class="unit-link">Unit 13: Electromagnetic Induction</a>
+  </div>
+    </aside>
+
+<!-------- Notes ---------->
+<div class="quiz">
+  <h1>Unit 6: Energy and Momentum of Rotating Systems</h1>
+  <p>This unit explores how rotating systems store and transfer energy through rotational kinetic energy and how angular momentum governs their behavior under torque. Students analyze both rigid body rotation and rolling motion, applying the principles of energy conservation and angular momentum conservation to systems with changing mass distribution or external torques. The connection between torque and the time derivative of angular momentum is developed using calculus. Real-world scenarios such as rotational collisions and orbiting bodies are modeled quantitatively. This unit builds a foundational understanding of rotational dynamics that prepares students for gravitation and advanced mechanics.</p>
+
+
+<div class='note-section'>
+  <h3><strong>Rotational Kinetic Energy</strong></h3>
+
+  <h4><strong>Definition and Formula</strong></h4>
+  <ul class="bullet-list">
+    <li>Rotational kinetic energy is the energy an object possesses due to its rotational motion, and it is given by the formula \( K_{\text{rot}} = \frac{1}{2} I \omega^2 \), where \( I \) is the moment of inertia and \( \omega \) is the angular velocity. This equation mirrors the linear kinetic energy formula \( \frac{1}{2}mv^2 \), emphasizing the rotational equivalents of mass and velocity. Just as mass resists changes in linear motion, moment of inertia resists changes in rotational motion. The greater the moment of inertia or angular speed, the more rotational energy the system contains. This concept is crucial in systems like flywheels, turbines, and any scenario involving spinning masses.</li>
+
+    <li>The moment of inertia \( I \) depends not only on the mass of the object but also on how that mass is distributed relative to the axis of rotation. For example, a hoop has a much higher \( I \) than a solid disk of the same mass and radius, because more of its mass is located farther from the center. This significantly affects how much rotational energy it stores for a given angular speed. Understanding \( I \) helps explain why some objects roll faster than others or why rotating machinery with mass concentrated at the rim stores more energy. The ability to calculate or estimate moment of inertia is essential for analyzing energy in rotational systems.</li>
+
+    <li>Rotational kinetic energy is an essential component of total mechanical energy in systems involving both translation and rotation. In many physics problems, especially those involving rolling without slipping, the total kinetic energy is a sum of translational and rotational parts: \( K_{\text{total}} = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2 \). Neglecting the rotational part can lead to incorrect energy conservation calculations and wrong predictions of final velocities or heights. This is particularly important in inclined plane problems and rolling motion. Always remember to include both components when dealing with rolling or rotating objects.</li>
+
+    <li>Because rotational kinetic energy depends on \( \omega^2 \), it increases quadratically with angular velocity. This means that even small increases in rotational speed can cause large increases in rotational energy. This is analogous to the linear case but has important consequences in engineering and physics — such as why rotational machinery needs to be carefully managed to prevent excessive energy buildup. In astrophysics, this principle helps explain phenomena like the dramatic energy increase in collapsing neutron stars as they spin faster. It also underscores the significance of rotational velocity in system energy analysis.</li>
+  </ul>
+
+  <h4><strong>Tips and Conceptual Connections</strong></h4>
+  <ul class="bullet-list">
+    <li>Rotational kinetic energy directly parallels linear kinetic energy, and the two are often combined in problems involving rolling motion. Always ask whether the object is both rotating and translating — if it is, you must consider both forms of kinetic energy. Problems that involve ramps, wheels, pulleys, or disks frequently require this dual analysis. If you ignore rotational kinetic energy in such systems, your conservation of energy solution will not match reality. This conceptual link helps reinforce how interconnected linear and rotational dynamics are.</li>
+
+    <li>When analyzing systems that store or transfer energy, like gyroscopes or flywheels, the ability to calculate rotational energy accurately is crucial. In these systems, rotational energy is not just a side effect but a primary mechanism for stability, energy storage, or motion control. Engineers design these objects with specific \( I \) and \( \omega \) values to optimize how much energy they can contain. Understanding this helps explain the real-world applications of rotational physics. From roller coasters to hard drives, rotational energy plays a critical role.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Rolling Motion and Energy</strong></h3>
+
+  <h4><strong>Pure Rolling Condition</strong></h4>
+  <ul class="bullet-list">
+    <li>Pure rolling occurs when an object rolls without slipping, meaning that the point of contact with the surface is instantaneously at rest. This happens when the linear velocity of the center of mass \( v \) is equal to the tangential velocity from rotation \( R\omega \), so \( v = R\omega \). If this condition is not met, the object is either skidding (sliding) or spinning in place. Rolling without slipping involves a tight link between rotation and translation and requires static friction, though no energy is lost to it. Understanding this relationship is key to analyzing systems like wheels, balls, and cylinders in contact with surfaces.</li>
+
+    <li>The rolling condition is a powerful tool in physics problems because it allows you to connect linear and rotational motion through a single constraint. Once you know \( v = R\omega \), you can express all velocities, energies, and accelerations in either rotational or translational terms. This is especially helpful when using conservation laws, as it lets you write the total kinetic energy as a sum of both forms. Many AP questions will give one velocity (linear or angular) and expect you to find the other using this relation. It's a foundational concept that bridges two major domains of mechanics.</li>
+  </ul>
+
+  <h4><strong>Total Kinetic Energy in Rolling</strong></h4>
+  <ul class="bullet-list">
+    <li>In rolling motion, the total kinetic energy of the object is the sum of translational kinetic energy and rotational kinetic energy: 
+    \[
+    K_{\text{total}} = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2.
+    \]
+    This formula reflects how an object’s energy is split between movement of the center of mass and spinning about it. If the object is rolling without slipping, you can also write the rotational energy in terms of linear velocity using \( \omega = v/R \). This combined energy expression is essential in conservation of energy problems involving rolling objects.</li>
+
+    <li>The shape and mass distribution of a rolling object significantly affect how its total kinetic energy is divided. For example, a solid sphere has a smaller moment of inertia than a hoop, so it stores less energy in rotation for the same linear speed. This means the sphere moves faster down a ramp because more of its energy goes into translational motion. Comparing energy partitions across different shapes is a classic way to test conceptual understanding in AP problems. It also reinforces how the moment of inertia is not just a number—it governs real physical outcomes.</li>
+  </ul>
+
+  <h4><strong>Energy Conservation in Rolling Systems</strong></h4>
+  <ul class="bullet-list">
+    <li>When a rolling object moves down a ramp or through a gravitational field without frictional losses, the principle of mechanical energy conservation applies. However, unlike pure translational motion, you must include both translational and rotational kinetic energy in your final energy expression. The potential energy lost is transformed into both types of kinetic energy as the object rolls. This leads to different final speeds for different shapes, even if their masses and initial heights are identical. Rolling motion, therefore, highlights the importance of including rotational motion in total energy accounting.</li>
+
+    <li>One powerful application of this concept is comparing the final velocities of different shapes rolling down an incline. Since the total kinetic energy depends on moment of inertia, and each shape has a unique \( I \), spheres, cylinders, and hoops will all reach the bottom at different times. A solid sphere, with a relatively low moment of inertia, reaches the bottom faster than a hoop, which stores more energy in rotation. These outcomes can be derived using conservation of energy and the rolling constraint \( v = R\omega \). Such comparisons help students internalize the real effects of moment of inertia beyond abstract math.</li>
+  </ul>
+
+  <h4><strong>Tips and Conceptual Connections</strong></h4>
+  <ul class="bullet-list">
+    <li>Rolling motion connects many topics: rotational motion, linear motion, energy, and friction. The key is realizing that rolling without slipping is a constraint imposed by static friction — which doesn’t do work, but enforces the velocity condition. This makes rolling problems a perfect opportunity to integrate multiple concepts, and many AP questions exploit this. When you solve rolling problems, always ask yourself whether energy is conserved and whether \( v = R\omega \) applies. These two questions will guide your setup for nearly every rolling question on the AP exam.</li>
+
+    <li>While friction is often associated with energy loss, in pure rolling, static friction is crucial to maintain the no-slip condition but does not remove mechanical energy. This is a common point of confusion: energy is conserved in rolling even when friction is present, as long as it's static friction and there's no slipping. This subtle idea reinforces the difference between static and kinetic friction, which students often confuse. Understanding it strengthens your ability to analyze more complex mechanical systems. It’s also essential for transitioning into torque and angular momentum problems in the next sections.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Angular Momentum of a Point Particle and of a Rigid Body</strong></h3>
+
+  <h4><strong>Angular Momentum of a Point Particle</strong></h4>
+  <ul class="bullet-list">
+    <li>The angular momentum \( \vec{L} \) of a point particle is defined as \( \vec{L} = \vec{r} \times \vec{p} \), where \( \vec{r} \) is the position vector from the axis of rotation to the particle and \( \vec{p} = m\vec{v} \) is the linear momentum of the particle. This cross product results in a vector that is perpendicular to the plane formed by \( \vec{r} \) and \( \vec{p} \), and its magnitude is given by \( L = r p \sin\theta \). The angle \( \theta \) here is between the position and momentum vectors, making angular momentum dependent on the orientation of motion. If the motion is directly toward or away from the axis, \( \theta = 0^\circ \) or \( 180^\circ \), and \( L = 0 \), meaning the particle has no angular momentum about that axis. This formulation makes it possible to analyze rotational effects for particles not physically rotating around a center but still having angular influence.</li>
+
+    <li>Angular momentum depends not just on speed and mass, but also on how far and in what direction a particle is moving relative to the axis of rotation. For example, a particle moving in a straight line may still have angular momentum about a chosen point if its path doesn’t pass directly through that point. This is especially important in orbital systems, where a planet may move linearly but still possess angular momentum about the sun. Recognizing that angular momentum is a vector — both in magnitude and direction — allows for more precise analysis of motion in two or three dimensions. This sets the stage for understanding more complex systems, like rotating satellites or spinning asteroids.</li>
+  </ul>
+
+  <h4><strong>Angular Momentum of a Rigid Object</strong></h4>
+  <ul class="bullet-list">
+    <li>For a rigid object rotating about a fixed axis, angular momentum simplifies to the scalar formula \( L = I\omega \), where \( I \) is the moment of inertia and \( \omega \) is the angular velocity. This is the rotational analog of linear momentum \( p = mv \), with \( I \) taking the place of mass and \( \omega \) replacing velocity. This simplification works because all parts of the rigid body rotate with the same angular velocity, so the cross products of each particle’s momentum add up coherently. The direction of \( \vec{L} \) follows the right-hand rule, just like angular velocity and torque. This formulation makes it easy to analyze spinning wheels, disks, and pulleys in AP problems.</li>
+
+    <li>The value of \( L = I\omega \) is especially useful in systems where angular velocity is changing due to applied torque or conserved due to lack of net torque. For example, in the absence of external torque, angular momentum is conserved, even if the moment of inertia or angular speed individually changes. This principle is frequently tested through scenarios like figure skaters spinning faster as they pull in their arms — their \( I \) decreases, so \( \omega \) increases to conserve \( L \). This equation also ties directly into energy, since rotational kinetic energy can be written as \( K = \frac{L^2}{2I} \). These relationships reveal how angular momentum connects deeply to rotational dynamics and energy systems.</li>
+  </ul>
+
+  <h4><strong>Tips and Conceptual Connections</strong></h4>
+  <ul class="bullet-list">
+    <li>Angular momentum unifies rotational motion and conservation principles just like linear momentum does in translational systems. It helps you understand not just how fast an object is spinning, but how resistant it is to changes in its rotational state. In the same way that massive objects are hard to stop linearly, high-angular-momentum systems are hard to slow down or reorient. This applies to everything from rotating flywheels to planetary orbits. It’s also a vital stepping stone toward understanding torque and angular impulse, which are up next.</li>
+
+    <li>Don’t confuse angular momentum with torque — though related, they are not the same. Angular momentum is a property of motion, like velocity, while torque is a force-like quantity that causes angular acceleration. In fact, just as force changes linear momentum, torque changes angular momentum: \( \vec{\tau} = \frac{d\vec{L}}{dt} \). This direct connection sets up the next topic on conservation of angular momentum. Understanding angular momentum now will make it much easier to follow the logic behind rotational collisions and isolated systems later in this unit.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Conservation of Angular Momentum</strong></h3>
+
+  <h4><strong>Law of Conservation of Angular Momentum</strong></h4>
+  <ul class="bullet-list">
+    <li>The law of conservation of angular momentum states that if the net external torque on a system is zero, then the total angular momentum of the system remains constant: \( \vec{L}_{\text{initial}} = \vec{L}_{\text{final}} \). This is directly analogous to the conservation of linear momentum in systems with no external forces. The condition of “no net external torque” is crucial — internal torques within a system may exist, but they cancel out and do not change the total angular momentum. This principle is widely applicable in physics, from simple pulley systems to complex astrophysical phenomena. It allows us to solve problems even when energy is not conserved, such as in perfectly inelastic rotational collisions.</li>
+
+    <li>Conservation of angular momentum applies to both point particles and rigid bodies, and it can be used whenever an object changes shape, redistributes its mass, or interacts rotationally with another object. A classic example is a figure skater pulling their arms in to spin faster — they reduce their moment of inertia \( I \), so their angular velocity \( \omega \) increases to conserve \( L = I\omega \). This same concept explains why neutron stars spin rapidly after stellar collapse: the mass contracts inward, drastically reducing \( I \), causing a massive increase in \( \omega \). Such real-world scenarios reveal the deep physical power of this conservation law. It is one of the most fundamental principles in rotational motion.</li>
+  </ul>
+
+  <h4><strong>Applying Angular Momentum Conservation</strong></h4>
+  <ul class="bullet-list">
+    <li>To apply conservation of angular momentum, identify whether external torques are present. If there are none — or if the torques cancel out — you can equate the initial and final angular momenta: \( I_i \omega_i = I_f \omega_f \). This equation allows you to solve for unknowns like final angular velocity or moment of inertia, especially when mass distribution changes. You must also be careful to analyze angular momentum relative to the same axis before and after the event. If the system is isolated and you account for all angular momentum contributions, the principle is guaranteed to hold.</li>
+
+    <li>Problems involving conservation of angular momentum often involve rotating systems interacting, such as a mass landing on a rotating disk or a person jumping onto a merry-go-round. In these problems, you often must compute the total initial and final angular momenta by summing contributions from each part of the system. Unlike energy, angular momentum can be conserved even if the collision is inelastic and energy is not. This makes it a powerful tool in collision problems, especially in rotational analogs to linear momentum scenarios. Always be sure to account for both moment of inertia and angular speed changes during the event.</li>
+  </ul>
+
+  <h4><strong>Tips and Conceptual Connections</strong></h4>
+  <ul class="bullet-list">
+    <li>Conservation of angular momentum connects directly to previous topics like moment of inertia and rotational kinetic energy. While moment of inertia determines how much rotational kinetic energy a body stores, it also determines how angular speed changes if the mass configuration shifts. This means angular momentum conservation often accompanies energy analysis — but it can be used even when energy isn’t conserved. Understanding both conservation laws together gives you a full picture of how systems behave before and after collisions or reconfigurations. This dual analysis is a hallmark of AP-level rotational mechanics.</li>
+
+    <li>This concept also builds a bridge toward orbital motion, which will be explored in Unit 7. In orbital mechanics, angular momentum explains why a planet moves faster when closer to a star and slower when farther away, even though no external torque is acting. This results in Kepler’s second law — equal areas in equal times — being a direct consequence of angular momentum conservation. So learning this principle now prepares students to master gravitational systems and celestial motion later. It shows that even simple conservation laws can explain complex natural phenomena.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Collisions Involving Rotational Motion</strong></h3>
+
+  <h4><strong>Angular Momentum Conservation in Rotational Collisions</strong></h4>
+  <ul class="bullet-list">
+    <li>In a rotational collision, if there is no net external torque, total angular momentum is conserved: \( L_i = L_f \). This is used when two rotating objects collide or interact, such as a particle sticking to a spinning disk. Even if mechanical energy is not conserved (as in inelastic collisions), angular momentum is still valid as long as the system is isolated.</li>
+
+    <li>Angular momentum for each object is calculated using \( L = I\omega \), and total angular momentum is the sum of all contributing parts. Be careful to include the angular momentum of any incoming particles using \( L = r \times p \) if they are not initially rotating. Make sure all quantities are measured relative to the same axis of rotation.</li>
+
+    <li>This principle allows you to solve for unknown angular speeds after collisions, such as when a mass drops onto a spinning disk. You set \( I_1\omega_1 + I_2\omega_2 = (I_1 + I_2)\omega_f \) when the objects rotate together after impact. This setup is especially common on AP exams in systems involving rotational symmetry and frictionless axles.</li>
+  </ul>
+
+  <h4><strong>Energy Considerations</strong></h4>
+  <ul class="bullet-list">
+    <li>Rotational collisions are often inelastic, meaning mechanical energy is not conserved. Some of the initial kinetic energy is transformed into thermal energy, sound, or deformation. Use energy conservation only if the problem states or implies an elastic interaction.</li>
+
+    <li>To check whether energy is conserved, compare initial and final rotational kinetic energies using \( K = \frac{1}{2}I\omega^2 \). A drop in total kinetic energy indicates an inelastic collision. However, angular momentum should still match exactly before and after, regardless of energy loss.</li>
+  </ul>
+
+  <h4><strong>Tips and Conceptual Connections</strong></h4>
+  <ul class="bullet-list">
+    <li>Always identify the axis about which angular momentum is being calculated. If a particle hits a rotating object off-center, use \( L = r \times p \) to include its contribution about the rotation axis. Students often forget this and assume only rotating objects contribute angular momentum.</li>
+
+    <li>Don’t assume energy conservation unless there is no sticking, heat, or deformation. Many AP collision problems involve sticking (like mass dropping onto a disk), which guarantees an inelastic collision. In such cases, angular momentum is your only reliable conservation tool.</li>
+
+    <li>This topic ties directly into earlier content like torque and moment of inertia. Changes in mass distribution or applied torques can affect angular velocity, but not total angular momentum in an isolated system. That’s why understanding \( L = I\omega \) and when to use it is so important here.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Torque and the Time Derivative of Angular Momentum</strong></h3>
+
+  <h4><strong>Fundamental Relationship</strong></h4>
+  <ul class="bullet-list">
+    <li>The rotational equivalent of Newton’s Second Law is \( \vec{\tau}_{\text{net}} = \frac{d\vec{L}}{dt} \), where torque changes angular momentum over time. This equation shows that angular momentum only changes if a net external torque is applied. It mirrors the linear law \( \vec{F}_{\text{net}} = \frac{d\vec{p}}{dt} \), linking force to momentum.</li>
+
+    <li>If the net external torque is zero, then \( \frac{d\vec{L}}{dt} = 0 \), meaning \( \vec{L} \) is conserved. This is the formal justification for the conservation of angular momentum discussed earlier. It emphasizes that torque is the cause of changes in rotational motion, just as force changes linear motion.</li>
+  </ul>
+
+  <h4><strong>Angular Impulse</strong></h4>
+  <ul class="bullet-list">
+    <li>Angular impulse is defined as the integral of torque over time: \( \vec{J}_{\text{angular}} = \int \vec{\tau}_{\text{net}} dt \). This gives the total change in angular momentum: \( \Delta \vec{L} = \vec{J}_{\text{angular}} \). You use this when torque is applied over a time interval to change an object’s spin.</li>
+
+    <li>In constant-torque situations, this simplifies to \( \tau \cdot \Delta t = \Delta L \), making it easy to solve for final angular velocity. This is especially useful in problems involving motors, pulleys, or any device applying torque over time. It’s directly parallel to linear impulse \( F \cdot \Delta t = \Delta p \).</li>
+  </ul>
+
+  <h4><strong>Tips and Conceptual Connections</strong></h4>
+  <ul class="bullet-list">
+    <li>Use \( \vec{\tau} = \frac{d\vec{L}}{dt} \) when torque is causing angular acceleration or when angular momentum is changing over time. In contrast, use conservation of \( \vec{L} \) only when torque is zero. This distinction is crucial in correctly setting up equations on the AP exam.</li>
+
+    <li>This law connects torque to angular acceleration via \( \tau = I\alpha \), since \( L = I\omega \) and \( \frac{dL}{dt} = I\frac{d\omega}{dt} = I\alpha \) (assuming constant \( I \)). Understanding this bridge helps unify kinematics, dynamics, and conservation laws into one system. It reinforces how rotational motion is governed by both kinematic relationships and fundamental Newtonian logic.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Orbital Angular Momentum and Orbits</strong></h3>
+
+  <h4><strong>Definition of Orbital Angular Momentum</strong></h4>
+  <ul class="bullet-list">
+    <li>Orbital angular momentum refers to the rotational motion of a mass moving along a curved trajectory, such as a planet orbiting a star or a satellite circling Earth. Even though the object may not be spinning on its own axis, it has angular momentum due to the way its linear velocity is positioned relative to a central point. The angular momentum is defined as \( \vec{L} = \vec{r} \times \vec{p} = m \vec{r} \times \vec{v} \), where \( \vec{r} \) is the position vector from the central point and \( \vec{v} \) is the velocity vector of the orbiting object.</li>
+
+    <li>For circular orbits, the angle between \( \vec{r} \) and \( \vec{v} \) is \( 90^\circ \), making \( \sin\theta = 1 \), and the magnitude of angular momentum simplifies to \( L = mrv \). This scalar form is often used in AP-level problems, especially when analyzing satellite motion or celestial mechanics. It allows you to connect an object’s mass, speed, and distance from the center of rotation in a clean, straightforward formula.</li>
+
+    <li>Orbital angular momentum depends on how fast the object is moving and how far it is from the central mass. This is why changing the radius of an orbit changes the angular velocity — when radius decreases, speed must increase to keep \( L \) constant. This behavior is directly observable in systems like planetary orbits and space probes changing trajectories using gravitational slingshots.</li>
+  </ul>
+
+  <h4><strong>Conservation of Orbital Angular Momentum</strong></h4>
+  <ul class="bullet-list">
+    <li>If no external torque acts on an orbiting body, its orbital angular momentum is conserved. This means \( L = mrv \) remains constant even if \( r \) and \( v \) individually change. Conservation explains why a comet speeds up as it approaches the Sun and slows down as it moves away — its motion adjusts to maintain constant angular momentum.</li>
+
+    <li>This principle underlies Kepler’s Second Law, which states that a planet sweeps out equal areas in equal times during its orbit. The constant sweeping of area is a geometric result of constant angular momentum. It reveals how simple Newtonian mechanics can explain complex astronomical observations made centuries ago.</li>
+
+    <li>In elliptical orbits, the angular momentum is still conserved even though the distance and speed vary continuously. The velocity is highest at perihelion (closest point) and lowest at aphelion (farthest point), perfectly balancing the changing radius. This delicate interplay is a consequence of rotational dynamics, not an external force actively controlling the orbit.</li>
+  </ul>
+
+  <h4><strong>Connections to Rotational Systems</strong></h4>
+  <ul class="bullet-list">
+    <li>Orbital angular momentum is conceptually identical to the angular momentum of a rotating object — both describe the rotational “effect” of motion. However, orbital motion involves curved linear paths around a point, not spinning about an axis. This distinction is important, but both systems follow the same conservation and torque principles.</li>
+
+    <li>The equation \( \vec{\tau} = \frac{d\vec{L}}{dt} \) still applies, meaning angular momentum only changes if there is an external torque. In orbital systems, central gravitational forces act along the radius and produce no torque, allowing \( \vec{L} \) to remain constant. This shows how torque, force direction, and angular momentum all work together in orbiting systems.</li>
+
+    <li>Understanding orbital angular momentum builds a strong foundation for gravitational physics in Unit 7. It ties together concepts like central forces, conservation laws, circular vs. elliptical motion, and angular speed changes. These ideas are tested frequently in AP free-response problems involving satellites or two-body systems.</li>
+  </ul>
+</div>
+
+
+
+<div class='note-section'>
+  <h3><strong>Practice Problem 1: Rotational Collision and Angular Momentum</strong></h3>
+  <p>
+    A uniform solid disk of mass \( M = 4.0 \, \text{kg} \) and radius \( R = 0.3 \, \text{m} \) is spinning freely at \( \omega_i = 12 \, \text{rad/s} \) on a frictionless axle. A \( 0.5 \, \text{kg} \) lump of clay is dropped vertically and sticks to the rim.
+  </p>
+
+  <h4><strong>Question & Solution</strong></h4>
+  <ul class="bullet-list">
+      <li><strong>(a) Find the final angular velocity of the system. </strong><br>
+      Since no external torque acts, angular momentum is conserved.  
+      \[
+      I_i = \frac{1}{2}MR^2, \quad I_f = \frac{1}{2}MR^2 + mR^2
+      \]
+      \[
+      \omega_f = \frac{I_i \omega_i}{I_f} = \frac{(0.5)(4)(0.3)^2 \cdot 12}{(0.5)(4)(0.3)^2 + (0.5)(0.3)^2}
+      \approx \frac{0.54}{0.585} \approx 9.23\, \text{rad/s}
+      \]
+    </li>
+
+      <li><strong>(b) Why is energy not conserved, but angular momentum is?  </strong><br>
+      The clay sticking is an inelastic process that dissipates energy as heat and deformation. However, no external torque is acting, so angular momentum is conserved. 
+    </li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Practice Problem 2: Rolling Sphere on an Incline</strong></h3>
+  <p>
+    A solid sphere (\( I = \frac{2}{5}mR^2 \)) with mass \( 2.5\, \text{kg} \) and radius \( 0.2\, \text{m} \) rolls without slipping down a ramp of height \( 1.5\, \text{m} \).
+  </p>
+
+  <h4><strong>Question & Solution</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>(a) What is its speed at the bottom?  </strong><br>
+      Use conservation of mechanical energy, including rotation: 
+      \[
+      mgh = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2 = \frac{7}{10}mv^2
+      \]
+      \[
+      v = \sqrt{\frac{10gh}{7}} = \sqrt{\frac{10(9.8)(1.5)}{7}} \approx \sqrt{21} \approx 4.58\, \text{m/s}
+      \]
+    </li>
+
+    <li><strong>(b) What is its angular speed at the bottom?  </strong><br>
+      Since it rolls without slipping:
+      \[
+      \omega = \frac{v}{R} = \frac{4.58}{0.2} \approx 22.9 \, \text{rad/s}
+      \]
+    </li>
+
+    <li><strong>(c) Why is it slower than a sliding block? </strong><br> 
+      Some of the gravitational energy becomes rotational kinetic energy. A sliding block converts all \( mgh \) into translational KE, reaching a speed of \( \sqrt{2gh} \approx 5.42 \, \text{m/s} \). The rolling object’s lower speed shows how moment of inertia affects motion.
+    </li>
+  </ul>
+</div>
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

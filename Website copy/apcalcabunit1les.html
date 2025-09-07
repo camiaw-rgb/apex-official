@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Calculus AB Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Calculus AB</h2>
+        <p>8 Units</p>
+      </div>
+
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 1: Limits and Continuity</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apcalcabunit1les.html">Notes</a>
+              <a href="apcalcabunit1.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apcalcabunit2les.html" class="unit-link">Unit 2: Differentiation: Definition and Fundamental Properties</a>
+        <a href="apcalcabunit3les.html" class="unit-link">Unit 3: Differentiation: Composite, Implicit, and Inverse Functions</a>
+        <a href="apcalcabtunit4les.html" class="unit-link">Unit 4: Contextual Applications of Differentiation</a>
+        <a href="apcalcabunit5les.html" class="unit-link">Unit 5: Analytical Applications of Differentiation</a>
+        <a href="apcalcabunit6les.html" class="unit-link">Unit 6: Integration and Accumulation of Change</a>
+ <a href="apcalcabunit7les.html" class="unit-link">Unit 7: Differential Equations</a>
+<a href="apcalcabunit8les.html" class="unit-link">Unit 8: Applications of Integration</a>
+      </div>
+    </aside>
+
+
+<!----- Notes Section -------->
+<div class='quiz'>
+  <h1><strong>Unit 1: Limits and Continuity</strong></h1>
+    <p>Students will learn explore how limits will allow them to solve problems involving change and to better understand mathematical reasoning about functions.</p>
+
+<div class='note-section'>
+  <h3><strong>Understanding Limits Conceptually</strong></h3>
+  <h4><strong>How Limits Help Us Handle Change at an Instant</strong></h4>
+  <ul class="bullet-list">
+    <li>Limits allow us to describe behavior at an exact moment, even when direct substitution fails. For example, velocity at a single instant cannot be measured directly but can be approached by taking smaller and smaller time intervals. This concept is essential for defining derivatives, which represent instantaneous rates of change. Without limits, we would only be able to talk about average change over intervals, not instantaneous change. This makes limits the bridge between algebraic functions and calculus concepts like slopes of tangent lines.</li>
+    <li>When a function has a “hole” or undefined point, the limit can still exist if values approach a specific number from both sides. This means that even if \( f(a) \) is undefined, \( \lim_{x \to a} f(x) \) can still give us meaningful information about the function’s behavior. This is especially useful for modeling physical systems that have temporary undefined states but predictable trends. In real-world applications, limits are used to handle abrupt changes in engineering, physics, and economics. Thus, the concept extends beyond math to describe nature’s instantaneous shifts.</li>
+    <li>Thinking of limits as “approaching” rather than “reaching” a value helps avoid misconceptions. For example, \(\lim_{x \to 0} \frac{\sin x}{x} = 1\) even though \( \frac{\sin 0}{0} \) is undefined. This mental shift allows us to analyze motion at a single point, changes in forces, or instantaneous growth rates without requiring the function to be defined there. This is a cornerstone of the calculus approach to change. Students must master this viewpoint to understand later topics like derivative definitions and l’Hôpital’s Rule.</li>
+    <li>Limits also give us a mathematical tool to analyze end behavior, where \( x \) approaches infinity or negative infinity. This is critical for understanding long-term trends, like how populations grow or how interest compounds over decades. In physics, this same reasoning is used to determine how an object behaves at extremely large distances or times. Whether analyzing a graph, a table, or a formula, limits give consistent results across representations. This flexibility makes them one of the most universally applicable tools in calculus.</li>
+    <li>In the AP Calculus AB course, limits set the foundation for all further work. Every definition of continuity, derivative, and integral builds on the precise understanding of limits. Mastery here prevents confusion in later units, especially when dealing with indeterminate forms or infinite processes. Because of their importance, College Board emphasizes multiple perspectives—numerical, graphical, analytical—to solidify the concept. A strong understanding at this stage means a smoother transition into more abstract topics like differential equations.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Definition and Properties of Limits</strong></h3>
+  <h4><strong>Limits in Various Representations</strong></h4>
+  <ul class="bullet-list">
+    <li>Limits can be represented and evaluated numerically (tables), graphically (plots), or algebraically (symbolic manipulation). Numerically, we approximate limits by computing function values at inputs increasingly close to the target value from both sides. Graphically, we look at the function’s behavior as \(x\) approaches a certain point and see if the \(y\)-values approach the same number. Algebraically, we use limit laws and algebraic simplifications to find exact values. Using multiple representations ensures deeper understanding and helps detect misleading patterns.</li>
+    <li>The formal notation for a limit is \( \lim_{x \to a} f(x) = L \), meaning that as \(x\) approaches \(a\), \(f(x)\) approaches \(L\). It is important to note that the limit only depends on behavior near \(a\), not the value at \(a\) itself. This distinction explains why limits can exist even if a function is undefined at the point. It also shows why a function can have a limit at a hole but not at a jump discontinuity. Recognizing these scenarios is essential for correct continuity analysis.</li>
+    <li>One-sided limits—\( \lim_{x \to a^-} f(x) \) and \( \lim_{x \to a^+} f(x) \)—examine approach from the left and right sides separately. For the overall two-sided limit to exist, these two values must be equal. When they are different, the function has a jump discontinuity at \(x=a\). This concept is key for piecewise functions, where behavior can differ drastically on each side of a boundary. AP exams often test one-sided limits to assess conceptual understanding.</li>
+    <li>The properties of limits include sum, difference, product, quotient, and constant multiple rules. For example, if \(\lim_{x \to a} f(x) = L\) and \(\lim_{x \to a} g(x) = M\), then \(\lim_{x \to a} [f(x) + g(x)] = L + M\). These rules allow complex limits to be broken down into simpler parts for computation. Mastery of these laws makes evaluating limits much faster and reduces reliance on calculators. College Board often integrates these rules into free-response problems requiring algebraic manipulation.</li>
+    <li>Some limits require techniques like factoring, rationalizing, or conjugates to simplify expressions before evaluating. These are especially common with indeterminate forms like \(0/0\). Knowing which algebraic approach to use comes from pattern recognition, such as factoring difference of squares or multiplying by a conjugate for square root expressions. Developing this skill early will make advanced limit techniques, like l’Hôpital’s Rule, easier later. Students should practice these until they can choose methods instinctively.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Estimating Limits from Tables and Graphs</strong></h3>
+  <h4><strong>Using Numerical and Graphical Representations</strong></h4>
+  <ul class="bullet-list">
+    <li>When a function is difficult to evaluate algebraically, limits can be approximated using tables of values. By picking \(x\)-values that approach the target number \(a\) from both sides and recording the corresponding \(f(x)\) values, we can observe whether they approach a single value \(L\). This method helps when functions involve radicals, absolute values, or other forms that complicate direct substitution. However, the accuracy of a table depends on how close the chosen \(x\)-values are to \(a\). On the AP exam, tables are often provided to test conceptual understanding of “approaching” rather than reaching a value.</li>
+    <li>Graphical estimation involves examining a plot of the function and observing the \(y\)-values as \(x\) approaches \(a\) from the left and right. If the left-hand and right-hand values approach the same height on the graph, the two-sided limit exists and equals that height. If they approach different heights, the limit does not exist due to a jump discontinuity. Graphs can also reveal infinite limits when the function approaches a vertical asymptote. This approach is particularly useful for visual learners and quick qualitative analysis.</li>
+    <li>One-sided limits can also be estimated from tables or graphs by restricting our approach to values less than \(a\) (left-hand) or greater than \(a\) (right-hand). For example, \( \lim_{x \to 3^-} f(x) \) might differ from \( \lim_{x \to 3^+} f(x) \) in a piecewise function. On a graph, one-sided limits correspond to the slope of approach from one side only. On a table, they correspond to values coming from just one direction. Understanding one-sided limits is crucial for analyzing discontinuities and applying the definition of continuity.</li>
+    <li>It is important to recognize when a table or graph suggests that a limit does not exist (DNE). This can happen if the \(y\)-values oscillate without settling on a single number, as in \(\sin(1/x)\) near \(x=0\). It can also occur if the values blow up toward infinity or negative infinity, indicating a vertical asymptote. Identifying these cases prevents incorrect assumptions when interpreting numerical or visual data. AP exam questions often mix cases where limits exist with those where they do not to test this skill.</li>
+    <li>While tables and graphs are excellent for estimation, they have limitations because they cannot provide exact limit values unless the function is simple. Rounding errors, poor graph resolution, or insufficiently close \(x\)-values can mislead conclusions. For this reason, numerical and graphical methods are often a first step, followed by algebraic techniques for confirmation. Understanding the strengths and weaknesses of these methods prepares students for solving limits in multiple ways. This also mirrors real-world problem solving, where experimental data and models must be reconciled.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Algebraic Properties of Limits</strong></h3>
+  <h4><strong>Limit Laws and Simplification Techniques</strong></h4>
+  <ul class="bullet-list">
+    <li>Limit laws provide rules for breaking down complicated limits into simpler pieces. If \(\lim_{x \to a} f(x) = L\) and \(\lim_{x \to a} g(x) = M\), then we can compute limits of sums, differences, products, quotients, and constant multiples directly: for example, \(\lim_{x \to a} [f(x) + g(x)] = L + M\). These rules hold as long as the individual limits exist and the operations are defined. Understanding and applying these laws allows for quick and accurate evaluation without needing a table or graph. This approach is tested heavily on AP free-response questions involving function combinations.</li>
+    <li>The **Direct Substitution Property** states that for polynomial and rational functions (where the denominator is nonzero at \(x = a\)), \(\lim_{x \to a} f(x) = f(a)\). This means we can simply plug \(a\) into the function to find the limit. For example, \(\lim_{x \to 2} (3x^2 - 5) = 3(4) - 5 = 7\). Recognizing when direct substitution applies saves significant time, especially on multiple-choice problems. However, this property fails for indeterminate forms like \(0/0\), requiring further algebraic work.</li>
+    <li>When direct substitution results in an indeterminate form such as \( \frac{0}{0} \), we must use algebraic simplification before evaluating. Common strategies include factoring and canceling, multiplying by a conjugate, or rewriting expressions using trigonometric identities. For example, \(\lim_{x \to 2} \frac{x^2 - 4}{x - 2}\) can be simplified by factoring to \(\frac{(x-2)(x+2)}{x-2} = x+2\), then substituting \(x = 2\) to get 4. This approach not only resolves undefined points but also reinforces connections to algebra skills from earlier courses.</li>
+    <li>Rationalizing is a key technique for limits involving square roots or cube roots that cause indeterminate forms. By multiplying numerator and denominator by the conjugate, we can often remove the radical and simplify. For instance, \(\lim_{x \to 0} \frac{\sqrt{x+4} - 2}{x}\) can be handled by multiplying by \(\frac{\sqrt{x+4} + 2}{\sqrt{x+4} + 2}\) to eliminate the square root in the numerator. This method is especially common in AP Calculus when working with physics-related functions and optimization problems. It also deepens understanding of rationalizing from Algebra 2.</li>
+    <li>Piecewise functions require evaluating the limit from each side of a boundary point separately, often using different algebraic rules on each piece. If the left-hand and right-hand limits match, the overall limit exists and equals that common value. If they differ, the limit does not exist, even if both one-sided limits are finite. Algebraic manipulation may be needed for each piece before comparing. This reinforces the connection between algebraic methods and the formal definition of a limit.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Formal Definition of a Limit (ε–δ)</strong></h3>
+  <h4><strong>Understanding the Precise Definition</strong></h4>
+  <ul class="bullet-list">
+    <li>The formal (epsilon–delta) definition of a limit provides a precise mathematical statement of what it means for \(\lim_{x \to a} f(x) = L\). In words, it says: For every small tolerance \(\varepsilon > 0\) around \(L\), we can find a small interval \(\delta > 0\) around \(a\) (excluding \(a\) itself) such that whenever \(0 < |x-a| < \delta\), we have \(|f(x) - L| < \varepsilon\). This definition removes any ambiguity from the informal idea of “approaching” a value. While AP Calculus AB does not expect students to prove limits using this method, understanding the logic strengthens conceptual clarity.</li>
+    <li>The \(\varepsilon\) represents how close the function’s output should be to the limit value \(L\), and the \(\delta\) represents how close the input must be to \(a\) to achieve that closeness in the output. This pairing ensures that the limit describes behavior *arbitrarily close* to the target value. It is not enough for values to be “close most of the time”; the definition requires this to hold for every possible small tolerance. This precision is essential in higher mathematics, where proofs must work for all cases without exceptions.</li>
+    <li>The condition \(0 < |x-a| < \delta\) excludes the case \(x = a\), which is important because the value of \(f(a)\) is irrelevant to whether the limit exists. This explains why limits can exist even when a function is undefined at \(a\) or when \(f(a)\) is different from the limit value. For example, a function could have a hole at \(x = 3\) but still have a limit there, because the surrounding values settle to a single number. This distinction is the foundation for understanding removable discontinuities in the continuity section.</li>
+    <li>Graphically, the \(\varepsilon\)–\(\delta\) definition describes how shrinking a horizontal interval around \(a\) (controlled by \(\delta\)) forces the vertical outputs of \(f(x)\) to stay within a horizontal band around \(L\) (controlled by \(\varepsilon\)). This gives a geometric way to visualize the definition: no matter how thin the horizontal band you draw around \(L\), you can find a matching vertical restriction around \(a\) so the function’s outputs remain inside that band. This visual helps connect abstract symbolic definitions to tangible graphs.</li>
+    <li>In AP Calculus AB, while you will not be asked to compute \(\delta\) given \(\varepsilon\), you may need to interpret statements or graphs in terms of the definition. For example, a question might ask whether a given \(\delta\) satisfies a particular \(\varepsilon\) for a specific function and limit. Being comfortable with this concept helps solidify why limit laws work and why continuity requires limits to match function values. Even if not directly tested in calculation form, this understanding improves logical reasoning in calculus problems.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Continuity</strong></h3>
+  <h4><strong>Definitions, Conditions, and Types of Discontinuities</strong></h4>
+  <ul class="bullet-list">
+    <li>A function \(f(x)\) is said to be continuous at a point \(x = a\) if three conditions are met: \(f(a)\) is defined, \(\lim_{x \to a} f(x)\) exists, and \(\lim_{x \to a} f(x) = f(a)\). This definition ensures there is no “break” in the graph at that point. Continuity means the graph can be drawn through \(x = a\) without lifting your pencil. If any of these three conditions fail, the function is discontinuous at that point. This test is applied repeatedly when analyzing piecewise functions or functions with possible holes or jumps.</li>
+    <li>Continuity over an interval means that the function is continuous at every point in that interval. Common examples include polynomial, exponential, and trigonometric functions, which are continuous everywhere on their domains. For rational functions, continuity is guaranteed except at points where the denominator equals zero. The domain of a function therefore plays a key role in determining where it is continuous. AP questions often ask you to identify all points of discontinuity in a given domain.</li>
+    <li>There are three main types of discontinuities: removable, jump, and infinite. A removable discontinuity occurs when a hole exists in the graph, but the limit exists—this can often be fixed by redefining the function at that point. A jump discontinuity occurs when the left- and right-hand limits exist but are not equal, as in piecewise functions with mismatched edges. An infinite discontinuity occurs when the function approaches positive or negative infinity near a vertical asymptote. Recognizing these helps in deciding which limit techniques to use.</li>
+    <li>The relationship between limits and continuity is direct: for a function to be continuous at a point, the two-sided limit must exist and equal the function’s value there. This is why understanding limits is essential before tackling continuity problems. When dealing with piecewise functions, you often have to compute limits from both sides to check for continuity at the “joining” points. If they match and equal the function value, the function is continuous at that point. If not, you can identify the exact type of discontinuity present.</li>
+    <li>Continuity has important real-world interpretations, particularly in modeling smooth physical processes. For example, in physics, position as a function of time is continuous for most realistic motions—objects do not teleport. In economics, continuous functions model gradual changes in cost, supply, or demand without sudden jumps. Recognizing where a model should be continuous helps determine if the chosen function is reasonable. On the AP exam, continuity is often tested alongside the Intermediate Value Theorem and differentiability conditions.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Squeeze Theorem</strong></h3>
+  <h4><strong>Reasoning and Applications</strong></h4>
+  <ul class="bullet-list">
+    <li>The Squeeze Theorem states that if \( g(x) \leq f(x) \leq h(x) \) for all \(x\) near \(a\) (except possibly at \(a\) itself), and if \( \lim_{x \to a} g(x) = \lim_{x \to a} h(x) = L \), then \( \lim_{x \to a} f(x) = L \). This means that if a function is “trapped” between two other functions that have the same limit, it must share that limit. The theorem is often used when direct substitution produces an indeterminate form and simple algebraic manipulation fails. It provides a rigorous way to evaluate limits of functions with oscillations or unusual forms.</li>
+    <li>One of the most famous applications is \(\lim_{x \to 0} \frac{\sin x}{x} = 1\), which is proven using the Squeeze Theorem with trigonometric bounds. In this case, \(\cos x \leq \frac{\sin x}{x} \leq 1\) for \(x\) near 0, and both bounding functions approach 1 as \(x \to 0\). Since the “trapped” function is squeezed between two functions converging to 1, it must also converge to 1. This limit is fundamental in defining derivatives of trigonometric functions. Without the Squeeze Theorem, this key result would be much harder to justify.</li>
+    <li>The theorem is particularly useful for handling limits involving oscillating functions like \(x \sin(\frac{1}{x})\) as \(x \to 0\). Even though \(\sin(\frac{1}{x})\) oscillates infinitely, multiplying by \(x\) shrinks the oscillations toward zero. By bounding \(x \sin(\frac{1}{x})\) between \(-|x|\) and \(|x|\), both of which approach 0, we can conclude that the original function’s limit is 0. This approach demonstrates how the Squeeze Theorem can tame functions that appear chaotic. Recognizing these cases is a skill AP often tests in conceptual multiple-choice questions.</li>
+    <li>Graphically, the theorem can be visualized by plotting the bounding functions \(g(x)\) and \(h(x)\) and seeing how \(f(x)\) is “trapped” between them as \(x\) approaches \(a\). As the gap between the bounds closes, \(f(x)\) is forced toward the same value. This picture helps students connect the algebraic inequality to the actual behavior of functions. It also reinforces that the theorem applies to both finite and infinite limits. AP questions may provide such graphs and ask for reasoning based on this trapping idea.</li>
+    <li>On the AP Calculus AB exam, the Squeeze Theorem is often tested in combination with other limit techniques, especially trigonometric and rational expressions. It may also be used indirectly in free-response questions where the bounding functions are implied by a physical model. Practicing with both pure math and real-world examples will make recognizing when to use the theorem more natural. The key is to identify a function that is difficult to evaluate directly but can be bounded by simpler ones. This strategic thinking is exactly what the College Board looks for in high-scoring responses.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Intermediate Value Theorem (IVT)</strong></h3>
+  <h4><strong>Statement, Conditions, and Applications</strong></h4>
+  <ul class="bullet-list">
+    <li>The Intermediate Value Theorem states: If \(f(x)\) is continuous on a closed interval \([a, b]\), and \(N\) is any number between \(f(a)\) and \(f(b)\), then there exists at least one \(c\) in \((a, b)\) such that \(f(c) = N\). This means continuous functions cannot skip over values—they must pass through all intermediate values between their endpoints. The theorem does not tell us *which* \(c\) works or how many such points there are, only that at least one exists. This is a powerful existence statement in both theoretical and applied calculus.</li>
+    <li>The most common AP exam application of IVT is proving that a function has a root in an interval. For example, if \(f(a)\) is negative and \(f(b)\) is positive, and \(f\) is continuous on \([a, b]\), then by IVT there is at least one \(c\) where \(f(c) = 0\). This reasoning is frequently used in problems involving polynomial or trigonometric equations. It is essential to first verify continuity before applying IVT, as the theorem does not hold for discontinuous functions. Omitting this step is a common AP exam mistake.</li>
+    <li>IVT connects directly to the definition of continuity: without continuity on \([a, b]\), a function could “jump” over \(N\) without ever touching it. This is why functions with jump or infinite discontinuities may fail IVT, even if their endpoints suggest a crossing. In practice, checking continuity often involves confirming that the function is polynomial, rational with a nonzero denominator, or trigonometric without asymptotes in the interval. Making this connection prevents incorrect applications of IVT in borderline cases.</li>
+    <li>Graphically, IVT can be visualized as a smooth curve connecting \((a, f(a))\) and \((b, f(b))\) without lifting the pencil. Any horizontal line between \(y = f(a)\) and \(y = f(b)\) must intersect the curve at least once. This visual reinforces why the theorem is guaranteed for continuous functions. In applied problems, this might represent temperature readings, population sizes, or profit levels—any of which must pass through all intermediate values between two measurements. Seeing this visually helps students trust the logic behind IVT.</li>
+    <li>On the AP exam, IVT is often embedded in multi-step problems, such as justifying the starting point for Newton’s Method or confirming the existence of a solution before approximation. A proper justification must include: (1) the function is continuous on the interval, (2) \(N\) is between \(f(a)\) and \(f(b)\), and (3) by IVT, there exists \(c \in (a, b)\) with \(f(c) = N\). Skipping any of these elements can lose credit. Practicing complete justifications is essential for securing points on free-response questions.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Limits Involving Infinity & Asymptotes</strong></h3>
+  <h4><strong>Horizontal and Vertical Asymptotes, End Behavior, and Limit Analysis</strong></h4>
+  <ul class="bullet-list">
+    <li>Limits involving infinity describe how a function behaves as \(x\) approaches very large positive or negative values, or how the output grows without bound near certain inputs. When we write \(\lim_{x \to \infty} f(x) = L\), it means the function gets arbitrarily close to \(L\) as \(x\) increases without bound. These limits are essential for determining long-term trends of models, such as population growth leveling off or cooling temperatures approaching room temperature. Understanding this concept provides the foundation for identifying horizontal asymptotes.</li>
+    <li>A horizontal asymptote occurs when \(\lim_{x \to \infty} f(x) = L\) or \(\lim_{x \to -\infty} f(x) = L\). For rational functions, the degree of the numerator and denominator determines whether a horizontal asymptote exists and what its equation is. If the degrees are equal, the horizontal asymptote is the ratio of leading coefficients; if the numerator’s degree is less, the asymptote is \(y=0\); if the numerator’s degree is greater, no horizontal asymptote exists (though there may be an oblique asymptote). On the AP exam, quickly determining these asymptotes saves time on multiple-choice questions.</li>
+    <li>Vertical asymptotes occur when the function approaches infinity or negative infinity as \(x\) approaches a specific value from one or both sides. Formally, \(\lim_{x \to a^-} f(x) = \pm \infty\) or \(\lim_{x \to a^+} f(x) = \pm \infty\) indicates a vertical asymptote at \(x = a\). These typically arise in rational functions where the denominator equals zero but the numerator does not, and also in certain logarithmic functions. Recognizing the difference between infinite limits (asymptotes) and discontinuities without infinite growth is key to accurate graph analysis.</li>
+    <li>For rational functions, limits at infinity can often be found by dividing all terms by the highest power of \(x\) in the denominator. This approach simplifies the expression so the dominant terms determine the end behavior. For example, \(\lim_{x \to \infty} \frac{3x^2 + 5}{2x^2 - 7} = \frac{3}{2}\) because the \(x^2\) terms dominate as \(x\) grows. This technique is frequently tested in both computational and conceptual questions on the AP exam, especially when combined with horizontal asymptote identification.</li>
+    <li>Some limits at infinity do not settle to a finite value but instead grow without bound, leading to statements like \(\lim_{x \to \infty} f(x) = \infty\). These cases often model uncontrolled growth or decay, such as exponential population increases or gravitational force near a point mass. AP questions may require recognizing when “infinite” is the correct conclusion and interpreting its real-world meaning. Understanding these scenarios ensures you can match the correct asymptotic behavior to both graphs and equations.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Connecting Limits to Derivatives</strong></h3>
+  <h4><strong>Limits as the Foundation of Instantaneous Change</strong></h4>
+  <ul class="bullet-list">
+    <li>The derivative is defined using limits, specifically as \(\lim_{h \to 0} \frac{f(x+h) - f(x)}{h}\). This formula represents the slope of the secant line between two points on a curve as the distance between them (\(h\)) shrinks to zero. As \(h\) approaches zero, the secant line becomes the tangent line, and the slope approaches the instantaneous rate of change. This direct dependence on limits means that without understanding limits, derivatives cannot be fully understood. This is why Unit 1 is foundational for the entire AP Calculus AB course.</li>
+    <li>Instantaneous rate of change is a concept that cannot be computed directly without limits, because we are asking for a rate over an interval of zero length. Limits allow us to approach this rate by considering ever-smaller intervals. In physics, this corresponds to velocity at a specific instant, as opposed to average velocity over a period of time. In economics, it might represent the marginal cost or marginal revenue at a specific production level. This shows how limits translate abstract definitions into measurable real-world quantities.</li>
+    <li>Limits also appear in the alternative definition of the derivative: \(\lim_{x \to a} \frac{f(x) - f(a)}{x-a}\). This form focuses on approaching a specific point \(a\) rather than shrinking an interval \(h\). Both forms are equivalent, and AP Calculus AB requires familiarity with each. Knowing both allows you to tackle different problem types and interpret derivative meaning in varied contexts. This duality reinforces the deep connection between approaching values (limits) and instantaneous change (derivatives).</li>
+    <li>The connection between limits and derivatives extends to differentiability and continuity. If a function has a derivative at a point, it must be continuous there, and for it to be continuous, the limit at that point must exist and equal the function’s value. This chain of reasoning—derivative → continuity → limit—shows how the concepts build on each other. On the AP exam, questions often test these relationships indirectly by asking about differentiability or continuity conditions. Mastering the limit foundations helps answer these quickly and accurately.</li>
+    <li>In later units, limits will also be used to define more advanced concepts like the definite integral (via Riemann sums) and to evaluate indeterminate forms using L’Hôpital’s Rule. These applications rely on the same core idea: limits describe what happens as a process continues infinitely close to a target value. By solidifying your understanding of limits now, you will be better prepared to apply them seamlessly to derivatives, integrals, and beyond. This long-term payoff is exactly why Unit 1 is considered one of the most important in AP Calculus AB.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Example Problem 1: Evaluating a Limit Involving Infinity</strong></h3>
+  <h4><strong>Problem</strong></h4>
+  <p>Evaluate: \[
+  \lim_{x \to \infty} \frac{5x^3 - 2x + 7}{10x^3 + 4x^2 - 8}
+  \]</p>
+
+  <h4><strong>Step-by-Step Solution</strong></h4>
+    <p><strong>Step 1:</strong> Identify the highest power of \(x\) in the expression. Here, both numerator and denominator have a highest power of \(x^3\).</p>
+    <p><strong>Step 2:</strong> Divide every term in the numerator and denominator by \(x^3\). This gives:
+      \[
+      \frac{5 - \frac{2}{x^2} + \frac{7}{x^3}}{10 + \frac{4}{x} - \frac{8}{x^3}}
+      \]</p>
+    <p><strong>Step 3:</strong> Apply the limit as \(x \to \infty\). All terms with \(1/x\), \(1/x^2\), or \(1/x^3\) go to 0. This leaves:
+      \[
+      \frac{5}{10}
+      \]</p>
+    <p><strong>Step 4:</strong> Simplify to get:
+      \[
+      \lim_{x \to \infty} \frac{5x^3 - 2x + 7}{10x^3 + 4x^2 - 8} = \frac{1}{2}
+      \]</p>
+    <p><strong>Final Answer:</strong> The limit is \(\frac{1}{2}\), which also means the horizontal asymptote is \(y = \frac{1}{2}\).</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Example Problem 2: Applying the Intermediate Value Theorem</strong></h3>
+  <h4><strong>Problem</strong></h4>
+  <p>Let \(f(x) = x^3 - 4x + 1\). Show that \(f(x) = 0\) has at least one real root between \(x = 1\) and \(x = 2\) using the Intermediate Value Theorem (IVT).</p>
+
+  <h4><strong>Step-by-Step Solution</strong></h4>
+ 
+    <p><strong>Step 1:</strong> Confirm continuity. Since \(f(x)\) is a polynomial, it is continuous for all real numbers, including the interval \([1, 2]\).</p>
+    <p><strong>Step 2:</strong> Evaluate the function at the endpoints:
+      \[
+      f(1) = 1^3 - 4(1) + 1 = -2
+      \]
+      \[
+      f(2) = 2^3 - 4(2) + 1 = 1
+      \]</p>
+    <p><strong>Step 3:</strong> Identify the target value \(N\). We want to find where \(f(x) = 0\), so \(N = 0\).</p>
+    <p><strong>Step 4:</strong> Check the IVT condition: \(f(1) = -2 < 0\) and \(f(2) = 1 > 0\), so 0 lies between \(-2\) and \(1\).</p>
+    <p><strong>Step 5:</strong> Apply the IVT: Since \(f(x)\) is continuous on \([1, 2]\) and \(0\) is between \(f(1)\) and \(f(2)\), there exists at least one \(c \in (1, 2)\) such that \(f(c) = 0\).</p>
+    <p><strong>Final Answer:</strong> By IVT, \(f(x) = 0\) has at least one real root in the interval \((1, 2)\).</p>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Common Misconceptions</strong></h3>
+  <h4><strong>Frequent Errors and How to Avoid Them</strong></h4>
+
+    <p><strong>1. Confusing a function’s value with its limit:</strong> Many students incorrectly believe that \(\lim_{x \to a} f(x)\) must equal \(f(a)\). In reality, the limit depends only on the values of \(f(x)\) as \(x\) approaches \(a\), not the actual value at \(a\). This means a function can have a limit at a point even if it’s undefined there or has a different value. This misunderstanding is common in removable discontinuity problems. Always check the definition of continuity to see when the two match.</p>
+    <p><strong>2. Assuming all functions are continuous:</strong> Students often forget to verify continuity before applying the Intermediate Value Theorem or performing derivative-related calculations. While polynomials and basic trig functions are continuous everywhere in their domains, rational functions, logarithms, and radicals have domain restrictions that can create discontinuities. Applying continuity-based theorems without checking can lead to false conclusions. Always check the function’s domain and type before assuming continuity.</p>
+    <p><strong>3. Misinterpreting limits that do not exist:</strong> If the left-hand and right-hand limits differ, the two-sided limit does not exist, even if both sides are finite. Some students incorrectly average these values or choose one side arbitrarily. Similarly, oscillating behavior or infinite growth means the limit does not exist in the finite sense. The AP exam often tests this with piecewise functions or oscillatory functions like \(\sin(1/x)\).</p>
+    <p><strong>4. Thinking vertical asymptotes are discontinuities where limits exist:</strong> At a vertical asymptote, the limit is infinite (positive or negative), not a finite number. Some students mistakenly report the asymptote’s equation as the limit value. Infinite limits describe the function’s behavior, but they do not mean the limit “exists” in the finite sense. The AP exam expects precise language here: say “the limit is \(+\infty\)” rather than “the limit exists.”</p>
+    <p><strong>5. Using the Squeeze Theorem incorrectly:</strong> A common mistake is trying to apply the Squeeze Theorem without having both bounding functions approach the same limit. For the theorem to work, \(g(x) \leq f(x) \leq h(x)\) must be valid near \(a\) and both \(\lim_{x \to a} g(x)\) and \(\lim_{x \to a} h(x)\) must equal the same value \(L\). If either bound has a different limit, the theorem cannot be applied. On AP questions, make sure you clearly state the bounding functions and verify their limits match.</p>
+    <p><strong>6. Forgetting the conditions for the Intermediate Value Theorem:</strong> Many students state IVT conclusions without verifying continuity on the closed interval. The theorem fails for discontinuous functions, even if the endpoint values suggest a crossing. On free-response problems, omitting the continuity check usually costs a point. Always include: “Since \(f(x)\) is continuous on \([a,b]\) and \(N\) is between \(f(a)\) and \(f(b)\), by IVT there exists \(c\) in \((a,b)\) such that \(f(c) = N\).”</p>
+    <p><strong>7. Ignoring domain restrictions when evaluating limits:</strong> Even if a limit exists mathematically, it is meaningless if \(x\) approaches a value outside the function’s domain. For example, \(\lim_{x \to -2} \sqrt{x+3}\) is undefined for \(x < -3\). Students sometimes plug in values or draw graphs without checking if the function is valid there. On AP problems, be sure your approach point lies within or at the boundary of the domain.</p>
+
+</div>
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

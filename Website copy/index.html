@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial scale=1.0">
+     <title>APEX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+     rel="stylesheet">
+          <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+     </head>
+    <body>
+    <section class="header">
+    <nav>
+        <a href="index.html"><img src="images/logo6.png" class="logo"></a>
+  <div class="nav-links" id="navLinks">
+<i class="fa fa-times" onclick="hideMenu()"></i>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="courses.html">COURSES</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </div>
+<i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+    
+<div class= "text-box">
+ <h1>APEX: Excel at your APs</h1> 
+<p>Where we help you climb steadily, so every step brings you closer to your best score.</p> <a href="about.html"class="hero-btn">Visit Us to Know More</a>
+ </div>  
+</section>
+        
+<!------course-------->
+        
+<section class="course">
+<h2>Courses We Offer</h2>
+<p>Make learning easier with no stress, just smarter studying.</p>
+    
+    <div class="row">
+        <a href="math.html" class="course-link">
+        <div class="course-col">
+            <h3>Mathematics</h3>
+            <p>AP Calculus AB, AP Calculus BC, <br>AP Precalculus, AP Statistics<br><br></p>
+        </div>
+            <a href="science.html" class="course-link">
+         <div class="course-col">
+            <h3>Science</h3>
+            <p>AP Biology, AP Environmental Science, <br>AP Physics C, AP Physics 1, AP Psychology<br><br></p>
+        </div>
+                <a href="history.html" class="course-link">
+         <div class="course-col">
+            <h3>Social Studies</h3>
+            <p>AP Macroeconomics, AP Microeconomics, AP U.S Government & Politics, AP U.S History, AP World History</p>
+        </div>
+                    </div>
+</section>
+  
+<!-------- testimonials -------->
+    
+    <section class="testimonials">
+        <h2>What Our Users Say</h2>
+        <p>See what students are saying about how APEX makes studying for APs simpler, clearer, and more effective.</p>
+        
+        <div class="row">
+            <div class="testimonial-col">
+                <img src="images/user1.jpg">
+                <div>
+                    <p>Apex has changed the way I study. The notes are detailed but easy to understand, and the practice questions actually feel like real AP exam problems + there's a lot of questions to really practice on.</p>
+                    <h4>Andrew L.</h4>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+            </div>
+           <div class="testimonial-col">
+                <img src="images/user2.jpg">
+                <div>
+                    <p>APEX makes studying easier for me since I don't have to spend my time trying to find practice problems or make notes. The explanations for each question are really insightful too.</p>
+                    <h4>Yena P.</h4>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+            </div>
+        </div>
+ </section>
+        
+<!------ Call to Action ------>
+<section class="cta">
+       <h1>Start Learning Today</h1> 
+        <a href="courses.html" class="hero-btn">TAKE ME THERE!</a>
+        </section>
+        
+        
+<!------JavaScript for Toggle Menu-------->
+        
+ <script>
+
+ var navLinks = document.getElementById("navLinks");
+function showMenu(){
+ navLinks.style.right = "0";
+}
+function hideMenu(){
+ navLinks.style.right = "-200px";
+}
+            </script>
+           
+</body>
+</html>

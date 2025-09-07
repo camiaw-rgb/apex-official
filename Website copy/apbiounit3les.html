@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Biology Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+
+  <div class="container">
+
+    <!-- Sidebar -->
+   <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Biology</h2>
+        <p>8 Units</p>
+      </div>
+
+<a href="apbiounit1les.html" class="unit-link">Unit 1: Chemistry of Life</a>
+<a href="apbiosunit2les.html" class="unit-link">Unit 2: Cell Structure and Function</a>
+      <div class="unit-list">
+  <div class="unit-static">
+        <h3>Unit 3: Cellular Energetics</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apbiounit3les.html">Notes</a>
+              <a href="apbiounit3.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+ <a href="apbiounit4les.html" class="unit-link">Unit 4: Cell Communication and Cell Cycle</a>
+ <a href="apbiounit5les.html" class="unit-link">Unit 5: Heredity</a>
+        <a href="apbiounit6les.html" class="unit-link">Unit 6: Gene Expression and Regulation</a>
+ <a href="apbiounit7les.html" class="unit-link">Unit 7: Natural Selection</a>
+<a href="apbiounit8les.html" class="unit-link">Unit 8: Ecology</a>
+      </div>
+    </aside>
+
+    <!-- Notes Section -->
+<div class='quiz'>
+  <h1><strong>Unit 3: Cellular Energetics</strong></h1>
+    <p>Students will learn about the concept of energy capture and usage, how cells interact with their environment, and how fundamental biological processes such as photosynthesis and cellular respiration work.</p>
+
+<div class='note-section'>
+  <h3><strong>Enzyme Structure</strong></h3>
+
+  <h4><strong>Composition and Organization</strong></h4>
+  <ul class="bullet-list">
+    <li>Enzymes are primarily globular proteins composed of one or more polypeptide chains folded into a specific three-dimensional shape. The folding pattern is determined by the sequence of amino acids (primary structure), which influences secondary, tertiary, and sometimes quaternary structures. This precise folding creates an active site uniquely suited for binding specific substrates.</li>
+    <li>The active site is a specialized region where substrate molecules bind and undergo chemical transformation. It contains amino acid side chains positioned to stabilize the substrate and lower activation energy for the reaction. Any alteration in amino acid composition within the active site can significantly reduce or eliminate enzyme function.</li>
+    <li>Many enzymes require non-protein components for full activity, called cofactors (inorganic ions like Mg²⁺, Fe²⁺) or coenzymes (organic molecules such as NAD⁺, FAD, vitamins). These molecules may help stabilize enzyme structure, participate in the reaction, or assist with substrate binding.</li>
+    <li>Some enzymes consist of multiple subunits, forming quaternary structures where each subunit can contribute to the active site or regulatory binding sites. This arrangement allows cooperative effects, where the binding of a substrate to one subunit influences the activity of others, as seen in hemoglobin (though not a classic enzyme, it follows similar cooperative principles).</li>
+    <li>The enzyme’s structural stability is maintained by hydrogen bonds, ionic interactions, hydrophobic effects, and sometimes covalent disulfide bonds. Environmental conditions such as pH, temperature, and salinity can disrupt these interactions, leading to denaturation and loss of function.</li>
+  </ul>
+
+  <h4><strong>Specificity and Recognition</strong></h4>
+  <ul class="bullet-list">
+    <li>Enzyme specificity is determined by the compatibility between the active site shape and the substrate’s structure. The “lock-and-key” model suggests a rigid fit, while the “induced fit” model describes slight conformational changes in the enzyme upon substrate binding. The induced fit model better explains how enzymes stabilize the transition state.</li>
+    <li>Side chain chemistry in the active site determines which substrates can bind and which reactions can be catalyzed. Hydrophobic residues may exclude polar molecules, while charged residues can attract or repel specific ions. This fine-tuning ensures metabolic pathways proceed in a controlled, regulated manner.</li>
+    <li>Enzyme-substrate interactions are stabilized by weak, reversible bonds such as hydrogen bonds, van der Waals forces, and ionic interactions. These allow binding to be strong enough for catalysis but weak enough to release the product after the reaction.</li>
+    <li>Enzyme recognition can be highly selective, allowing discrimination between very similar molecules. For example, DNA polymerases can distinguish between ribonucleotides and deoxyribonucleotides, ensuring accurate DNA replication.</li>
+    <li>Specificity also applies to stereochemistry: some enzymes only bind one enantiomer of a substrate, which is critical in biochemical pathways where only one stereoisomer is biologically active.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Enzyme Catalysis</strong></h3>
+
+  <h4><strong>Mechanism of Action</strong></h4>
+  <ul class="bullet-list">
+    <li>Enzymes accelerate reactions by lowering the activation energy — the energy barrier that must be overcome for reactants to form products. They achieve this by stabilizing the transition state, positioning reactants optimally, and providing an environment conducive to the reaction.</li>
+    <li>Substrate molecules bind to the active site, forming the enzyme-substrate complex. This complex positions substrates in close proximity and correct orientation for bond-breaking and bond-forming events. The transition state is stabilized by interactions between substrate atoms and active site residues.</li>
+    <li>Enzymes may participate directly in the reaction through temporary covalent bonding with the substrate. For example, in serine proteases, the serine residue in the active site forms a transient bond with the peptide being cleaved.</li>
+    <li>After the reaction occurs, the enzyme releases the product(s) and returns to its original conformation. This regeneration allows enzymes to be reused multiple times, making them highly efficient catalysts.</li>
+    <li>Enzyme catalysis is reversible — enzymes can catalyze both the forward and reverse reactions, depending on the concentration of reactants and products. The direction depends on the free energy change (\( \Delta G \)) of the reaction, not the enzyme itself.</li>
+  </ul>
+
+  <h4><strong>Factors Affecting Catalysis</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Substrate concentration</strong>: Increasing substrate concentration increases reaction rate until enzymes become saturated. At saturation, all active sites are occupied, and reaction rate plateaus at \( V_{\text{max}} \).</li>
+    <li><strong>Enzyme concentration</strong>: Increasing enzyme concentration, if substrate is abundant, increases reaction rate proportionally. Cells can regulate enzyme levels to adjust metabolic flux as needed.</li>
+    <li><strong>Temperature</strong>: Higher temperatures increase kinetic energy and reaction rates up to an optimum point, beyond which denaturation reduces activity. Low temperatures slow molecular motion and lower reaction rates without denaturation.</li>
+    <li><strong>pH</strong>: Each enzyme has an optimal pH range that maintains active site integrity and charge distribution. Deviations can alter ionization of active site residues and disrupt substrate binding.</li>
+    <li><strong>Inhibitors</strong>: Competitive inhibitors bind to the active site and block substrate access, while noncompetitive inhibitors bind elsewhere, changing the enzyme’s shape. Both can reduce reaction rate, but only competitive inhibition can be overcome by increasing substrate concentration.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Environmental Impacts on Enzyme Function</strong></h3>
+
+  <h4><strong>Temperature Effects</strong></h4>
+  <ul class="bullet-list">
+    <li>Temperature influences the kinetic energy of molecules, which affects how often enzyme and substrate collide. As temperature rises toward an optimum, collisions increase, speeding up reactions. Beyond the optimal range, excessive heat disrupts hydrogen bonds and hydrophobic interactions, causing denaturation and loss of active site shape.</li>
+    <li>Low temperatures slow down molecular motion, reducing collision frequency between enzyme and substrate. This does not usually cause permanent damage; enzyme activity can recover when temperature returns to normal. This is why refrigeration slows food spoilage — enzyme-driven decomposition processes occur much more slowly in the cold.</li>
+    <li>Enzymes adapted to different environments have distinct temperature optima. For example, thermophilic bacteria in hot springs have enzymes stable at high temperatures, while Antarctic fish have enzymes adapted to near-freezing waters, functioning poorly at room temperature.</li>
+    <li>Thermal stability often correlates with protein structure; enzymes adapted to heat may have more disulfide bonds or stronger hydrophobic cores. These structural adaptations prevent denaturation under extreme thermal conditions.</li>
+    <li>Sudden temperature changes can cause partial unfolding that temporarily reduces enzyme efficiency. Cells may use heat shock proteins to refold and stabilize enzymes after stress.</li>
+  </ul>
+
+  <h4><strong>pH Effects</strong></h4>
+  <ul class="bullet-list">
+    <li>pH affects the ionization state of amino acid residues in the active site and on the substrate. Even slight deviations from optimal pH can weaken substrate binding or disrupt catalytic activity. Each enzyme has an optimal pH range based on its environment and function.</li>
+    <li>For example, pepsin in the stomach works best at pH 2, matching the acidic gastric fluid, while trypsin in the small intestine works best near pH 8. This reflects adaptation to different parts of the digestive tract.</li>
+    <li>Shifts in pH can cause denaturation if ionic bonds and hydrogen bonds maintaining enzyme structure are broken. This can lead to irreversible loss of catalytic activity.</li>
+    <li>Cells maintain stable pH through buffers, such as bicarbonate in blood, to prevent enzyme malfunction from acid-base imbalances. A disrupted pH balance can halt essential metabolic pathways.</li>
+    <li>Local pH differences within cellular compartments — like acidic lysosomes vs. neutral cytosol — ensure that enzymes function only where needed, preventing harmful uncontrolled activity.</li>
+  </ul>
+
+  <h4><strong>Salt Concentration and Chemical Disruptors</strong></h4>
+  <ul class="bullet-list">
+    <li>Salt concentration affects electrostatic interactions within proteins and between enzyme and substrate. Moderate salt can stabilize structure, but extreme levels can compete with intramolecular ionic bonds, leading to denaturation.</li>
+    <li>High salinity environments, like salt lakes, host halophilic organisms whose enzymes require high salt for proper folding. These enzymes lose structure in low-salt conditions.</li>
+    <li>Heavy metals such as lead or mercury can bind to sulfhydryl groups in enzymes, distorting their structure and inactivating them. This is why such metals are toxic even at low levels.</li>
+    <li>Organic solvents and detergents can disrupt hydrophobic interactions in enzyme cores, unfolding the protein. Laboratory protocols often exploit this to intentionally denature enzymes.</li>
+    <li>Cells may produce protective proteins, such as metallothioneins, to bind and neutralize harmful ions before they damage enzymes.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Cellular Energy</strong></h3>
+
+  <h4><strong>ATP as the Energy Currency</strong></h4>
+  <ul class="bullet-list">
+    <li>ATP (adenosine triphosphate) stores and transfers energy within cells. Its high-energy phosphate bonds, particularly the terminal bond, release energy upon hydrolysis to ADP and inorganic phosphate. This energy powers cellular processes such as active transport, biosynthesis, and mechanical work.</li>
+    <li>ATP hydrolysis is exergonic, releasing about -7.3 kcal/mol under standard conditions. Coupling ATP hydrolysis to endergonic reactions allows those reactions to proceed spontaneously. For example, the synthesis of glutamine from glutamate and ammonia is driven by ATP hydrolysis.</li>
+    <li>ATP is regenerated primarily through cellular respiration and, in plants, photosynthesis. This regeneration is crucial because a typical cell recycles its entire ATP pool in less than a minute under high demand.</li>
+    <li>The ATP/ADP ratio is a key indicator of a cell’s energy status. High ATP/ADP signals energy sufficiency, inhibiting catabolic pathways, while low ATP/ADP triggers pathways that generate ATP.</li>
+    <li>ATP can also act as an allosteric regulator for enzymes, binding to sites other than the active site to modulate enzyme activity in response to energy needs.</li>
+  </ul>
+
+  <h4><strong>Energy Transformations</strong></h4>
+  <ul class="bullet-list">
+    <li>Cells follow the first law of thermodynamics: energy cannot be created or destroyed, only transformed. In biological systems, chemical energy in nutrients or sunlight is converted into ATP, heat, and other usable forms.</li>
+    <li>The second law of thermodynamics states that energy transformations increase entropy. Cells counteract local entropy increases by coupling them to processes that increase disorder overall, like releasing heat into the environment.</li>
+    <li>Exergonic reactions release free energy (\( \Delta G < 0 \)), while endergonic reactions require energy input (\( \Delta G > 0 \)). Enzymes facilitate both by lowering activation energy without altering \( \Delta G \).</li>
+    <li>Energy coupling often involves redox reactions, where electrons are transferred between molecules. These transfers are central to processes like oxidative phosphorylation and photosynthetic electron transport.</li>
+    <li>Intermediates like NADH and FADH₂ act as electron carriers, linking catabolic pathways to the electron transport chain where their stored energy is used to make ATP.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Photosynthesis — Overview</strong></h3>
+
+  <h4><strong>Purpose and Importance</strong></h4>
+  <ul class="bullet-list">
+    <li>Photosynthesis is the process by which autotrophs convert light energy into chemical energy stored in glucose and other organic molecules. This transformation supports nearly all life by providing both food and oxygen. Without it, ecosystems would lack a primary energy input, leading to the collapse of food webs.</li>
+    <li>It is the foundation of the carbon cycle, removing CO₂ from the atmosphere and incorporating it into carbohydrates. This process helps regulate global climate and atmospheric composition. In modern times, photosynthesis also plays a role in offsetting human-caused carbon emissions.</li>
+    <li>In plants, photosynthesis occurs primarily in chloroplasts within mesophyll cells of leaves. Chloroplasts contain the pigment chlorophyll, which captures light energy. These organelles have a double membrane and internal thylakoid membranes where the light-dependent reactions occur.</li>
+    <li>Photosynthesis can be divided into two main stages: light-dependent reactions (which produce ATP and NADPH) and the Calvin cycle (which uses ATP and NADPH to fix carbon into sugars). This separation allows plants to efficiently capture and store energy in a controlled manner.</li>
+    <li>Overall, the general equation is \( 6CO_2 + 6H_2O + \text{light energy} \rightarrow C_6H_{12}O_6 + 6O_2 \). This equation summarizes the net transformation but hides the complexity of the individual biochemical pathways involved.</li>
+  </ul>
+
+  <h4><strong>Energy Flow and Conversion</strong></h4>
+  <ul class="bullet-list">
+    <li>Light energy is absorbed by pigments and converted into chemical energy in the form of ATP and NADPH. These molecules then serve as energy carriers for the Calvin cycle. This two-step energy flow ensures that the energy captured from sunlight is stored in stable, usable forms.</li>
+    <li>The process obeys the first law of thermodynamics — energy is not created, but transformed from light to chemical energy. However, due to inefficiencies such as heat loss, only a fraction of incoming sunlight is stored in glucose.</li>
+    <li>ATP provides immediate energy for endergonic reactions, while NADPH provides high-energy electrons needed for reducing carbon in the Calvin cycle. Both are produced exclusively in the light-dependent stage.</li>
+    <li>Photosynthesis is an anabolic process, meaning it builds complex molecules from simpler ones. The energy for this synthesis is directly supplied by the ATP and NADPH generated during light capture.</li>
+    <li>Any disruption in the production of ATP or NADPH — such as pigment damage or lack of water for photolysis — will limit sugar production, ultimately impacting plant growth and survival.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Photosynthesis — Light-Dependent Reactions</strong></h3>
+
+  <h4><strong>Location and Overview</strong></h4>
+  <ul class="bullet-list">
+    <li>The light-dependent reactions occur in the thylakoid membranes of chloroplasts. These membranes contain photosystems, protein complexes that capture and convert light energy into chemical energy. The reactions require direct sunlight to proceed.</li>
+    <li>There are two major photosystems: Photosystem II (PSII) and Photosystem I (PSI), named in order of discovery, not sequence. PSII functions first, capturing photons to excite electrons for the electron transport chain.</li>
+    <li>Water molecules are split in PSII during photolysis, producing oxygen gas as a byproduct, electrons to replace those lost in PSII, and protons that contribute to a proton gradient. This oxygen is the source of nearly all atmospheric O₂.</li>
+    <li>Electrons flow through the electron transport chain (ETC) from PSII to PSI, releasing energy used to pump protons into the thylakoid lumen. This establishes an electrochemical gradient that drives ATP synthesis.</li>
+    <li>PSI captures photons to re-energize electrons, which are then transferred to NADP⁺ reductase to form NADPH. This step completes the production of both ATP and NADPH for the Calvin cycle.</li>
+  </ul>
+
+  <h4><strong>ATP and NADPH Production</strong></h4>
+  <ul class="bullet-list">
+    <li>ATP is produced by ATP synthase through chemiosmosis — protons flow down their gradient from the thylakoid lumen into the stroma, driving phosphorylation of ADP. This mechanism is similar to ATP production in mitochondria during oxidative phosphorylation.</li>
+    <li>NADPH is generated when high-energy electrons from PSI are transferred to NADP⁺, reducing it. This molecule will be used to provide reducing power in the Calvin cycle.</li>
+    <li>In non-cyclic electron flow (the primary pathway), both ATP and NADPH are produced, and oxygen is released as a byproduct. This is the most common pathway in plants under normal light conditions.</li>
+    <li>In cyclic electron flow, electrons from PSI are redirected back into the ETC instead of reducing NADP⁺. This produces additional ATP without making NADPH or oxygen, balancing the ATP/NADPH ratio for the Calvin cycle’s needs.</li>
+    <li>Regulation of cyclic vs. non-cyclic flow allows plants to adjust their energy production based on environmental conditions and metabolic demand, maintaining efficiency in photosynthesis.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Photosynthesis — Calvin Cycle (Light-Independent Reactions)</strong></h3>
+
+  <h4><strong>Purpose and Location</strong></h4>
+  <ul class="bullet-list">
+    <li>The Calvin cycle is the set of light-independent reactions in photosynthesis that synthesizes carbohydrates from carbon dioxide using ATP and NADPH. It takes place in the stroma of chloroplasts, where enzymes facilitate the stepwise fixation and reduction of CO₂. Even though it does not require light directly, it depends entirely on the ATP and NADPH from the light-dependent reactions.</li>
+    <li>This process is anabolic, building larger molecules from smaller precursors, and it is critical for producing glucose and other carbohydrates that serve as primary energy sources for the plant. Without it, the energy captured in light-dependent reactions would not be converted into stable, storable forms.</li>
+    <li>The Calvin cycle is regulated by environmental conditions and energy availability, ensuring it operates efficiently only when sufficient ATP, NADPH, and CO₂ are present. This prevents wasteful energy expenditure when photosynthetic conditions are poor.</li>
+    <li>By fixing atmospheric CO₂, the Calvin cycle plays an essential role in the global carbon cycle, contributing to long-term carbon storage in plant biomass. It is also indirectly responsible for supporting heterotrophic life forms that depend on plant-derived carbohydrates.</li>
+    <li>Understanding the Calvin cycle is key for predicting plant productivity and for engineering crops with higher photosynthetic efficiency to address food security concerns.</li>
+  </ul>
+
+  <h4><strong>Stages of the Calvin Cycle</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Carbon Fixation:</strong> CO₂ is attached to a five-carbon sugar, ribulose bisphosphate (RuBP), by the enzyme Rubisco. This produces an unstable six-carbon intermediate that immediately splits into two molecules of 3-phosphoglycerate (3-PGA). This step is the entry point for inorganic carbon into the biosphere.</li>
+    <li><strong>Reduction Phase:</strong> ATP and NADPH are used to convert 3-PGA into glyceraldehyde-3-phosphate (G3P), a high-energy three-carbon sugar. ATP provides the energy, while NADPH donates electrons for the reduction process. Two G3P molecules are eventually combined to form glucose and other carbohydrates.</li>
+    <li><strong>Regeneration of RuBP:</strong> The cycle must regenerate RuBP so it can continue fixing CO₂. This step uses ATP to rearrange G3P molecules into the original five-carbon RuBP, allowing the cycle to proceed continuously.</li>
+    <li>For every three CO₂ molecules fixed, the Calvin cycle produces one net G3P molecule, using 9 ATP and 6 NADPH. This high energy demand underscores the importance of the light-dependent reactions in supplying the necessary fuel.</li>
+    <li>Disruptions to any stage — such as Rubisco inhibition by oxygen in photorespiration — can significantly reduce photosynthetic efficiency and carbohydrate output.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Cellular Respiration — Overview</strong></h3>
+
+  <h4><strong>Purpose and Importance</strong></h4>
+  <ul class="bullet-list">
+    <li>Cellular respiration is the process by which cells break down glucose and other organic molecules to release energy in the form of ATP. It is essential for fueling metabolic processes, growth, and maintenance in both autotrophs and heterotrophs. Without it, cells could not perform essential functions such as biosynthesis, active transport, and cell division.</li>
+    <li>This process occurs in multiple stages — glycolysis, pyruvate oxidation, the Krebs cycle, and oxidative phosphorylation — with each step contributing to the gradual extraction of energy from glucose. Breaking down glucose in small steps maximizes energy capture and minimizes loss as heat.</li>
+    <li>The overall equation for aerobic respiration is \( C_6H_{12}O_6 + 6O_2 \rightarrow 6CO_2 + 6H_2O + \text{ATP} \), which is essentially the reverse of the photosynthesis equation. This complementary relationship links plant and animal energy cycles.</li>
+    <li>ATP produced during respiration is used immediately to power cellular activities. Since ATP is not stored in large amounts, continuous production through respiration is necessary to sustain life.</li>
+    <li>Cellular respiration is also connected to many other metabolic pathways, including amino acid and lipid metabolism, illustrating its central role in cellular biochemistry.</li>
+  </ul>
+
+  <h4><strong>Energy Transfer and Efficiency</strong></h4>
+  <ul class="bullet-list">
+    <li>Respiration transforms the chemical energy stored in glucose into ATP through substrate-level and oxidative phosphorylation. Oxidative phosphorylation, in particular, accounts for the majority of ATP yield by harnessing the energy of electron transfers in the ETC.</li>
+    <li>The process obeys the laws of thermodynamics — energy is conserved but some is inevitably lost as heat, which helps maintain body temperature in warm-blooded organisms. This explains why respiration efficiency is never 100%.</li>
+    <li>Electron carriers NADH and FADH₂ play a critical role by transporting high-energy electrons to the ETC, where their energy is used to create a proton gradient for ATP synthesis. Without these carriers, the energy in glucose could not be efficiently harnessed.</li>
+    <li>In aerobic respiration, oxygen serves as the final electron acceptor in the ETC, forming water. In the absence of oxygen, cells switch to anaerobic pathways like fermentation, producing less ATP per glucose molecule.</li>
+    <li>Disruptions to respiration — such as mitochondrial damage or lack of oxygen — can lead to severe energy deficits, impairing vital functions and potentially leading to cell death.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Cellular Respiration — Glycolysis</strong></h3>
+
+  <h4><strong>Purpose and Location</strong></h4>
+  <ul class="bullet-list">
+    <li>Glycolysis is the first step of cellular respiration, breaking down one molecule of glucose into two molecules of pyruvate. It occurs in the cytoplasm of all cells, meaning it does not require specialized organelles or oxygen to proceed. This universality suggests that glycolysis is one of the most ancient metabolic pathways, conserved across all domains of life.</li>
+    <li>The process is anaerobic by nature, meaning it can function with or without oxygen, which is vital for organisms in low-oxygen environments. In aerobic conditions, the pyruvate produced enters the mitochondria for further oxidation; in anaerobic conditions, it may undergo fermentation to regenerate NAD⁺.</li>
+    <li>Glycolysis provides a rapid but limited yield of ATP, producing just enough energy to sustain short bursts of cellular activity when oxygen supply is limited. This quick energy production is essential in scenarios like muscle contraction during intense exercise.</li>
+    <li>The pathway also produces NADH, which carries high-energy electrons to the electron transport chain if oxygen is present, linking glycolysis to later stages of respiration. Thus, glycolysis is not just an ATP source but also a crucial supplier of reduced electron carriers.</li>
+    <li>In addition to energy, glycolysis provides intermediates that feed into other metabolic pathways, including amino acid and fatty acid synthesis, highlighting its role as a metabolic hub.</li>
+  </ul>
+
+  <h4><strong>Phases of Glycolysis</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Energy Investment Phase:</strong> Two ATP molecules are consumed to phosphorylate glucose and its intermediates, making them more reactive and preventing their diffusion out of the cell. This step ensures that glucose metabolism proceeds irreversibly toward pyruvate formation.</li>
+    <li><strong>Cleavage Phase:</strong> The six-carbon molecule fructose-1,6-bisphosphate is split into two three-carbon molecules, glyceraldehyde-3-phosphate (G3P). This doubling effect ensures that each subsequent reaction produces energy twice per glucose molecule.</li>
+    <li><strong>Energy Payoff Phase:</strong> Each G3P molecule undergoes oxidation, generating NADH and ATP via substrate-level phosphorylation. This step is where glycolysis recoups its initial ATP investment and produces a net gain.</li>
+    <li>Overall, glycolysis yields 2 ATP (net) and 2 NADH per glucose molecule, along with 2 pyruvate molecules. Although modest, this ATP is produced rapidly and without reliance on oxygen.</li>
+    <li>The regulation of glycolysis is controlled by key enzymes like phosphofructokinase, which acts as a metabolic “switch” responding to the cell’s energy needs through feedback inhibition.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Cellular Respiration — Krebs Cycle (Citric Acid Cycle)</strong></h3>
+<img src="https://i.ibb.co/k2wrzXdq/Screen-Shot-2025-08-10-at-5-20-01-PM.png" width="500">
+<p><i>The Krebs Cycle</i></p>
+  <h4><strong>Purpose and Location</strong></h4>
+  <ul class="bullet-list">
+    <li>The Krebs cycle is a series of enzyme-catalyzed reactions that fully oxidize acetyl-CoA into carbon dioxide while capturing high-energy electrons in NADH and FADH₂. It occurs in the mitochondrial matrix in eukaryotes and in the cytosol of prokaryotes. Its primary role is to extract maximum energy from the carbon skeletons of organic molecules.</li>
+    <li>Unlike glycolysis, the Krebs cycle requires oxygen indirectly because its products feed into the electron transport chain, which depends on oxygen as the final electron acceptor. If oxygen is absent, the cycle halts due to a lack of available NAD⁺ and FAD.</li>
+    <li>Each turn of the cycle processes one acetyl-CoA, producing 3 NADH, 1 FADH₂, 1 ATP (or GTP), and 2 CO₂ molecules. Since each glucose yields two acetyl-CoA molecules, the cycle turns twice per glucose, doubling these outputs.</li>
+    <li>The cycle also supplies intermediates for biosynthetic pathways, such as α-ketoglutarate and oxaloacetate for amino acid synthesis, making it central to both energy and anabolic metabolism.</li>
+    <li>The Krebs cycle is tightly regulated, with key control points at enzymes like citrate synthase and isocitrate dehydrogenase, which respond to ATP, NADH, and substrate availability to match energy supply with demand.</li>
+  </ul>
+
+  <h4><strong>Key Steps and Energy Capture</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Acetyl-CoA Entry:</strong> Acetyl-CoA combines with oxaloacetate to form citrate, initiating the cycle. This reaction is catalyzed by citrate synthase and commits the acetyl group to full oxidation.</li>
+    <li><strong>Redox Reactions:</strong> Multiple dehydrogenase enzymes catalyze oxidation steps, transferring electrons to NAD⁺ and FAD to form NADH and FADH₂. These carriers are essential for ATP production in the electron transport chain.</li>
+    <li><strong>ATP Formation:</strong> One step in the cycle generates ATP (or GTP) directly through substrate-level phosphorylation, providing immediate energy to the cell.</li>
+    <li><strong>CO₂ Release:</strong> Two molecules of CO₂ are released per cycle turn as waste products of carbon oxidation. This step represents the irreversible loss of carbon atoms from the original glucose molecule.</li>
+    <li>By the end of the cycle, all carbon from glucose has been released as CO₂, and most of the original energy has been captured in reduced electron carriers, ready to drive oxidative phosphorylation.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Cellular Respiration — Electron Transport Chain & Oxidative Phosphorylation</strong></h3>
+
+  <h4><strong>Purpose and Location</strong></h4>
+  <ul class="bullet-list">
+    <li>The electron transport chain (ETC) is the final stage of aerobic respiration, located in the inner mitochondrial membrane of eukaryotes and the plasma membrane of prokaryotes. Its primary purpose is to convert the high-energy electrons carried by NADH and FADH₂ into a proton gradient that powers ATP synthesis. Without the ETC, most of the potential energy in glucose would remain unused.</li>
+    <li>Electrons move through a series of protein complexes (I–IV) and mobile carriers, each step releasing small amounts of energy. This energy is used to pump protons from the mitochondrial matrix into the intermembrane space, creating an electrochemical gradient known as the proton motive force.</li>
+    <li>Oxygen acts as the final electron acceptor at Complex IV, combining with electrons and protons to form water. This role is critical because if oxygen is not present, electrons cannot flow, NADH and FADH₂ cannot be oxidized, and the entire process halts.</li>
+    <li>The ETC does not directly produce ATP; instead, it sets up the conditions for ATP production by ATP synthase during oxidative phosphorylation. This separation of energy harvesting (ETC) and ATP synthesis (chemiosmosis) allows for efficient energy conversion.</li>
+    <li>Each NADH contributes enough energy to generate roughly 2.5 ATP, and each FADH₂ yields about 1.5 ATP. This difference occurs because FADH₂ enters the chain at Complex II, bypassing the first proton-pumping step.</li>
+  </ul>
+
+  <h4><strong>Oxidative Phosphorylation and ATP Yield</strong></h4>
+  <ul class="bullet-list">
+    <li>Oxidative phosphorylation is the process by which ATP synthase uses the proton motive force to phosphorylate ADP into ATP. As protons flow back into the matrix through ATP synthase, the enzyme undergoes conformational changes that mechanically drive ATP formation.</li>
+    <li>This process is called “chemiosmosis” because it involves the movement of ions (H⁺) across a membrane, coupled to a chemical reaction (ATP synthesis). Peter Mitchell’s chemiosmotic theory explains how this coupling is the basis for most ATP production in cells.</li>
+    <li>In eukaryotes, the combined action of glycolysis, the Krebs cycle, and oxidative phosphorylation can yield up to 30–32 ATP per glucose molecule. However, the exact yield depends on shuttle systems and membrane efficiency.</li>
+    <li>If the proton gradient is dissipated without passing through ATP synthase (uncoupling), ATP production drops sharply while heat is generated. This mechanism is exploited in brown fat tissue for thermogenesis in some animals.</li>
+    <li>The high ATP yield from oxidative phosphorylation explains why aerobic respiration is far more efficient than anaerobic pathways, allowing organisms to sustain higher energy demands.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Fermentation</strong></h3>
+
+  <h4><strong>Purpose and Role in Metabolism</strong></h4>
+  <ul class="bullet-list">
+    <li>Fermentation is an anaerobic process that regenerates NAD⁺ from NADH, allowing glycolysis to continue when oxygen is unavailable. Without this regeneration, NAD⁺ would be depleted, and glycolysis would stop, cutting off the cell’s ATP supply.</li>
+    <li>Fermentation does not involve the Krebs cycle or ETC, making it much less efficient than aerobic respiration. It yields only the 2 net ATP per glucose molecule produced during glycolysis.</li>
+    <li>Cells use fermentation as a short-term survival strategy in low-oxygen conditions, such as in actively contracting muscles or certain microbial environments. However, it cannot support long-term high-energy demands.</li>
+    <li>The two main types of fermentation are lactic acid fermentation and alcoholic fermentation, each producing different end products but sharing the same NAD⁺ regeneration goal.</li>
+    <li>Because fermentation bypasses oxidative phosphorylation, it avoids oxygen dependence but at the cost of severely reduced ATP yield, limiting its role to emergency or niche metabolic situations.</li>
+  </ul>
+
+  <h4><strong>Types of Fermentation</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Lactic Acid Fermentation:</strong> Pyruvate is reduced to lactic acid, regenerating NAD⁺. This process occurs in muscle cells during intense exercise and in some bacteria, such as Lactobacillus species used in yogurt production.</li>
+    <li><strong>Alcoholic Fermentation:</strong> Pyruvate is first decarboxylated to acetaldehyde, which is then reduced to ethanol. This process is carried out by yeasts and some bacteria and is important in brewing and baking industries.</li>
+    <li>Lactic acid buildup in muscles contributes to temporary muscle fatigue and soreness, although most lactate is transported to the liver for conversion back to glucose via the Cori cycle.</li>
+    <li>In alcoholic fermentation, the CO₂ released during pyruvate decarboxylation causes bread to rise and carbonates beverages like beer and champagne.</li>
+    <li>Both fermentation types demonstrate metabolic flexibility, showing how organisms adapt to changing oxygen availability while keeping energy production going.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Interdependence of Photosynthesis and Cellular Respiration</strong></h3>
+
+  <h4><strong>Energy Flow and Matter Cycling</strong></h4>
+  <ul class="bullet-list">
+    <li>Photosynthesis and cellular respiration are complementary processes in the global carbon and energy cycles. Photosynthesis captures light energy to produce glucose and oxygen, while respiration breaks down glucose in the presence of oxygen to release usable ATP energy. This closed loop ensures that the products of one process are the reactants of the other, maintaining life-supporting energy flow.</li>
+    <li>In photosynthesis, carbon dioxide and water are transformed into organic molecules and oxygen. These molecules are then consumed in respiration, returning carbon dioxide and water to the environment. This reciprocal exchange drives the balance of atmospheric gases.</li>
+    <li>ATP generated in respiration is used for cellular work, whereas the energy stored in glucose (produced by photosynthesis) provides the high-energy electrons needed to drive this ATP production. Without photosynthesis, most life would lose its primary energy source.</li>
+    <li>Chloroplasts and mitochondria are the cellular sites of these processes, and their functions are linked in organisms that contain both. In plants, the ATP made in respiration fuels processes not directly powered by light, such as nighttime cellular activities.</li>
+    <li>This interdependence extends to ecosystems: plants, algae, and some bacteria are primary producers, while animals, fungi, and most bacteria rely on consuming those products to survive. Disruption of one process at a global scale would destabilize ecosystems and energy availability.</li>
+  </ul>
+
+  <h4><strong>Coupling Through Biochemical Pathways</strong></h4>
+  <ul class="bullet-list">
+    <li>The oxygen released during photosynthesis is essential for the ETC in aerobic respiration, where it serves as the final electron acceptor. Without this oxygen supply, aerobic ATP production would stop.</li>
+    <li>The carbon dioxide produced during respiration is essential for the Calvin Cycle in photosynthesis, where it is fixed into glucose. This feedback maintains a continuous exchange between autotrophs and heterotrophs.</li>
+    <li>Energy carriers like NADPH (in photosynthesis) and NADH/FADH₂ (in respiration) highlight the parallel use of electron shuttles, even though they operate in separate but complementary systems.</li>
+    <li>Cellular energetics also integrates other metabolic pathways — for example, lipids and proteins can be fed into respiration, and intermediates from respiration can be redirected into biosynthetic pathways that require ATP from photosynthesis.</li>
+    <li>The efficiency of this interdependence is a product of billions of years of co-evolution between autotrophs and heterotrophs, forming the foundation of Earth's biosphere.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Common Misconceptions</strong></h3>
+
+  <h4><strong>Misunderstandings About ATP and Energy Transfer</strong></h4>
+  <ul class="bullet-list">
+    <li>Many students believe ATP is “stored” in large amounts inside cells, but in reality, ATP is constantly regenerated from ADP and phosphate. A typical cell contains only enough ATP to last a few seconds, relying on continuous production to meet energy demands.</li>
+    <li>Some assume that breaking the phosphate bond in ATP “releases” energy in the same way as fuel burning, but the energy comes from changes in bond arrangements and interactions with water during hydrolysis, not simply from breaking a bond.</li>
+    <li>A frequent misconception is that plants do not need respiration because they make glucose in photosynthesis. In truth, plant cells perform cellular respiration 24/7 to convert glucose into ATP, especially at night or in non-photosynthetic tissues.</li>
+    <li>Students often think aerobic respiration always produces exactly 36–38 ATP per glucose. The actual yield varies between about 30–32 in eukaryotes due to differences in shuttle mechanisms, membrane leakiness, and cell type.</li>
+    <li>Another misconception is that fermentation is “inefficient” only because it produces less ATP. While true in energy terms, fermentation’s advantage is speed and independence from oxygen, making it essential in some survival contexts.</li>
+  </ul>
+
+  <h4><strong>Misunderstandings About Photosynthesis and Respiration Link</strong></h4>
+  <ul class="bullet-list">
+    <li>Students sometimes believe that photosynthesis and respiration happen at entirely separate times or in separate organisms, when in fact many organisms — especially plants and algae — do both within the same cells.</li>
+    <li>It is often mistakenly thought that the Calvin Cycle directly requires light, but it is “light-independent” and runs as long as ATP and NADPH from the light reactions are available, even in darkness for a limited time.</li>
+    <li>Some think that oxygen in photosynthesis comes from CO₂, but it actually comes from the splitting of water molecules in the light-dependent reactions. This misunderstanding can lead to confusion about mass flow in plants.</li>
+    <li>Many students do not realize that the rate of one process (photosynthesis) can limit the other (respiration) at an ecosystem scale if nutrient, light, or CO₂ availability is disrupted. This is especially important in climate change discussions.</li>
+    <li>Another misconception is that mitochondria are absent in plant cells. In reality, plant cells have both chloroplasts and mitochondria, and each plays essential, interconnected roles in energy transformations.</li>
+  </ul>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial scale=1.0">
+     <title>History Courses | Free Study Materials</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+     rel="stylesheet">
+          <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive columns */
+  gap: 30px;
+  padding: 30px;
+  max-width: 1200px;       /* keeps the whole grid neat */
+  margin: 50px auto;       /* centers horizontally with spacing above/below */
+  justify-items: center;   /* center each card inside its column */
+}
+
+.course-card {
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 25px;
+  text-align: left;
+  text-decoration: none;
+  color: inherit;
+height: 220px;
+aspect-ratio: 1 / 1;
+}
+</style>
+
+     </head>
+    <body class="history-course">
+    <section class="sub-header">
+    <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+<i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSES</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+            </div>
+<i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+   <h1>Social Studies Courses</h1>   
+</section>
+<!-------Science Courses------->
+<div class="course-grid">
+ <a href="apmacropage.html" class="course-card">
+ <img src="https://i.ibb.co/bRsqt4TD/Screen-Shot-2025-08-26-at-3-42-12-PM.png" width="50" alt="AP Calculus AB" />
+    <h3>AP Macroeconomics</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+  <a href="apmicropage.html" class="course-card">
+  <img src="https://i.ibb.co/zWQWTTVy/Screen-Shot-2025-08-26-at-3-46-07-PM.png" width="50" alt="AP Calculus AB" />
+    <h3>AP Microeconomics</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+
+  <a href="apgovpage.html" class="course-card">
+ <img src="https://i.ibb.co/sp9QkGVc/Screen-Shot-2025-08-26-at-3-47-14-PM.png" width="43" alt="AP Calculus AB" />
+    <h3>AP U.S Government & Politics</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+ <a href="apushpage.html" class="course-card">
+ <img src="https://i.ibb.co/cSc72fyc/Screen-Shot-2025-08-26-at-3-49-21-PM.png" width="50" alt="AP Calculus AB" />
+    <h3>AP U.S History</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+ <a href="apworldpage.html" class="course-card">
+ <img src="https://i.ibb.co/5XGdTKFj/Screen-Shot-2025-08-26-at-3-50-41-PM.png" width="50" alt="AP Calculus AB" />
+    <h3>AP World History</h3>
+    <p>Notes & Practice</p>
+  </a>
+</div>
+
+<!----- JS ------->
+ <script>
+
+ var navLinks = document.getElementById("navLinks");
+function showMenu(){
+ navLinks.style.right = "0";
+}
+function hideMenu(){
+ navLinks.style.right = "-200px";
+}
+            </script>
+
+    </body>
+</html>

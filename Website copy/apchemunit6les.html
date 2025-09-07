@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Chemistry Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Chemistry</h2>
+        <p>9 Units</p>
+      </div>
+
+ <a href="apchemunit1les.html" class="unit-link">Unit 1: Atomic Structure and Properties</a>
+<a href="apchemunit2les.html" class="unit-link">Unit 2: Compound Structure and Properties</a>
+<a href="apchemunit3les.html" class="unit-link">Unit 3: Properties of Substances and Mixtures</a>
+<a href="apchemunit4les.html" class="unit-link">Unit 4: Chemical Reactions</a>
+<a href="apchemunit5les.html" class="unit-link">Unit 5: Kinetics</a>
+      <div class="unit-list">
+  <div class="unit-static">
+        <h3>Unit 6: Thermochemistry</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apchemunit6les.html">Lesson</a>
+              <a href="apchemunit6.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+ <a href="apchemunit7les.html" class="unit-link">Unit 7: Equilibrium</a>
+<a href="apchemunit8les.html" class="unit-link">Unit 8: Acids and Bases</a>
+<a href="apchemunit9les.html" class="unit-link">Unit 9: Thermodynamics and Electrochemistry</a>
+      </div>
+    </aside>
+
+<!------ Notes ------->
+
+<div class="quiz">
+  <h1><strong>Unit 6: Thermochemistry</strong></h1>
+  <p>Thermochemistry is the branch of chemistry that studies the energy changes accompanying chemical reactions and physical processes. This unit focuses on the measurement, calculation, and conceptual understanding of heat transfer, work, and enthalpy changes under various conditions. By connecting energy concepts to chemical equations, students learn how to predict and quantify the heat flow in reactions, design calorimetry experiments, and apply fundamental laws of energy conservation.</p>
+
+<div class='note-section'>
+  <h3><strong>Energy, Heat, and Work</strong></h3>
+  <ul class="bullet-list">
+    <li>Energy is the capacity to do work or transfer heat, and it exists in many forms such as kinetic energy (motion) and potential energy (stored energy due to position or chemical bonds). In chemical systems, changes in potential energy arise from rearrangements of electrons and nuclei during reactions, while kinetic energy changes can be linked to temperature variations. The total energy of a system and its surroundings is conserved, as stated in the First Law of Thermodynamics.</li>
+    <li>Heat (\(q\)) is the transfer of thermal energy between two bodies due to a temperature difference, while work (\(w\)) in chemistry often refers to pressure-volume work associated with gas expansion or compression. The sign convention is critical: heat or work entering the system is positive, while heat or work leaving the system is negative. For example, in an exothermic reaction, \(q < 0\) because the system releases energy to the surroundings.</li>
+    <li>The relationship between heat, work, and internal energy is given by \( \Delta E = q + w \). This equation serves as the foundation for analyzing energy changes in chemical processes, allowing chemists to determine whether energy transfer occurs as heat, work, or both. When volume is constant, \(w = 0\) and the change in internal energy equals the heat transferred, making constant-volume calorimetry a direct measure of \(\Delta E\).</li>
+    <li>Understanding the distinction between heat and temperature is essential. Temperature measures the average kinetic energy of particles, while heat measures the total energy transferred due to a temperature difference. Two systems can have the same temperature but different total heat content if their masses or specific heat capacities differ.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Endothermic vs. Exothermic Processes</strong></h3>
+<img src="https://i.ibb.co/hFG64KDf/Screen-Shot-2025-08-09-at-8-32-22-PM.png" width="400"><br><p><i>Endothermic Reaction</i></p><br>
+<img src="https://i.ibb.co/qMqkpNyr/Screen-Shot-2025-08-09-at-8-30-12-PM.png" width="400"><br><p><i>Exothermic Reaction</i></p><br>
+  <ul class="bullet-list">
+    <li>In an endothermic process, the system absorbs heat from the surroundings, resulting in a positive value of \(q\). This absorption increases the system’s potential energy, often by breaking chemical bonds or overcoming intermolecular forces. Common examples include melting ice, boiling water, and photosynthesis, all of which require a continuous input of energy to proceed.</li>
+    <li>In an exothermic process, the system releases heat to the surroundings, leading to a negative value of \(q\). This release decreases the system’s potential energy as bonds form or molecules settle into lower-energy arrangements. Examples include combustion reactions, condensation of steam, and freezing of water, where energy is liberated as the system becomes more stable.</li>
+    <li>Energy diagrams for endothermic processes show products at a higher energy level than reactants, with \( \Delta H > 0 \), while exothermic diagrams have products lower in energy, with \( \Delta H < 0 \). These diagrams help visualize the relative stability of reactants and products as well as the activation energy barrier that must be overcome for the reaction to proceed.</li>
+    <li>While endothermic processes feel “cold” and exothermic processes feel “warm,” temperature change alone does not indicate the thermodynamic nature of the reaction. For example, dissolving certain salts can be endothermic even if the final solution feels cool, and exothermic processes can be subtle if heat is released slowly or absorbed by the surroundings without a large temperature change.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Heat Transfer and Thermal Equilibrium</strong></h3>
+  <ul class="bullet-list">
+    <li>Heat transfer occurs when two objects at different temperatures come into contact, resulting in energy flow from the hotter object to the cooler one until both reach the same temperature. This state is called thermal equilibrium, where no net heat flows between them. The process continues spontaneously due to the Second Law of Thermodynamics, which favors dispersal of energy.</li>
+    <li>The principle of conservation of energy ensures that heat lost by the warmer object equals heat gained by the cooler object, assuming no energy is lost to the surroundings. This relationship can be expressed as \( q_{\text{lost}} + q_{\text{gained}} = 0 \). This concept forms the basis of calorimetry experiments, where temperature changes of one substance are used to determine the heat change of another.</li>
+    <li>The rate of heat transfer depends on the temperature difference between the objects, the surface area of contact, and the thermal conductivity of the materials involved. Good thermal conductors like metals transfer heat rapidly, while insulators like wood or styrofoam slow down the process. Understanding this principle is essential in laboratory settings to minimize heat loss and improve measurement accuracy.</li>
+    <li>Thermal equilibrium plays a crucial role in chemical reactions because reaction rates and equilibrium constants are temperature-dependent. Achieving equilibrium between reactants, products, and their surroundings ensures consistent experimental results and allows for accurate determination of thermodynamic quantities.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Heat Capacity and Specific Heat</strong></h3>
+  <ul class="bullet-list">
+    <li>Heat capacity (\(C\)) is the amount of heat required to raise the temperature of an object by \(1^\circ\text{C}\) (or 1 K). It depends on both the substance’s identity and its mass, meaning larger or denser objects generally require more energy to change temperature. Heat capacity is usually expressed in joules per degree (\(\text{J}/^\circ\text{C}\)) for an entire object.</li>
+    <li>Specific heat capacity (\(c\)) is the heat capacity per unit mass, expressed as \( \text{J}/(\text{g} \cdot ^\circ\text{C}) \). It allows direct comparison between materials by accounting for differences in size or mass. For example, water has a high specific heat (\(4.184 \, \text{J}/\text{g} \cdot ^\circ\text{C}\)), meaning it can absorb or release large amounts of heat with only small temperature changes, which plays a critical role in climate regulation and biological systems.</li>
+    <li>The relationship between heat, mass, specific heat, and temperature change is given by \( q = mc\Delta T \). This formula is widely used in calorimetry to determine heat transfer when mass, specific heat, and temperature change are known. Rearranging the equation allows calculation of specific heat or temperature change when other variables are provided.</li>
+    <li>Differences in specific heat explain why substances heat and cool at different rates. For example, metals with low specific heats warm up and cool down quickly, while materials with high specific heats like water or sand require more time to change temperature. This property influences environmental phenomena, such as coastal climates being more moderate than inland climates due to the high specific heat of ocean water.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Energy of Phase Changes</strong></h3>
+  <ul class="bullet-list">
+    <li>Phase changes involve the conversion between solid, liquid, and gaseous states, and they occur without a change in temperature for a pure substance at constant pressure. During a phase change, heat energy is used to break or form intermolecular forces rather than change the kinetic energy of the particles. For example, when ice melts, energy goes into breaking hydrogen bonds between water molecules rather than increasing their motion.</li>
+    <li>The heat absorbed or released during a phase change is calculated using \( q = mL \), where \(L\) is the latent heat (heat of fusion for melting/freezing or heat of vaporization for boiling/condensing). The heat of fusion for water is approximately \( 334 \, \text{J/g} \) and the heat of vaporization is \( 2260 \, \text{J/g} \), reflecting the much greater energy needed to overcome liquid–gas intermolecular forces compared to solid–liquid forces.</li>
+    <li>Evaporation and condensation involve large energy changes because breaking or forming liquid–gas interactions requires or releases significant energy. This is why sweating cools the body—heat from the skin is used to vaporize water, carrying energy away. Similarly, condensation on a cold surface releases heat to the surroundings, which can be felt as warmth.</li>
+    <li>Phase changes are crucial in thermochemistry because they can significantly impact the total energy change in a process. In calorimetry, neglecting the heat of phase change can lead to large calculation errors, especially when temperature changes span melting or boiling points. Proper analysis accounts for both temperature change within a phase and latent heat during phase transitions.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Enthalpy (\( \Delta H \))</strong></h3>
+  <ul class="bullet-list">
+    <li>Enthalpy (\(H\)) is a thermodynamic quantity that represents the total heat content of a system at constant pressure. The change in enthalpy, \( \Delta H \), equals the heat transferred between the system and surroundings under these conditions. This makes enthalpy especially useful for studying reactions in open containers, such as most laboratory experiments conducted at atmospheric pressure.</li>
+    <li>If \( \Delta H > 0 \), the process is endothermic, meaning heat flows into the system from the surroundings. If \( \Delta H < 0 \), the process is exothermic, with heat flowing from the system to the surroundings. These signs follow the chemist’s convention of viewing the system from its own perspective, which is critical for correctly interpreting thermodynamic data.</li>
+    <li>Enthalpy changes are state functions, meaning they depend only on the initial and final states of the system, not on the path taken. This property allows chemists to calculate \( \Delta H \) for complex processes by summing simpler steps (Hess’s Law). Because it is path-independent, \( \Delta H \) remains the same regardless of whether the reaction occurs directly or through multiple intermediate stages.</li>
+    <li>The standard enthalpy change (\( \Delta H^\circ \)) is measured under standard conditions of \( 1 \, \text{atm} \) pressure, \( 298 \, \text{K} \) temperature, and 1 M concentrations for solutions. Standard enthalpies are tabulated for many reactions and substances, allowing for quick calculation of enthalpy changes using reference data. These values are essential for predicting energy requirements and feasibility in chemical processes.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Calorimetry</strong></h3>
+  <ul class="bullet-list">
+    <li>Calorimetry measures heat transfer by tracking temperature changes in a well-defined system, applying the conservation of energy. At its core is the relationship \( q_{\text{sys}} + q_{\text{surr}} = 0 \), which lets us solve for the unknown heat of a reaction, process, or sample by measuring the temperature change of the surroundings (usually a solution or the calorimeter). Careful identification of the “system” (reaction or sample) versus the “surroundings” (solution, calorimeter walls) is essential for correct sign conventions and interpretation.</li>
+    <li><em>Coffee-cup calorimetry</em> operates at (approximately) constant pressure, so the measured heat corresponds to the enthalpy change \( \Delta H \) of the process. In this setup, you typically assume the solution behaves like water with known specific heat, so \( q_{\text{solution}} = m_{\text{solution}}\,c\,\Delta T \) and \( q_{\text{rxn}} = -\,q_{\text{solution}} \) (neglecting calorimeter heat capacity). This method is ideal for dissolutions and many aqueous reactions, where gases are not generated in significant amounts and pressure remains roughly constant.</li>
+    <li><em>Bomb calorimetry</em> runs at constant volume in a rigid “bomb,” so the heat measured equals the change in internal energy \( \Delta E \) rather than \( \Delta H \). The calorimeter’s total heat capacity \( C_{\text{cal}} \) is determined by calibration, and the heat released by combustion is \( q_{\text{rxn}} = -\,C_{\text{cal}}\Delta T \) (plus any solution contribution if present). To compare with enthalpy values, corrections for \( \Delta n_{\text{gas}} \) may be needed using \( \Delta H \approx \Delta E + \Delta n_{\text{gas}}RT \) under typical conditions.</li>
+    <li>Real calorimeters absorb heat, so you often include the calorimeter term: \( q_{\text{rxn}} + q_{\text{solution}} + q_{\text{cal}} = 0 \) with \( q_{\text{cal}} = C_{\text{cal}}\Delta T \). Neglecting \( C_{\text{cal}} \) can cause systematic error, especially when the mass of solution is small or the calorimeter is poorly insulated. Proper calibration (burning a standard such as benzoic acid in a bomb calorimeter, or using a heating pulse) provides \( C_{\text{cal}} \) to correct future measurements.</li>
+    <li>For mixing problems (e.g., hot metal into cool water), you equate the heat lost by the hotter object to the heat gained by the cooler object (including the calorimeter if needed): \( q_{\text{hot}} + q_{\text{cold}} (+ q_{\text{cal}}) = 0 \). Be attentive to mass changes, phase changes, or gas evolution, as these may require additional \( q = mL \) terms or gas-work considerations. Reporting answers with correct units, sign, and context (e.g., “the reaction is exothermic because \( q_{\text{rxn}} < 0 \)”) demonstrates full understanding.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Heating Curves & Phase Changes (Graph Interpretation)</strong></h3>
+  <ul class="bullet-list">
+    <li>A heating curve plots temperature versus heat added for a substance at constant pressure, revealing sloped regions (temperature change within a phase) and flat plateaus (phase changes at constant temperature). In sloped segments, the relationship is \( q = mc\Delta T \), where the slope reflects the specific heat \( c \) for that phase. On plateaus, temperature remains constant while added heat changes potential energy by breaking or making intermolecular forces.</li>
+    <li>During melting (fusion) and boiling (vaporization), the appropriate latent heat expression \( q = mL \) applies, with \( L_{\text{fus}} \) for solid–liquid and \( L_{\text{vap}} \) for liquid–gas transitions. Because \( L_{\text{vap}} \) is typically much larger than \( L_{\text{fus}} \), the boiling plateau generally consumes far more energy than the melting plateau for the same mass. This difference explains why evaporative cooling is particularly effective and why condensation releases substantial heat.</li>
+    <li>To compute the total heat for a multi-step temperature change that crosses phase boundaries, sum each segment’s contribution: add \( q = mc\Delta T \) for each sloped leg and \( q = mL \) for each plateau. This piecewise approach respects the distinct physics of kinetic (temperature) changes versus potential (phase) changes, ensuring accurate totals. Keeping the sign consistent with direction (heating positive, cooling negative) helps prevent algebraic mistakes.</li>
+    <li>Heating-curve interpretation connects directly to enthalpy concepts: plateau lengths (under constant power input) are proportional to latent heats, and sloped-segment steepness is inversely related to specific heat. Substances with high \( c \) (like water) show gentle slopes because more energy is needed to raise temperature, while metals with low \( c \) heat up rapidly, giving steeper slopes. Recognizing these patterns allows you to diagnose materials and predict thermal responses in practical contexts.</li>
+    <li>Real samples may show superheating or supercooling, where the temperature briefly exceeds the boiling point or drops below the freezing point without phase change due to kinetic barriers or lack of nucleation sites. Disturbances or the introduction of seed crystals often trigger rapid phase transition back to the equilibrium temperature. Awareness of these phenomena is important for interpreting non-ideal experimental heating curves in the lab.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Enthalpy of Reaction and Formation</strong></h3>
+  <ul class="bullet-list">
+    <li>The enthalpy of reaction (\( \Delta H_{\text{rxn}} \)) is the heat change associated with a chemical reaction at constant pressure. It can be determined experimentally using calorimetry or calculated from tabulated standard enthalpies of formation. The sign of \( \Delta H_{\text{rxn}} \) indicates whether the reaction is endothermic (\( \Delta H > 0 \)) or exothermic (\( \Delta H < 0 \)), providing insight into energy flow between the system and surroundings.</li>
+    <li>The standard enthalpy of formation (\( \Delta H_f^\circ \)) is the enthalpy change when one mole of a compound is formed from its constituent elements in their standard states under standard conditions (\( 1\,\text{atm} \), \( 298\,\text{K} \)). Elements in their most stable forms have \( \Delta H_f^\circ = 0 \), serving as reference points for all other enthalpy values. These data allow chemists to compute reaction enthalpies without direct calorimetry by applying the principle of Hess’s Law.</li>
+    <li>To calculate \( \Delta H_{\text{rxn}}^\circ \) from formation enthalpies, use the equation:
+      \[
+      \Delta H_{\text{rxn}}^\circ = \sum n \Delta H_f^\circ (\text{products}) - \sum n \Delta H_f^\circ (\text{reactants})
+      \]
+      where \( n \) represents the stoichiometric coefficients from the balanced chemical equation. This method accounts for the enthalpy contributions of each substance and ensures consistency with the law of conservation of energy.</li>
+    <li>Formation enthalpy calculations are widely used in thermodynamics to assess reaction feasibility, compare stability of compounds, and design industrial processes. For example, a large negative \( \Delta H_f^\circ \) indicates a very stable compound, while a positive value suggests the compound is less stable relative to its elements and might require continuous energy input to persist.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Hess’s Law</strong></h3>
+  <ul class="bullet-list">
+    <li>Hess’s Law states that the total enthalpy change for a reaction is the same, regardless of the pathway taken, as long as initial and final conditions are identical. This is a direct consequence of enthalpy being a state function, meaning it depends only on the state of the system, not the process used to get there. It allows chemists to calculate enthalpy changes for reactions that are difficult to measure directly by combining enthalpy changes of known reactions.</li>
+    <li>Applying Hess’s Law involves adding, subtracting, or reversing known chemical equations and their corresponding \( \Delta H \) values to match the desired target equation. If an equation is reversed, the sign of \( \Delta H \) is also reversed; if it is multiplied by a factor, \( \Delta H \) is multiplied by the same factor. This stepwise manipulation preserves the energy relationships between the equations and ensures the final enthalpy change is accurate.</li>
+    <li>For example, the enthalpy change for converting graphite to carbon dioxide can be determined indirectly by combining the enthalpy of combustion of graphite and the reverse of the enthalpy of combustion of carbon monoxide. This approach is especially useful for reactions involving hazardous materials, unstable intermediates, or extremely high or low temperatures where direct calorimetric measurements are impractical.</li>
+    <li>Hess’s Law is closely connected to other thermodynamic laws and is foundational for understanding energy conservation in chemical processes. Its principles extend beyond enthalpy to other state functions such as Gibbs free energy and entropy, highlighting the interconnectedness of thermodynamic concepts in chemical analysis.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Bond Enthalpy</strong></h3>
+  <ul class="bullet-list">
+    <li>Bond enthalpy (or bond dissociation energy) is the amount of energy required to break one mole of a specific type of bond in the gas phase. It reflects the strength of the bond: higher bond enthalpies correspond to stronger, more stable bonds. Because bond enthalpy values are averages taken over many compounds, they are best used for approximate calculations rather than precise measurements.</li>
+    <li>The enthalpy change of a reaction can be estimated by summing the energies of bonds broken in the reactants and subtracting the energies of bonds formed in the products:
+      \[
+      \Delta H_{\text{rxn}} \approx \sum \text{Bond Energies (broken)} - \sum \text{Bond Energies (formed)}
+      \]
+      This method relies on the principle that breaking bonds requires energy (endothermic) and forming bonds releases energy (exothermic).</li>
+    <li>Bond enthalpy calculations are especially useful for reactions involving gases or for quick predictions when detailed thermodynamic data are unavailable. While they may not match calorimetric measurements exactly, they often give a reasonable estimate for comparing relative reaction energetics. Large differences between calculated and experimental values may indicate significant changes in molecular structure or resonance stabilization effects.</li>
+    <li>The concept also connects directly to molecular stability and reactivity trends. For example, triple bonds have higher bond enthalpies than double or single bonds, explaining their relative strength and shorter bond lengths. Similarly, weaker bonds with low bond enthalpies are more reactive, making them common in fuels and other high-energy materials.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Common Misconceptions</strong></h3>
+  <ul class="bullet-list">
+    <li>One common misconception is confusing heat (\(q\)) with temperature. Heat refers to the transfer of thermal energy due to a temperature difference, while temperature measures the average kinetic energy of particles in a substance. Two objects can have the same temperature but different amounts of heat energy if their masses or specific heats differ, meaning temperature alone cannot determine total heat content.</li>
+    <li>Students often believe that an exothermic reaction will always feel hot and an endothermic reaction will always feel cold. In reality, whether a reaction feels warm or cool depends on the rate of heat transfer to or from your hand and the environment. Some exothermic reactions release heat slowly, producing little noticeable temperature change, and some endothermic processes occur so slowly or in such small scale that the cooling is barely perceptible.</li>
+    <li>Another mistake is assuming that a negative \( \Delta H \) automatically means a reaction is spontaneous, or that a positive \( \Delta H \) means it cannot occur. Spontaneity depends on both enthalpy and entropy changes, as described by Gibbs free energy (\( \Delta G = \Delta H - T\Delta S \)). A reaction can be endothermic yet spontaneous if the entropy increase is large enough to outweigh the enthalpy term at the given temperature.</li>
+    <li>It is also incorrect to assume that bond breaking releases energy. Breaking chemical bonds requires energy input (endothermic), while bond formation releases energy (exothermic). The net enthalpy change of a reaction depends on the balance between the energy needed to break bonds in reactants and the energy released when new bonds form in products.</li>
+    <li>Some learners think that the path taken by a reaction affects \( \Delta H \), but enthalpy is a state function. This means the total enthalpy change is the same whether the reaction occurs in one step or multiple steps. Misunderstanding this leads to errors when applying Hess’s Law or interpreting multi-step reaction enthalpies.</li>
+    <li>A further misconception is neglecting phase changes in calorimetry problems. Ignoring the latent heat of fusion or vaporization when a process involves melting, boiling, freezing, or condensation can lead to significant calculation errors. Proper analysis must account for both temperature changes within a phase and the energy involved in phase transitions.</li>
+  </ul>
+</div>
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

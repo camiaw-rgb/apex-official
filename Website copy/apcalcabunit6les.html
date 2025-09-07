@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Calculus AB Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Calculus AB</h2>
+        <p>8 Units</p>
+      </div>
+
+   <div class="unit-list">
+ <a href="apcalcabunit1les.html" class="unit-link">Unit 1: Limits and Continuity</a>
+ <a href="apcalcabunit2les.html" class="unit-link">Unit 2: Differentiation: Definition and Fundamental Properties</a>
+<a href="apcalcabunit3les.html" class="unit-link">Unit 3: Differentiation: Composite, Implicit, and inverse Functions</a>
+ <a href="apcalcabunit4les.html" class="unit-link">Unit 4: Contextual Applications of Differentiation</a>
+  <a href="apcalcabunit5les.html" class="unit-link">Unit 5: Analytical Applications of Differentiation</a>
+ <div class="unit-static">
+        <h3>Unit 6: Integration and Accumulation of Change</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apcalcabunit6les.html">Notes</a>
+              <a href="apcalcabunit6.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+ <a href="apcalcabunit7les.html" class="unit-link">Unit 7: Differential Equations</a>
+<a href="apcalcabunit8les.html" class="unit-link">Unit 8: Applications of Integration</a>
+      </div>
+    </aside>
+
+
+<!----- Notes Section -------->
+<div class="quiz">
+<h1><strong>Unit 6: Integration and Accumulation of Change</strong></h1>
+<p>Students will apply limits to define integrals and how the Fundamental Theorem connects integration and differentiation. </p>
+
+
+<div class='note-section'>
+  <h3><strong>Antiderivatives and Indefinite Integrals</strong></h3>
+  <ul class="bullet-list">
+    <li>An antiderivative of a function \(f(x)\) is a function \(F(x)\) such that \(F'(x) = f(x)\). The process of finding antiderivatives is called integration, and the notation \(\int f(x)\,dx = F(x) + C\) includes a constant of integration \(C\) because differentiation of constants yields zero. This constant is essential for representing all possible antiderivatives of a given function.</li>
+    <li>Finding antiderivatives often requires recognizing derivative patterns in reverse. For example, \(\int x^n\,dx = \frac{x^{n+1}}{n+1} + C\) for \(n \neq -1\), and \(\int e^x\,dx = e^x + C\). Memorizing these forms and practicing identification of substitutions or simplifications is critical to efficient problem-solving.</li>
+    <li>Antiderivatives are used to model situations where the rate of change of a quantity is known, and the total change is desired. For example, if velocity is given, integrating over time yields displacement. This connection between rate and total change is one of the most powerful ideas in calculus.</li>
+    <li>When solving physics or engineering problems, initial conditions (such as position at time \(t=0\)) are often provided to determine the specific constant \(C\). This transforms the indefinite integral into a particular solution matching the real-world context.</li>
+    <li>Students should be aware that some functions do not have antiderivatives expressible in elementary forms, such as \(e^{-x^2}\). In such cases, numerical methods or special functions are needed, though AP Calculus typically focuses on elementary antiderivatives.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Integration as Accumulation of Change</strong></h3>
+  <ul class="bullet-list">
+    <li>Integration can be understood as the summation of infinitely many infinitesimal contributions of change over an interval. If \(f(t)\) represents a rate, then \(\int_a^b f(t)\,dt\) gives the net change between \(t=a\) and \(t=b\). This is the mathematical way to accumulate small changes into a total.</li>
+    <li>This interpretation is essential for connecting calculus to real contexts. For example, if \(r(t)\) represents a water inflow rate in liters per minute, integrating \(r(t)\) over a time period yields the total volume of water collected. This “area under the curve” viewpoint links directly to physical meaning.</li>
+    <li>The accumulation perspective helps explain why the sign of the integrand matters. Positive values of \(f(t)\) contribute positively to the total change, while negative values subtract from it, representing decreases in the accumulated quantity.</li>
+    <li>When \(f(t)\) changes sign over the interval, the integral gives the net accumulation. In applications, sometimes the total amount (without cancellation) is desired, in which case the absolute value of the integrand is used before integrating.</li>
+    <li>Understanding integration as accumulation bridges the gap between algebraic calculation and graphical/numerical interpretation, preparing students for the Fundamental Theorem of Calculus and applied modeling problems.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Riemann Sums and Definite Integrals</strong></h3>
+  <ul class="bullet-list">
+    <li>A Riemann sum approximates the value of a definite integral by summing areas of rectangles under a curve. The interval \([a,b]\) is divided into subintervals, and a sample point in each subinterval determines the height of the rectangle. This process shows how integration arises from limits of sums.</li>
+    <li>The three most common Riemann sum methods are left endpoint, right endpoint, and midpoint sums. Left and right endpoint sums tend to overestimate or underestimate depending on whether the function is increasing or decreasing, while midpoint sums often yield better approximations for the same number of rectangles.</li>
+    <li>The width of each rectangle is \(\Delta x = \frac{b-a}{n}\), and the general Riemann sum formula is \(\sum_{i=1}^n f(x_i^*)\Delta x\), where \(x_i^*\) is the sample point in the \(i\)-th subinterval. As \(n \to \infty\), the Riemann sum approaches the exact value of the definite integral.</li>
+    <li>Graphically, Riemann sums illustrate how integrals accumulate small contributions of area. Increasing \(n\) reduces the difference between the sum and the actual integral, making the rectangles better match the curve.</li>
+    <li>Riemann sums also connect to numerical methods, such as the trapezoidal rule and Simpson’s rule, which improve approximation accuracy without drastically increasing the number of subintervals. Understanding these foundations helps when approximations are required in real-world applications.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>The Fundamental Theorem of Calculus (FTC)</strong></h3>
+  <h4><strong>Linking Derivatives and Integrals</strong></h4>
+  <ul class="bullet-list">
+    <li>The FTC has two parts that connect differentiation and integration. Part 1 says if \(f\) is continuous on \([a,b]\) and \(F(x)=\int_a^x f(t)\,dt\), then \(F'(x)=f(x)\). This means an accumulation function built from \(f\) has a derivative equal to the original rate, formally showing “integration undoes differentiation.”</li>
+    <li>Part 2 provides an efficient way to evaluate definite integrals: if \(F\) is any antiderivative of \(f\), then \(\int_a^b f(x)\,dx = F(b)-F(a)\). This replaces limits of Riemann sums with a simple subtraction of antiderivative values. On the AP exam, this is the standard route for exact integrals when an antiderivative is known.</li>
+    <li>Continuity of \(f\) is the key hypothesis for Part 1 so that \(F(x)\) is differentiable and behaves well. For Part 2, integrability (e.g., continuity or piecewise continuity) ensures the definite integral exists and equals the net area with signs. Remember that discontinuities can still be integrable if they are limited and not infinite.</li>
+    <li>Orientation matters in the bounds: \(\int_b^a f(x)\,dx = -\int_a^b f(x)\,dx\). Reversing limits flips the sign of accumulated change, which is essential when interpreting “gain vs. loss” or motion forward vs. backward. This sign convention also aligns with geometric area being counted positively or negatively based on position relative to the axis.</li>
+    <li>Part 1 enables rapid derivative computations of integrals with variable upper limits. For \(G(x)=\int_{a}^{g(x)} f(t)\,dt\), the chain rule gives \(G'(x)=f(g(x))\cdot g'(x)\). If the lower limit is variable, \(\int_{h(x)}^{a} f(t)\,dt\), then \( \frac{d}{dx} = -f(h(x))h'(x) \); combine both when both limits depend on \(x\).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Accumulation Functions</strong></h3>
+  <h4><strong>Reading, Differentiating, and Interpreting</strong></h4>
+  <ul class="bullet-list">
+    <li>An accumulation function is defined by \(A(x)=\int_{a}^{x} f(t)\,dt\), which measures the net amount accumulated from a baseline \(a\) to a variable endpoint \(x\). Positive values of \(f\) add to the total, and negative values subtract, so \(A(x)\) captures signed change rather than raw area. This framework models totals like net displacement, net profit, or net mass gained.</li>
+    <li>The FTC Part 1 says \(A'(x)=f(x)\), so the slope of the accumulation graph at any \(x\) equals the current rate. Where \(f(x)\) is large and positive, \(A(x)\) rises steeply; where \(f(x)\) is negative, \(A(x)\) decreases. Zeros of \(f\) create horizontal tangents on \(A\), linking features of the rate graph directly to the accumulation graph.</li>
+    <li>When analyzing a given graph of \(f\), you can sketch \(A\) qualitatively by tracking where \(f\) is above or below the axis and estimating areas between key points. Regions of equal positive and negative area may cancel, producing plateaus or returns to previous totals. This is a common FRQ theme: “Given \(f\) by a graph, discuss \(A\).”</li>
+    <li>Changing the baseline \(a\) shifts \(A(x)\) vertically but does not change its derivative. If \(B(x)=\int_{c}^{x} f(t)\,dt\), then \(B(x)=A(x)+\text{constant}\). This means all accumulation functions for the same \(f\) have the same shape, differing only by vertical translation depending on the starting point.</li>
+    <li>When bounds both depend on \(x\), use the extended derivative rule: for \(H(x)=\int_{u(x)}^{v(x)} f(t)\,dt\), \(H'(x)=f(v(x))v'(x)-f(u(x))u'(x)\). This formula combines FTC and chain rule and is frequently tested in conceptual and computational questions involving moving limits or variable thresholds.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Average Value of a Function on an Interval</strong></h3>
+  <h4><strong>Formula, Meaning, and Connections</strong></h4>
+  <ul class="bullet-list">
+    <li>The average value of a continuous function on \([a,b]\) is \( f_{\text{avg}}=\dfrac{1}{b-a}\int_a^b f(x)\,dx \). This takes the total accumulated amount and spreads it evenly across the interval length. Interpreting this correctly earns points: it is the constant height that produces the same net area over \([a,b]\).</li>
+    <li>Geometrically, imagine replacing the region under \(y=f(x)\) on \([a,b]\) with a rectangle of width \(b-a\) and height \(f_{\text{avg}}\). The areas match exactly, so the rectangle height is the function’s average value. This visualization helps students link integral computation to shape and area.</li>
+    <li>The Mean Value Theorem for Integrals guarantees that there exists some \(c\in(a,b)\) with \(f(c)=f_{\text{avg}}\) when \(f\) is continuous. This does not tell you which \(c\) it is, but it ensures the function actually attains its average somewhere on the interval. This parallels how the (derivative) MVT guarantees a point where instantaneous rate equals average rate.</li>
+    <li>In applications, average value translates raw totals into interpretable rates or levels: average temperature over a day, average velocity over a trip, or average concentration in a tank. Always include correct units: if \(f\) is in liters/min, the average is also liters/min, because the integral has units of liters and dividing by time preserves rate units.</li>
+    <li>When \(f\) changes sign, \(f_{\text{avg}}\) is a net average and may be smaller in magnitude than the average of absolute values. If the question asks for “average speed” from a velocity function, integrate \(|v(t)|\), not \(v(t)\). Clarifying whether a problem wants net or total behavior prevents common misinterpretations on the AP exam.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Connecting Position, Velocity, and Acceleration through Integration</strong></h3>
+  <h4><strong>Using Integrals to Relate Motion Quantities</strong></h4>
+  <ul class="bullet-list">
+    <li>In motion problems, acceleration is the derivative of velocity and velocity is the derivative of position. By the Fundamental Theorem of Calculus, integrating acceleration over a time interval gives the net change in velocity, and integrating velocity gives the net change in position (displacement). This allows you to rebuild lower-order motion functions from higher-order rates.</li>
+    <li>The displacement from \(t=a\) to \(t=b\) is given by \(\int_a^b v(t)\,dt\). If \(v(t)\) changes sign, the integral computes net displacement, not total distance traveled; total distance requires integrating \(|v(t)|\). This distinction is crucial in AP problems that ask for both displacement and distance in the same scenario.</li>
+    <li>Velocity at a later time can be computed as \(v(t) = v(t_0) + \int_{t_0}^t a(s)\,ds\). Position follows a similar formula: \(s(t) = s(t_0) + \int_{t_0}^t v(s)\,ds\). These equations combine initial conditions with accumulated change to fully determine motion, making them essential in initial value problems.</li>
+    <li>Units provide a built-in check: integrating acceleration (m/s²) over time (s) gives velocity (m/s), and integrating velocity (m/s) over time gives position (m). Dimensional consistency helps catch errors in setup or interpretation, especially in applied contexts.</li>
+    <li>Graphical interpretation links the area under the velocity curve to displacement and the area under the acceleration curve to change in velocity. On AP free-response, problems often ask for numerical values from shaded regions, requiring both conceptual understanding and careful area computation.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Modeling Physical, Biological, and Economic Systems with Integrals</strong></h3>
+  <h4><strong>Applying Integration in Real-World Contexts</strong></h4>
+  <ul class="bullet-list">
+    <li>Integrals are powerful tools for modeling how quantities accumulate over time or space in a variety of disciplines. In physics, they can represent accumulated work, mass, or electric charge; in biology, they can model population growth or drug concentration; in economics, they can model total cost, revenue, or profit. The common thread is that a rate function is integrated to obtain a total.</li>
+    <li>When modeling, it is critical to identify the rate function correctly. For example, if \(R(t)\) is the rate of change of a population in individuals/year, then \(\int_a^b R(t)\,dt\) is the net population change from year \(a\) to year \(b\). This ensures the units of the answer match the context (individuals, dollars, etc.).</li>
+    <li>Definite integrals in modeling are often paired with initial conditions to find total amounts. If a tank starts with \(Q_0\) liters and water flows in at \(r(t)\) liters/min, then the volume at time \(t\) is \(Q(t) = Q_0 + \int_0^t r(s)\,ds\). This same structure appears in economic accumulation problems with profit or cost functions.</li>
+    <li>Model accuracy depends on the realism of the rate function. A constant rate gives linear growth, but a variable rate that increases or decreases changes the shape of the accumulation curve. Students must be able to explain how the sign and magnitude of the rate function affect the total over the interval.</li>
+    <li>On AP problems, rate functions may be given by formulas, tables, or graphs. Each representation requires a slightly different approach—symbolic integration for formulas, Riemann sums for tables, and area estimation for graphs—so flexibility in method is essential for full credit.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Properties of Definite Integrals and Symmetry</strong></h3>
+  <h4><strong>Using Algebraic and Geometric Properties to Simplify Computation</strong></h4>
+  <ul class="bullet-list">
+    <li>Definite integrals have several algebraic properties: \(\int_a^a f(x)\,dx=0\), \(\int_a^b f(x)\,dx = -\int_b^a f(x)\,dx\), and \(\int_a^b [f(x)+g(x)]\,dx = \int_a^b f(x)\,dx + \int_a^b g(x)\,dx\). These allow breaking apart or rearranging integrals to simplify problems, especially in multi-part AP questions.</li>
+    <li>Constant multiples can be factored out: \(\int_a^b k\,f(x)\,dx = k\int_a^b f(x)\,dx\). This is useful when rate functions include scaling factors, like unit conversions or efficiency percentages. Recognizing when to factor constants saves computation time and reduces algebraic errors.</li>
+    <li>Symmetry can drastically simplify integral evaluation. If \(f\) is even, \(\int_{-a}^a f(x)\,dx = 2\int_0^a f(x)\,dx\). If \(f\) is odd, \(\int_{-a}^a f(x)\,dx = 0\). Identifying symmetry can turn a complex-looking integral into something that requires minimal computation.</li>
+    <li>Geometrically, symmetry reflects how area cancels or doubles across an axis. Odd functions have equal and opposite areas on symmetric intervals, while even functions have matching positive areas. AP problems often hide symmetry within composite functions, so checking this before integrating is a time-saving step.</li>
+    <li>Breaking integrals at points of sign change or symmetry boundaries is a strategic move. For example, \(\int_{-3}^4 f(x)\,dx = \int_{-3}^0 f(x)\,dx + \int_0^4 f(x)\,dx\) allows separate use of symmetry on \([-3,0]\) and direct computation on \([0,4]\). This technique appears often in both calculator and non-calculator sections.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Numerical Integration Methods (Midpoint, Trapezoidal)</strong></h3>
+  <h4><strong>Approximating Definite Integrals</strong></h4>
+  <ul class="bullet-list">
+    <li>When a function is difficult or impossible to integrate analytically, numerical integration methods can approximate the value of a definite integral. The Midpoint Rule uses the function value at the midpoint of each subinterval to estimate area, producing a rectangle whose height is \(f(\text{midpoint})\) and width is the subinterval length \(\Delta x\). This method often gives better accuracy than the Left or Right Riemann sums because it balances overestimation and underestimation.</li>
+    <li>The Trapezoidal Rule replaces each subinterval’s rectangle with a trapezoid, using the average of the function’s values at the endpoints. Its formula is \(\int_a^b f(x)\,dx \approx \frac{\Delta x}{2} \left[ f(x_0) + 2\sum_{i=1}^{n-1} f(x_i) + f(x_n) \right]\), where \(n\) is the number of subintervals. This method smooths the approximation by accounting for slope changes between points.</li>
+    <li>Both methods divide the interval \([a,b]\) into \(n\) equal parts, where \(\Delta x = \frac{b-a}{n}\). Choosing a larger \(n\) reduces the width of each subinterval and generally increases accuracy, though it also increases computation time. For AP problems, \(n\) is usually small enough to compute by hand but large enough to show meaningful accuracy.</li>
+    <li>The Midpoint Rule tends to be more accurate for functions that are concave up and down within the same interval because it avoids systematic bias from only sampling endpoints. The Trapezoidal Rule is exact for linear functions since the graph between two points is exactly a trapezoid, but it can under- or overestimate for curves depending on concavity.</li>
+    <li>On AP Calculus exams, numerical integration problems often involve tables of function values rather than explicit formulas. This requires setting up the sum carefully, paying attention to whether the problem specifies midpoint or trapezoidal, and making sure to multiply by the correct \(\Delta x\) each time.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Practice — Numerical Integration (One Problem with Immediate Solution)</strong></h3>
+
+  <h4><strong>Problem</strong></h4>
+  <p>A pump fills a tank with water at a rate \(R(t)\) (liters per minute), where \(t\) is in minutes. The rate is measured at the times shown:</p>
+  <table border="1" cellpadding="10" style="border-collapse:collapse;">
+    <tr>
+      <th>t (min)</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td>
+    </tr>
+    <tr>
+      <th>R(t) (L/min)</th><td>12</td><td>16</td><td>19</td><td>21</td><td>22</td><td>24</td><td>25</td><td>27</td><td>30</td>
+    </tr>
+  </table>
+  <p>Estimate the total volume of water added from \(t=0\) to \(t=8\) minutes using:</p>
+  <ul class="bullet-list">
+    <li>(a) the Midpoint Rule with \(n=4\) equal subintervals,</li>
+    <li>(b) the Trapezoidal Rule with \(n=4\) equal subintervals.</li>
+  </ul>
+
+  <h4><strong>Solution</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Set up:</strong> The interval is \([0,8]\) with \(n=4\) subintervals, so \(\Delta t=\frac{8-0}{4}=2\). The subinterval endpoints are \(0,2,4,6,8\); their midpoints are \(1,3,5,7\).</li>
+    <li><strong>(a) Midpoint Rule:</strong> Use \(t=1,3,5,7\). Sum the rates: \(R(1)+R(3)+R(5)+R(7)=16+21+24+27=88\). Multiply by \(\Delta t\): 
+      \[
+      \int_{0}^{8} R(t)\,dt \approx 2\cdot 88= \boxed{176\ \text{liters}}.
+      \]
+    </li>
+    <li><strong>(b) Trapezoidal Rule:</strong> Use endpoints \(t=0,2,4,6,8\). Apply 
+      \[
+      \int_{0}^{8} R(t)\,dt \approx \frac{\Delta t}{2}\Big[R(0)+2(R(2)+R(4)+R(6))+R(8)\Big].
+      \]
+      Compute inside: \(R(0)=12,\ R(2)=19,\ R(4)=22,\ R(6)=25,\ R(8)=30\). Then
+      \[
+      \frac{2}{2}\Big[12+2(19+22+25)+30\Big]=1\big[12+2\cdot 66+30\big]=12+132+30= \boxed{174\ \text{liters}}.
+      \]
+    </li>
+    <li><strong>Interpretation:</strong> Over 8 minutes, the Midpoint estimate is \(176\) L and the Trapezoidal estimate is \(174\) L. Without the exact integral we can’t know the true value, but both methods agree closely (within 2 L), indicating a stable approximation from the sampled data.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Common Misconceptions — Numerical Integration (Midpoint & Trapezoidal Rules)</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>Confusing endpoints and midpoints:</strong> A common mistake is using the wrong x-values for the Midpoint Rule, such as using the subinterval endpoints instead of their actual midpoints. This leads to overestimation or underestimation because the Midpoint Rule relies on sampling the function where it best represents the area of the curve over that interval.</li>
+    <li><strong>Forgetting to multiply by \(\Delta x\):</strong> Some students correctly sum the function values but forget to multiply by the subinterval width. Since \(\Delta x\) scales the height values into areas, omitting it will result in an answer that is far too small.</li>
+    <li><strong>Miscounting coefficients in the Trapezoidal Rule:</strong> In the trapezoidal formula, only the first and last function values are used once; all interior function values are doubled. Forgetting this doubling or doubling the wrong terms will lead to inaccurate results.</li>
+    <li><strong>Thinking both methods always give the same result:</strong> While Midpoint and Trapezoidal Rules often give similar estimates when \(n\) is large, they can produce noticeably different results for small \(n\) or highly curved functions. The difference gives insight into whether more subintervals might be needed for accuracy.</li>
+    <li><strong>Not checking function behavior:</strong> Students sometimes forget that concavity affects over- or underestimation. For example, the Trapezoidal Rule overestimates when the function is concave up and underestimates when concave down, while the Midpoint Rule tends to do the opposite. Recognizing this can help judge whether the approximation is high or low.</li>
+  </ul>
+</div>
+
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

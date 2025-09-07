@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Geometry Quiz</title>
+  <link rel="stylesheet" href="mathcourseunits.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Geometry</h2>
+        <p>9 Units</p>
+      </div>
+
+      <div class="unit-static">
+        <h3>Unit 1: Angle Relationships</h3>
+        <div class="lesson-list">
+
+          <!-- Lesson 1.1 with dropdown (starts expanded) -->
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Lesson 1.1 - Basic Geometric Terms ▾</button>
+            <div class="subtopic-list">
+              <a href="geometrylesson1.1.html">Lesson</a>
+              <a href="geometryunit1lesson1.html">Practice</a>
+            </div>
+          </div>
+
+          <!-- Other lessons -->
+          <a href="geometryunit1lesson2.html">Lesson 1.2 - Basic Angle Relationships</a>
+          <a href="geometryunit1lesson3.html">Lesson 1.3 - Parallel Lines Cut By a Transversal</a>
+          <a href="geometryunit1lesson4.html">Lesson 1.4 - Parts and Types of Triangles</a>
+          <a href="geometryunit1lesson5.html">Lesson 1.5 - Exterior Angle Theorem</a>
+          <a href="geometryunit1lesson6.html">Lesson 1.6 - Attributes of Polygons</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Quiz Section -->
+    <main class="quiz">
+      <div id="progress" class="progress"></div>
+      <h2>What is the relationship between ∠m and ∠n?</h2>
+      <div class="image">
+        <img src="geometry-diagram.png" alt="Geometry diagram" />
+      </div>
+        
+      <form class="options">
+        <div class="choice-group"></div>
+      </form>
+
+      <div class="footer">
+        <a href="#" class="skip">Skip</a>
+        <button class="check">Check</button>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="geometryquiz.js"></script>
+</body>
+</html>
+
+

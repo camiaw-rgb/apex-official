@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+ <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+      <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+      <div class="unit-list">
+          <div class="unit-static">
+        <h3>Unit 4: Probability, Random Variables, and Probability Distributions</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit4les.html">Lesson</a>
+              <a href="apstatsunit4.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+        <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+        <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+        <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+
+<!-- Unit 2: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 4: Probability, Random Variables, and Probability Distributions</h1>
+  <p>This unit introduces the concept of probability and how it is used to model random phenomena. You will learn how to simulate chance processes, calculate exact probabilities, and understand key types of probability distributions such as binomial and geometric distributions.</p>
+
+
+<div class="note-section">
+  <h3><strong>Using Simulation to Estimate Probabilities</strong></h3>
+  <p>Simulation is a method used to model random events when theoretical probability is difficult or impossible to calculate directly.</p>
+    <p><strong>Step 1:</strong> State the question of interest clearly.<br>
+    <strong>Step 2:</strong> Describe how to model one trial (assign digits to outcomes).<br>
+    <strong>Step 3:</strong> Simulate many trials using a random device (random number generator, random digit table, etc.).<br>
+    <strong>Step 4:</strong> Record and analyze the results.<br>
+    <strong>Step 5:</strong> Use the results to answer the original question.<br>
+  <p><strong>Example:</strong> Estimate the probability of getting 2 heads in 3 coin flips. Assign digits 0–4 = heads, 5–9 = tails. Simulate 3-digit numbers and count the number of heads per trial over 100 simulations.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Calculating the Probability of a Random Event</strong></h3>
+ <p><strong>Sample space:</strong> The set of all possible outcomes.<br>
+      <strong>Event:</strong> A subset of the sample space. The event "at least one six" in two dice rolls includes all outcomes with at least one 6.</p>
+  <p><strong>Basic Rules:</strong></p>
+    <p>\( 0 \leq P(A) \leq 1 \)<br>
+    \( P(S) = 1 \) where \( S \) is the sample space<br>
+   \( P(A^c) = 1 - P(A) \)<br>
+        \( P(A \cup B) = P(A) + P(B) - P(A \cap B) \)<br></p>
+    <p>If A and B are mutually exclusive: \( P(A \cap B) = 0 \), so \( P(A \cup B) = P(A) + P(B) \)</p>
+    <p>If A and B are independent: \( P(A \cap B) = P(A) \cdot P(B) \)</p>
+  
+  <p><strong>Tip:</strong> Independence means knowing one event occurred does not change the probability of the other. Disjoint (mutually exclusive) events <em>cannot</em> be independent.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Random Variables and Probability Distributions</strong></h3>
+  <p>A <strong>random variable</strong> assigns numerical values to outcomes of a random phenomenon.</p
+    <p><strong>Discrete Random Variable:</strong> Takes on a finite or countable number of values.</p>
+    <p><strong>Continuous Random Variable:</strong> Takes on any value in an interval of numbers. Probabilities are calculated over intervals, not exact values.</p>
+  </ul>
+  <p><strong>Probability Distribution:</strong> A table or function that gives the probability for each value of a random variable \( X \).</p>
+ <p><strong>All probabilities</strong> must be between 0 and 1 and sum to 1.</p>
+    <p>A <strong>cumulative distribution</strong> shows the probability of ≤ each value.</p>
+  </ul>
+    <p><strong>Mean (Expected Value):</strong></p>
+  <p>\[
+  \mu_X = E(X) = \sum x_i \cdot P(x_i)
+  \]</p>
+  <p><strong>Standard Deviation:</strong></p>
+  <p>\[
+  \sigma_X = \sqrt{\sum (x_i - \mu_X)^2 \cdot P(x_i)}
+  \]</p>
+  <p><strong>Example:</strong> A game where you win $2 with probability 0.3, $0 with probability 0.6, and lose $1 with probability 0.1. The expected value is:<br>
+  \[
+  E(X) = 2(0.3) + 0(0.6) + (-1)(0.1) = 0.6 - 0.1 = 0.5
+  \]</p>
+  <p><strong>Tip:</strong> The mean tells you the long-run average value. It does <em>not</em> mean that you’ll ever actually win that amount on one play.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Combining Random Variables</strong></h3>
+
+    <p>For constants \( a \), \( b \), and random variables \( X \) and \( Y \):</p>
+    <p><strong>Mean of \( aX + bY \):</strong>
+      \[
+      \mu = a\mu_X + b\mu_Y
+      \]
+    </p>
+    <p>If \( X \) and \( Y \) are independent:
+      \[
+      \text{Var}(aX + bY) = a^2 \sigma_X^2 + b^2 \sigma_Y^2
+      \quad \Rightarrow \quad \sigma = \sqrt{a^2 \sigma_X^2 + b^2 \sigma_Y^2}
+      \]
+    </p>
+    <p><strong>Important:</strong> You add variances, NOT standard deviations.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Transforming Random Variables</strong></h3>
+  <p>For a linear transformation \( Y = a + bX \):</p>
+    <p><strong>Mean:</strong> \( \mu_Y = a + b\mu_X \)</p>
+    <p><strong>Standard deviation:</strong> \( \sigma_Y = |b| \sigma_X \)</p>
+
+  <p><strong>Note:</strong> Only multiplying/dividing affects spread. Adding/subtracting shifts the distribution but does not change variability. The mean is affected by adding, subtracting, multiplying, or dividing the data by a
+constant. The standard deviation is only affected by multiplying or dividing.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Binomial Distribution</strong></h3>
+  <p>A binomial setting involves repeated trials of the same chance process, with exactly two possible outcomes: success or failure.</p>
+  <p><strong>Conditions (BINS):</strong></p>
+    <p><strong>B:</strong> Binary outcomes (success/failure)<br>
+    <strong>I:</strong> Independent trials<br>
+    <strong>N:</strong> Number of trials is fixed<br>
+    <strong>S:</strong> Same probability of success for each trial</p>
+
+  <p><strong>Probability Formula:</strong></p>
+  <p>\[
+  P(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}
+  \]</p>
+  <p>Where:</p>
+    <p>\( n \) = number of trials<br>
+    \( k \) = number of successes<br>
+        \( p \) = probability of success</p>
+
+  <p><strong>Mean and Standard Deviation:</strong></p>
+  <p>\[
+  \mu = np \quad \text{and} \quad \sigma = \sqrt{np(1 - p)}
+  \]</p>
+  <p><strong>Example:</strong> Suppose 80% of students pass an exam. What is the probability that exactly 4 out of 5 students pass?</p>
+  <p>\[
+  P(X = 4) = \binom{5}{4} (0.8)^4 (0.2)^1 = 5 \cdot 0.4096 \cdot 0.2 = 0.4096
+  \]</p>
+</div>
+
+<div class='note-section'>
+  <h4>Binomial Distribution Tips</h4>
+    <p>Use <code>binompdf(n, p, x)</code> for exact probabilities: \( P(X = x) \)</p>
+    <p>Use <code>binomcdf(n, p, x)</code> for cumulative: \( P(X \leq x) \)</p>
+    <li>To find \( P(X \geq x) \), use: 
+      \[
+      1 - \text{binomcdf}(n, p, x - 1)
+      \]
+    </li>
+    <li>To find \( P(a \leq X \leq b) \), use:
+      \[
+      \text{binomcdf}(n, p, b) - \text{binomcdf}(n, p, a - 1)
+      \]
+    </li>
+   <p></p><strong>Example:</strong> What's the probability of getting at least 3 successes in 7 trials if \( p = 0.6 \)?<br>
+      \[
+      P(X \geq 3) = 1 - \text{binomcdf}(7, 0.6, 2)
+      \]
+    </p>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Geometric Distribution</strong></h3>
+  <p>A geometric distribution describes the number of trials needed to get the first success.</p>
+  <p><strong>Conditions (BITS):</strong></p>
+    <p><strong>B:</strong> Binary outcomes<br>
+   <strong>I:</strong> Independent trials<br>
+    <strong>T:</strong> Trials continue until the first success<br>
+        <strong>S:</strong> Same probability of success<br></p>
+  <p><strong>Probability Formula:</strong></p>
+  <p>\[
+  P(X = k) = (1 - p)^{k - 1} \cdot p
+  \]</p>
+  <p><strong>Mean and Standard Deviation:</strong></p>
+  <p>\[
+  \mu = \frac{1}{p} \quad \text{and} \quad \sigma = \sqrt{\frac{1 - p}{p^2}}
+  \]</p>
+  <p><strong>Example:</strong> If the probability of success is 0.25, what is the probability that the first success is on the 3rd trial?</p>
+  <p>\[
+  P(X = 3) = (0.75)^2 \cdot 0.25 = 0.1406
+  \]</p>
+  <p><strong>Tip:</strong> The geometric distribution is memoryless: the probability of success on the \( k^{\text{th}} \) trial does not depend on what happened before.</p>
+</div>
+
+<div class='note-section'>
+  <h4>Geometric Distribution Tips</h4>
+  <p>Use <code>geometpdf(p, x)</code> for exact: \( P(X = x) \)</p>
+    <p>Use <code>geometcdf(p, x)</code> for: \( P(X \leq x) \)</p>
+    <li>To find \( P(X > x) \), use:
+      \[
+      1 - \text{geometcdf}(p, x)
+      \]
+    </li>
+    <p><strong>Example:</strong> What’s the probability that the first success occurs after 4 trials if \( p = 0.3 \)?<br>
+      \[
+      P(X > 4) = 1 - \text{geometcdf}(0.3, 4)
+      \]
+    </p>
+  </ul>
+</div>
+
+
+<div class='note-section'>
+    <h3><strong>Summary: Comparing Binomial and Geometric</strong></h3>
+  <table style="border-collapse: collapse;" cellpadding="8">
+    <thead>
+      <tr>
+        <th style="border: 1px solid black;">Feature</th>
+        <th style="border: 1px solid black;">Binomial</th>
+        <th style="border: 1px solid black;">Geometric</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid black;">Number of trials</td>
+        <td style="border: 1px solid black;">Fixed</td>
+        <td style="border: 1px solid black;">Until first success
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black;">Mean</td>
+        <td style="border: 1px solid black;">\( \mu = np \)</td>
+        <td style="border: 1px solid black;">
+          \( \mu = \frac{1}{p} \)
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black;">Distribution shape</td>
+        <td style="border: 1px solid black;">Symmetric if \( p = 0.5 \); skewed otherwise</td>
+        <td style="border: 1px solid black;">
+       Always right-skewed
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Calculator Hacks for Probability Distributions (TI-84/CE)</strong></h3>
+  <p>Use your calculator efficiently to find binomial and geometric probabilities. The key functions are under:</p>
+
+    <p><strong>2nd &rarr; VARS</strong> (this opens the DISTR menu)<br>
+    Scroll down to access:<br>
+        <code>binompdf(n, p, x)</code>: Finds \( P(X = x) \)<br>
+        <code>binomcdf(n, p, x)</code>: Finds \( P(X \leq x) \)<br>
+        <code>geometpdf(p, x)</code>: Finds \( P(X = x) \)<br>
+        <code>geometcdf(p, x)</code>: Finds \( P(X \leq x) \)<br>
+      
+
+
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

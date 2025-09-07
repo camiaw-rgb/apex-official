@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+ <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+      <div class="unit-static">
+        <h3>Unit 1: Exploring One-Variable Data</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit1les.html">Lesson</a>
+              <a href="apstatsunit1.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+
+      <div class="unit-list">
+        <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+        <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+        <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+        <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+        <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+<!-- Notes -->
+
+  <!-- Main content section -->
+  <div class="quiz">
+    <h1>Unit 1: Exploring One-Variable Data</h1>
+
+    <p>In this unit, we examine methods for displaying and summarizing one-variable data. Common representations include dot plots, histograms, and box plots. These visual tools help us understand the distribution of data in terms of center, shape, and spread.</p>
+
+     <h3> <strong>Individuals and Variables</strong></h3>
+  <p>
+      <strong>Individuals</strong> are the objects described by a set of data (e.g., people, animals, cars, schools).</p>
+      <p><strong>Variable</strong> is any characteristic that can vary from one individual to another (e.g., height, hair color, age).</p>
+
+  <h3> <strong>Categorical vs. Quantitative Variables</strong></h3>
+  <p>
+   <strong>Categorical Variable</strong>: Places individuals into groups or categories (e.g., eye color, car brand).</p>
+      <p><strong>Quantitative Variable</strong>: Takes numerical values for which arithmetic operations make sense (e.g., age, weight).</p>
+  <div class="tip">
+    <strong>Note:</strong> If you can average the data, it's probably quantitative.
+  </div>
+
+  <h3><strong>Distribution of a Variable</strong></h3>
+  <p>
+    The <strong>distribution</strong> of a variable tells us what values the variable takes and how often it takes them.
+  </p>
+  <div class="example">
+    <strong>Example:</strong> 100 students were asked about their favorite subject:<br>
+    Math: 35, Science: 25, English: 20, History: 20.
+  </div>
+
+  <h3><strong>Describing the Overall Pattern of a Distribution – Use <strong>SOCS</strong></strong></h3>
+    <p><strong>S – Shape</strong>: Describe the form of the distribution (e.g., symmetric, skewed left/right, bimodal).</p>
+    <p><strong>O – Outliers</strong>: Identify any values that stand out from the pattern.</p>
+    <p><strong>C – Center</strong>: Estimate the "typical" value (use mean or median).</p>
+      <p><strong>S – Spread</strong>: Describe the range or variability (e.g., minimum and maximum values).</p>
+ <div class="tip">
+    <strong>Note:</strong> Always describe the distribution in context of the question.
+  </div><br>
+  <div class="example">
+    <strong>Example:</strong><br><img src="https://i.ibb.co/Q71VM6D6/Screen-Shot-2025-07-20-at-1-20-08-AM.png" width="400"
+<br><br>The tips distribution is skewed to the right and unimodal (S- Shape). There is a gap from $15 - $20 and a possible outlier from $20 - $20.25 (O- Outliers). The distribution of tips is centered at the median which is between $2.50 and $5.00 (C- Center). There is a large spread and high variability with a range of $22.50 (S- Spread).
+  </div>
+
+<h3><strong>Skewed Distributions</strong></h3>
+  <p>Skewed distributions occur when the data is not symmetrical. Instead of having a bell-shaped curve like a normal distribution, the data stretches more on one side.</p>
+
+    <p><strong>Right-skewed (positively skewed):</strong> The tail is longer on the right side. Most values are clustered on the left, but some high outliers stretch the data to the right.</p>
+    <p><strong>Left-skewed (negatively skewed):</strong> The tail is longer on the left side. Most values are higher, but a few low values pull the distribution to the left.</p>
+<img src="https://i.ibb.co/HLy0qT8c/Screen-Shot-2025-07-20-at-1-31-16-AM.png" width="500">
+
+  <h3><strong>Outliers</strong></h3>
+  <p>
+    An <strong>outlier</strong> is a value that falls far from the rest of the data. Use the <strong>1.5 × IQR Rule</strong> to identify them:
+  </p>
+    <p>Q1 − 1.5 × IQR <br><strong>OR</strong> <br>Q3 + 1.5 × IQR</p>
+<p><strong>Example:</strong><br><p><strong>Low outlier cutoff:</strong> \( Q_1 - 1.5 \times \text{IQR} = 28 - 1.5(12) = 10 \) ⇒ 2 is an outlier</p>
+    <p><strong>High outlier cutoff:</strong> \( Q_3 + 1.5 \times \text{IQR} = 40 + 1.5(12) = 58 \) ⇒ no high outlier</p></p>
+    <p>Outliers fall outside the expected range and can distort summary statistics.</p>
+
+
+<div class="note-section">
+  <h3><strong>The Mean (\( \bar{x} \))</strong></h3>
+  <p>To find the <strong>mean</strong> of a set of observations, add all the values and divide by the number of observations.</p>
+  <p>If the \( n \) observations are \( x_1, x_2, \ldots, x_n \), the mean is:</p>
+  <p>
+    \[
+      \bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n} \quad \text{or simply} \quad \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
+    \]
+  </p>
+</div>
+
+<div class="note-section">
+  <h3><strong>The Median (M)</strong></h3>
+    <p>The median M is the midpoint of the distribution.</p>
+    <p>Arrange all observations in order from smallest to largest.</p>
+    <p>If \( n \) is odd, the median is the middle value: \( \frac{n+1}{2} \)</p>
+    <p>If \( n \) is even, the median is the average of the two middle values: \( \frac{n}{2} \) and \( \frac{n}{2} + 1 \)</p>
+
+</div>
+
+<div class="note-section">
+  <h3><strong>The Five-Number Summary</strong></h3>
+  <p>The five-number summary consists of:</p>
+  <p><strong>Minimum – Q1 – Median – Q3 – Maximum</strong></p>
+  <p>It describes the spread and center of a data set in a simple way, moving from smallest to largest values.</p>
+</div>
+
+<div class="note-section">
+  <h3><strong>The Quartiles (Q1 and Q3)</strong></h3>
+    <p>Arrange the data in increasing order and find the median.</p>
+    <p><strong>Q1</strong>: Median of the lower half (values below the overall median).</p>
+    <p><strong>Q3</strong>: Median of the upper half (values above the overall median).</p>
+  <p><strong>Example:</strong> 2, 14, 28, 29, 30, 32, 33, 34, 40, 42, 52</p>
+  <p>Five-number summary: Min = 2, Q1 = 28, Med = 32, Q3 = 40, Max = 52</p>
+</div>
+
+<div class="note-section">
+    <h3><strong>The Interquartile Range (IQR)</strong></h3>
+  <p>The IQR is the distance between the first and third quartiles:</p>
+  <p><strong>IQR = Q3 − Q1</strong></p>
+  <p><strong>Example:</strong> \( \text{IQR} = 40 - 28 = 12 \)</p>
+</div>
+
+ 
+
+<div class="note-section">
+    <h3><strong>Boxplot</strong></h3>
+  <p>A boxplot is a graph of the five-number summary, with outliers plotted individually.</p>
+  <ul class="bullet-list">
+    <li>A central box spans the quartiles.</li>
+    <li>A line inside the box marks the median.</li>
+    <li>Observations more than 1.5 × IQR outside the central box are plotted individually as outliers.</li>
+    <li>Lines (whiskers) extend from the box to the smallest and largest observations, not including outliers.</li>
+  </ul>
+
+  <p><strong>Example:</strong></p>
+  <img src="https://i.ibb.co/MkLqMx4Z/Screen-Shot-2025-07-20-at-2-20-50-AM.png" width="500">
+
+<div class="note-section">
+  <h3><strong>The Standard Deviation (S or Sx)</strong></i></h3>
+  <p>The standard deviation of a set of observations is the average of the squares of the deviations from their mean. The formula for the standard deviation of \( n \) observations \( x_1, x_2, \ldots, x_n \) is:</p>
+
+  <p>
+    \[
+    s = \sqrt{ \frac{ \sum (x_i - \bar{x})^2 }{ n - 1 } }
+    \]
+  </p>
+
+  <h4>Calculation of the Standard Deviation</h4>
+  <p>Consider the data below which has a mean of 4.8:</p>
+
+<img src="https://i.ibb.co/NnWKtty9/Screen-Shot-2025-07-20-at-2-25-08-AM.png" width="300">
+
+  <p>
+    So the standard deviation is:
+    \[
+    s = \sqrt{ \frac{22.8}{5 - 1} } = \sqrt{ \frac{22.8}{4} } = \sqrt{5.7} \approx 2.387
+    \]
+  </p>
+<!-- Types of Graphs -->
+<div class="note-section">
+  <h3><strong>Types of Graphs</strong></h3>
+  <h4>For Categorical Variables</h4>
+  <ul class="bullet-list">
+    <li><strong>Bar Graph:</strong> Displays frequencies or proportions in vertical or horizontal bars.</li>
+    <li><strong>Pie Chart:</strong> Shows proportions as sectors of a circle (only when data forms a whole).</li>
+    <li><strong>Segmented Bar Chart:</strong> Compares proportions within categories side by side.</li>
+  </ul>
+
+  <h4>For Quantitative Variables</h4>
+  <ul class="bullet-list">
+    <li><strong>Dotplot:</strong> Dots stacked above values. Great for small data sets.</li>
+    <li><strong>Stemplot:</strong> Preserves data values and sorts them visually.</li>
+    <li><strong>Histogram:</strong> Groups data into intervals (bins). Great for large data sets.</li>
+    <li><strong>Boxplot:</strong> Displays the five-number summary and outliers.</li>
+  </ul>
+</div>
+
+<!-- Types of Distributions -->
+<div class="note-section">
+  <h3><strong>Types of Distributions</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>Symmetric:</strong> Left and right sides are mirror images.</li>
+    <li><strong>Skewed Right (positive):</strong> Right tail is longer.</li>
+    <li><strong>Skewed Left (negative):</strong> Left tail is longer.</li>
+    <li><strong>Bimodal:</strong> Two peaks.</li>
+    <li><strong>Uniform:</strong> All bars are roughly the same height.</li>
+    <li><strong>Bell-Shaped:</strong> Symmetric and mound-shaped (normal).</li>
+  </ul>
+  <p>Always describe using <strong>SOCS</strong>: Shape, Outliers, Center, Spread.</p>
+</div>
+
+<!-- Z-Score -->
+<div class="note-section">
+    <h3><strong>Z-Score (Standardized Score)</strong></h3>
+  <p>A z-score measures how many standard deviations a data point is from the mean.</p>
+  <p>Use this formula:</p>
+  <p>
+    \[
+    z = \frac{x - \bar{x}}{s}
+    \]
+  </p>
+  <ul class="bullet-list">
+    <li>If \( z > 0 \), the value is above the mean.</li>
+    <li>If \( z < 0 \), the value is below the mean.</li>
+    <li>If \( |z| \geq 2 \), the value may be considered unusual.</li>
+  </ul>
+  <div class="example">
+    <strong>Example:</strong> A student scores 85 on a test with mean 75 and standard deviation 5.<br>
+    \[
+    z = \frac{85 - 75}{5} = \frac{10}{5} = 2
+    \]<br>
+    → This score is 2 standard deviations above the mean.
+  </div>
+</div>
+
+<!-- Empirical Rule -->
+<div class="note-section">
+  <h3><strong>The Empirical Rule (68–95–99.7 Rule)</strong></h3>
+  <p>In a <strong>normal distribution</strong> (symmetric and bell-shaped):</p>
+  <ul class="bullet-list">
+    <li>About 68% of values fall within 1 standard deviation of the mean</li>
+    <li>About 95% fall within 2 standard deviations</li>
+    <li>About 99.7% fall within 3 standard deviations</li>
+  </ul>
+  <img src="https://i.ibb.co/N6nXWydr/Screen-Shot-2025-07-20-at-2-36-18-AM.png" width="300" >
+</div>
+
+<!-- Choosing the Best Summary -->
+<div class="note-section">
+  <h3><strong>Choosing the Best Summary Statistic</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>If data is symmetric and has no outliers:</strong> Use the <strong>mean</strong> and <strong>standard deviation</strong>.</li>
+    <li><strong>If data is skewed or has outliers:</strong> Use the <strong>median</strong> and <strong>IQR</strong>.</li>
+  </ul>
+  <div class="tip"><strong>💡 Tip:</strong> Always match the summary statistic to the shape of the distribution!</div>
+</div>
+
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>
+
+
+

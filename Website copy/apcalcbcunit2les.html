@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Calculus BC Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Calculus BC</h2>
+        <p>10 Units</p>
+      </div>
+
+  <a href="apcalcbcunit1.html" class="unit-link">Unit 1: Limits and Continuity</a>
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 2: Differentiation: Definition and Fundamental Properties</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apcalcbcunit2les.html">Notes</a>
+              <a href="apcalcbcunit2.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apcalcbcunit3les.html" class="unit-link">Unit 3: Differentiation: Composite, Implicit, and Inverse Functions</a>
+        <a href="apcalcbctunit4les.html" class="unit-link">Unit 4: Contextual Applications of Differentiation</a>
+        <a href="apcalcbcunit5les.html" class="unit-link">Unit 5: Analytical Applications of Differentiation</a>
+        <a href="apcalcbcunit6les.html" class="unit-link">Unit 6: Integration and Accumulation of Change</a>
+ <a href="apcalcbcunit7les.html" class="unit-link">Unit 7: Differential Equations</a>
+<a href="apcalcbcunit8les.html" class="unit-link">Unit 8: Applications of Integration</a>
+<a href="apcalcbcunit9les.html" class="unit-link">Unit 9: Parametric Equations, Polar Coordinates, and Vector-Valued Functions</a>
+<a href="apcalcbcunit10les.html" class="unit-link">Unit 10: Infinite Sequences and Series</a>
+      </div>
+    </aside>
+
+
+<!----- Notes Section -------->
+<div class="quiz">
+<h1><strong>Unit 2: Differentiation</strong></h1>
+<p>Students will apply limits to define the derivative, become skillful at determining derivatives, and continue to develop mathematical reasoning skills.</p>
+
+<div class='note-section'>
+  <h3><strong>Defining the Derivative of a Function at a Point</strong></h3>
+
+  <h4><strong>Limit Definition of the Derivative</strong></h4>
+  <ul class="bullet-list">
+    <li>The derivative of a function at a point \( x = a \) is defined as 
+      \[
+      f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}
+      \]
+      provided the limit exists. This measures the slope of the secant line between \( x = a \) and \( x = a+h \) as \( h \) approaches zero, becoming the slope of the tangent line. If the limit fails to exist (e.g., due to discontinuity or sharp corners), the function is not differentiable at \( a \).</li>
+    <li>To evaluate this limit, you typically simplify the difference quotient algebraically, then substitute \( h = 0 \) after cancellation. Example: For \( f(x) = x^2 \), 
+      \[
+      f'(a) = \lim_{h \to 0} \frac{(a+h)^2 - a^2}{h} = \lim_{h \to 0} \frac{2ah + h^2}{h} = 2a
+      \]
+      which shows the slope depends linearly on \( a \).</li>
+    <li>Graphically, \( f'(a) \) is the slope of the tangent line to the curve at \( x=a \). This tangent line represents the instantaneous direction of the function’s growth or decay at that point, not the overall average slope over an interval.</li>
+    <li>Physically, the derivative at a point can represent instantaneous velocity (change of position with respect to time) or any other instantaneous rate of change, depending on the context. For example, if \( s(t) \) is position, \( s'(t) \) is velocity at time \( t \).</li>
+    <li>Common mistakes include trying to plug in \( h=0 \) too early (before simplification) and assuming a derivative exists just because the function is defined at \( a \). The limit must exist and be finite from both sides for differentiability.</li>
+  </ul>
+
+  <h4><strong>Alternate Forms of the Definition</strong></h4>
+  <ul class="bullet-list">
+    <li>Another form of the derivative definition uses \( x \) approaching \( a \):
+      \[
+      f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x-a}
+      \]
+      This form is especially useful when given a limit expression directly in terms of \( x \) and \( a \), such as in AP free-response questions.</li>
+    <li>Both forms are equivalent; the \( h \)-form emphasizes change from a fixed point, while the \( x \)-form emphasizes approaching \( a \) directly. Knowing both allows flexibility in solving problems.</li>
+    <li>Example: Using \( x \)-form for \( f(x) = \sqrt{x} \) at \( a = 4 \):
+      \[
+      f'(4) = \lim_{x \to 4} \frac{\sqrt{x} - 2}{x - 4} \cdot \frac{\sqrt{x} + 2}{\sqrt{x} + 2} = \lim_{x \to 4} \frac{1}{\sqrt{x} + 2} = \frac{1}{4}
+      \]</li>
+    <li>Both definitions require the function to be defined near \( a \) and to have a single slope value from both sides. If the left and right slopes differ, the derivative does not exist at that point.</li>
+    <li>Common pitfalls include forgetting to rationalize when square roots are present, or misinterpreting the limit’s result as an average rate instead of an instantaneous rate.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Defining the Derivative as a Function</strong></h3>
+
+  <h4><strong>Derivative Function Concept</strong></h4>
+  <ul class="bullet-list">
+    <li>The derivative function \( f'(x) \) gives the slope of the tangent line to \( f \) at any point \( x \). It is found by applying the limit definition:
+      \[
+      f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}
+      \]
+      and leaving \( x \) as a variable instead of plugging in a specific value.</li>
+    <li>Example: For \( f(x) = x^2 \), 
+      \[
+      f'(x) = \lim_{h \to 0} \frac{(x+h)^2 - x^2}{h} = \lim_{h \to 0} \frac{2xh + h^2}{h} = 2x
+      \]
+      This shows the derivative function produces the slope for any \( x \), not just one point.</li>
+    <li>The derivative function is itself a function and can be graphed, analyzed, and differentiated again. Its sign tells us where \( f \) is increasing (\( f'(x) > 0 \)) or decreasing (\( f'(x) < 0 \)).</li>
+    <li>In applied contexts, \( f'(x) \) can model changing rates over time, such as acceleration when \( f(x) \) is velocity. This connects directly to higher-order derivatives later in the course.</li>
+    <li>Common errors include treating \( f'(x) \) as a single number, forgetting it varies with \( x \), and mixing up the roles of \( x \) and \( h \) when using the limit definition.</li>
+  </ul>
+
+  <h4><strong>Numerical and Graphical Estimation</strong></h4>
+  <ul class="bullet-list">
+    <li>The derivative function can be estimated numerically using difference quotients with small \( h \) values for various \( x \). This approach is useful when an explicit formula for \( f \) is unknown but data points are given.</li>
+    <li>Graphically, the slope of the tangent line at various \( x \)-values can be approximated and plotted to visualize \( f'(x) \). This is especially important in interpreting motion graphs.</li>
+    <li>Example: If \( f(t) \) represents position at time \( t \), plotting the slope of tangents on \( f(t) \) vs. \( t \) produces the velocity-time graph, which can then be analyzed for acceleration.</li>
+    <li>This connects directly to calculus concepts in later units, such as optimization and motion analysis, where understanding how \( f'(x) \) behaves is essential.</li>
+    <li>Common mistakes include misreading slopes on a graph (especially if axes are scaled differently) and assuming the derivative’s magnitude alone determines the function’s shape without considering sign.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Connecting Differentiability and Continuity</strong></h3>
+
+  <h4><strong>Relationship Between the Two</strong></h4>
+  <ul class="bullet-list">
+    <li>If a function is differentiable at \( x = a \), then it must be continuous at \( x = a \). Differentiability is a stronger condition: it requires not only that \( f(a) \) match the limit from both sides, but also that the slopes from both sides are equal and finite.</li>
+    <li>Continuity does not imply differentiability. Functions can be continuous but not differentiable at points where there are sharp corners (e.g., \( |x| \) at 0), cusps (e.g., \( x^{2/3} \) at 0), or vertical tangents (e.g., \( x^{1/3} \) at 0).</li>
+    <li>Example: \( f(x) = |x| \) is continuous everywhere but has no derivative at \( x = 0 \) because the left-hand slope is -1 and the right-hand slope is +1. This mismatch means the derivative limit does not exist.</li>
+    <li>In motion problems, non-differentiable points correspond to abrupt changes in velocity, which would require infinite acceleration — physically unrealistic in many contexts but possible in idealized models.</li>
+    <li>Common misconceptions include thinking differentiability can “fix” discontinuity or assuming a piecewise function is differentiable at its joint just because it’s continuous there. Always check the slope from both sides to confirm.</li>
+  </ul>
+
+  <h4><strong>Testing for Differentiability</strong></h4>
+  <ul class="bullet-list">
+    <li>To test if \( f \) is differentiable at \( x = a \):  
+      (1) Check if \( f \) is continuous at \( a \).  
+      (2) Compute \( f'(a^-) \) and \( f'(a^+) \) from the left and right.  
+      (3) Confirm both one-sided derivatives exist and are equal.</li>
+    <li>Example: For \( f(x) = \begin{cases} x^2, & x<1 \\ 2x-1, & x\ge1 \end{cases} \), the function is continuous at \( x=1 \) (both sides give 1). Left-hand derivative: \( 2x \) at \( x=1 \) is 2; right-hand derivative: derivative of \( 2x-1 \) is 2. Equal slopes mean differentiable at 1.</li>
+    <li>Vertical tangents occur when \( f'(a^-) \) and \( f'(a^+) \) both approach \( \pm\infty \) but match in sign. This means the function is not differentiable at that point despite continuous shape.</li>
+    <li>This topic directly links to Unit 1’s continuity and one-sided limits, reinforcing that derivative existence depends on limit behavior from both directions.</li>
+    <li>Common mistakes include skipping the slope equality check and only verifying continuity, or miscomputing one-sided derivatives for piecewise definitions.</li>
+  </ul>
+</div>
+
+
+<div class='note-section'>
+  <h3><strong>Determining Derivatives for Elementary Functions</strong></h3>
+
+  <h4><strong>Power and Constant Functions</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Power rule statement and meaning.</strong> For any real exponent \( n \), the derivative of \( f(x)=x^{n} \) is \( f'(x)=n x^{n-1} \) wherever the expression makes sense. This comes from applying the limit definition to the binomial/series expansion and seeing the linear term dominate as \( h\to 0 \). Conceptually, it tells you how the slope scales with both the exponent and the current input value.</li>
+    <li><strong>How to apply it step-by-step (example 1).</strong> Differentiate \( f(x)=x^{5} \): bring down the exponent and subtract one to get \( f'(x)=5x^{4} \). This requires no product or chain rule because it is a single power of \( x \). Always check whether the base is just \( x \) or a composition like \( (3x-1)^{5} \) (which needs chain rule later).</li>
+    <li><strong>Constants and constant multiples.</strong> If \( f(x)=C \) (a horizontal line), then \( f'(x)=0 \) because the slope is zero everywhere. If \( f(x)=C\cdot g(x) \), then \( f'(x)=C\cdot g'(x) \), meaning constants “pass through” the derivative operator. This simplifies long expressions by letting you factor constants out before differentiating.</li>
+    <li><strong>Negative and fractional powers.</strong> The power rule still applies: e.g., \( \dfrac{d}{dx}\big(x^{-2}\big)=-2x^{-3} \) and \( \dfrac{d}{dx}\big(x^{1/2}\big)=\dfrac{1}{2}x^{-1/2}=\dfrac{1}{2\sqrt{x}} \) for \( x>0 \). Be mindful of domains because fractional powers may restrict \( x \) and negative powers introduce vertical asymptotes where \( x=0 \). Domain awareness connects to Unit 1’s continuity discussion.</li>
+    <li><strong>Common mistakes and quick checks.</strong> Students often forget to decrement the exponent or they treat \( (ax)^{n} \) as \( a x^{n} \) without accounting for \( a^{n} \). Confirm the base is exactly \( x \); if it is \( (ax+b)^{n} \), you will need chain rule (covered later). Sanity-check by estimating slope at a simple point, e.g., for \( x^{2} \) at \( x=1 \), \( f'(1)=2 \) matches the graph’s slope.</li>
+  </ul>
+
+  <h4><strong>Trigonometric, Exponential, and Logarithmic Functions</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Core trig derivatives (radians required).</strong> Memorize \( (\sin x)'=\cos x \), \( (\cos x)'=-\sin x \), and \( (\tan x)'=\sec^{2}x \), with \( (\csc x)'=-\csc x\cot x \), \( (\sec x)'=\sec x\tan x \), \( (\cot x)'=-\csc^{2}x \). These follow from the special trig limits in Unit 1 and are valid only in radian measure. Always confirm the problem is in radians on AP exams.</li>
+    <li><strong>Exponential functions.</strong> \( (e^{x})'=e^{x} \) because \( e^{x} \) is its own rate of change; for general bases \( a>0 \), \( (a^{x})'=a^{x}\ln a \). Example: \( \dfrac{d}{dx}\big(3\cdot 2^{x}\big)=3\cdot 2^{x}\ln 2 \). Recognize that the natural base \( e \) simplifies work and appears often in modeling.</li>
+    <li><strong>Logarithms.</strong> \( (\ln x)'=\dfrac{1}{x} \) for \( x>0 \) and \( (\log_{a} x)'=\dfrac{1}{x\ln a} \). Example: \( \dfrac{d}{dx}\big(\ln(5x)\big)=\dfrac{1}{5x}\cdot 5=\dfrac{1}{x} \) if treated by chain rule (formally covered later). Logs convert multiplicative changes into additive rates, which helps in growth/decay problems.</li>
+    <li><strong>Worked example combining types.</strong> Differentiate \( f(x)=x^{2}\sin x+\ln x \) (for \( x>0 \)): the derivative is \( f'(x)=2x\sin x+x^{2}\cos x+\dfrac{1}{x} \) using sum, product (for \( x^{2}\sin x \)), and log rules. Each term’s rule is applied locally, then combined into a single expression.</li>
+    <li><strong>Common mistakes and connections.</strong> Do not use degree mode; derivatives of trig functions assume radians. Do not confuse \( (\ln x)' \) with \( \ln(x)' \) notation; the derivative is \( 1/x \), not “\( \ln \) prime.” These elementary derivatives are the building blocks for the product, quotient, and chain rules in later subtopics.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Basic Differentiation Rules</strong></h3>
+
+  <h4><strong>Constant, Constant Multiple, and Sum/Difference Rules</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Linearity of the derivative.</strong> The derivative is linear: \( (c)'\!=0 \), \( (c\,f)'\!=c\,f' \), and \( (f\pm g)'\!=f'\pm g' \). Linearity allows term-by-term differentiation, dramatically simplifying long expressions. This is especially helpful before applying product/quotient/chain rules.</li>
+    <li><strong>Step-by-step example (polynomial).</strong> For \( p(x)=4x^{5}-3x^{2}+7 \), apply term-wise rules: \( p'(x)=4\cdot 5x^{4}-3\cdot 2x+0=20x^{4}-6x \). Notice constants vanish and coefficients pass through unchanged. This pattern generalizes to any polynomial.</li>
+    <li><strong>Combining with elementary derivatives.</strong> If \( F(x)=3e^{x}-2\sin x+\ln x \) (domain \( x>0 \)), then \( F'(x)=3e^{x}-2\cos x+\dfrac{1}{x} \). Each term uses its own elementary rule, then results are added. Always keep domains in mind when logs are present.</li>
+    <li><strong>Strategic factoring before differentiating.</strong> Sometimes factor a constant or simple expression to expose a cleaner structure. For example, \( \dfrac{d}{dx}[5(x^{3}-x)]=5(3x^{2}-1) \). This avoids reapplying product rule unnecessarily when factors are constants.</li>
+    <li><strong>Common mistakes and checks.</strong> Do not distribute derivatives over products (that is a different rule). Watch signs when differentiating differences, and treat each term independently. A quick check is to test a simple point numerically to ensure the slope’s sign and magnitude are reasonable.</li>
+  </ul>
+
+  <h4><strong>Power Rule and Notation (Prime, Leibniz, and Differential Form)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Notation equivalence.</strong> \( f'(x) \), \( \dfrac{dy}{dx} \), and \( D_{x}[f(x)] \) all denote the derivative of \( y=f(x) \) with respect to \( x \). Higher derivatives use \( f''(x) \), \( \dfrac{d^{2}y}{dx^{2}} \), etc. Choose the notation that best fits the problem’s context (graphical vs. algebraic vs. differential equations).</li>
+    <li><strong>Applying the power rule in each notation.</strong> If \( y=x^{n} \), then \( \dfrac{dy}{dx}=n x^{n-1} \) and \( y'=n x^{n-1} \). Practice translating between notations seamlessly so you can follow AP FRQ prompts regardless of their style.</li>
+    <li><strong>Differentials perspective.</strong> Writing \( dy=f'(x)\,dx \) interprets the derivative as a local linear scale factor between changes in \( x \) and changes in \( y \). This viewpoint becomes useful for error propagation and differential approximations in later units.</li>
+    <li><strong>Worked example with mixed notation.</strong> Given \( y=7x^{-3/2} \), \( \dfrac{dy}{dx}=7\left(-\dfrac{3}{2}\right)x^{-5/2}=-\dfrac{21}{2}x^{-5/2} \). Rewriting with radicals: \( y'=-\dfrac{21}{2\;x^{5/2}}=-\dfrac{21}{2x^{2}\sqrt{x}} \) for \( x>0 \). Notation changes do not alter the calculus.</li>
+    <li><strong>Common pitfalls.</strong> Students sometimes treat \( \dfrac{dy}{dx} \) as a fraction in all settings; while it behaves fraction-like in differential manipulations, remember it is a limit. Also, confusing \( d^{2}y/dx^{2} \) with \( (dy/dx)^{2} \) is a frequent error; the former is the second derivative, not a square.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Applying Differentiation Rules</strong></h3>
+
+  <h4><strong>Polynomials and Sums: Step-by-Step Workflow</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Plan the attack.</strong> Identify term types (powers, exponentials, trig, logs) and mark where product/quotient/chain rules will be needed. Factor out constants first and reorder terms if it reveals simpler patterns. A clear plan reduces sign mistakes and missed rules.</li>
+    <li><strong>Worked example (mixed polynomial/trig/log).</strong> For \( f(x)=2x^{4}-3x\cos x+\ln(2x) \), handle each term: \( (2x^{4})'=8x^{3} \); \( (-3x\cos x)'=-3(\cos x - x\sin x) \) by product rule; \( (\ln(2x))'=\dfrac{1}{2x}\cdot 2=\dfrac{1}{x} \) by chain rule with \( u=2x \). Combine to get \( f'(x)=8x^{3}-3\cos x+3x\sin x+\dfrac{1}{x} \) for \( x>0 \).</li>
+    <li><strong>Check domains and simplify.</strong> After differentiating, state domain restrictions (e.g., \( x>0 \) for logs, \( x\neq 0 \) for negative powers) and simplify algebraically only when it improves clarity. Domain statements connect back to continuity and differentiability from Unit 1.</li>
+    <li><strong>Interpret the result.</strong> Use signs of \( f'(x) \) to anticipate where the original function increases or decreases, previewing Unit 3 analysis. For the example above, \( 8x^{3} \) dominates for large \( |x| \), suggesting increasing end behavior.</li>
+    <li><strong>Common mistakes and quick audit.</strong> Missing a product rule is the number-one error when a factor like \( x\cos x \) appears. Another is forgetting the inner derivative when differentiating \( \ln(ax) \) or \( a^{x} \). Audit your answer by scanning each original term and confirming an appropriate rule was applied once and only once.</li>
+  </ul>
+
+  <h4><strong>Chain Rule Preview: Basic Compositions (No Full Generality Yet)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Idea of composition.</strong> When the input to a basic function is itself a function, you must account for how fast the inner input changes. The chain rule states \( \dfrac{d}{dx}f(g(x))=f'(g(x))\cdot g'(x) \). We preview simple cases to avoid misapplying the power rule.</li>
+    <li><strong>Worked example (power of a linear function).</strong> \( \dfrac{d}{dx}\big((3x-1)^{5}\big)=5(3x-1)^{4}\cdot 3=15(3x-1)^{4} \). The extra factor \( 3 \) comes from the derivative of the inside \( g(x)=3x-1 \). Forgetting this factor is the classic chain-rule error.</li>
+    <li><strong>Log and exponential with linear inner functions.</strong> \( \dfrac{d}{dx}\big(\ln(5x-2)\big)=\dfrac{1}{5x-2}\cdot 5=\dfrac{5}{5x-2} \) (domain \( 5x-2>0 \)); \( \dfrac{d}{dx}\big(e^{2x}\big)=e^{2x}\cdot 2 \). Recognize the pattern “outer derivative evaluated at inner” times “inner derivative.”</li>
+    <li><strong>Trig with linear inner functions.</strong> \( \dfrac{d}{dx}\big(\sin(4x)\big)=\cos(4x)\cdot 4 \) and \( \dfrac{d}{dx}\big(\cos(2x-3)\big)=-\sin(2x-3)\cdot 2 \). This extends the elementary trig derivatives to more realistic inputs that appear in modeling.</li>
+    <li><strong>Common pitfalls and connections.</strong> Misidentifying a composition as a simple power leads to missing the inner derivative. Always label “outer” and “inner” before differentiating; this habit will pay off when we formalize the chain rule and related techniques (implicit differentiation, inverse functions) next.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Product and Quotient Rules</strong></h3>
+
+  <h4><strong>Product Rule</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Formula and concept.</strong> The product rule states that if \( h(x) = f(x) \cdot g(x) \), then
+      \[
+      h'(x) = f'(x)g(x) + f(x)g'(x).
+      \]
+      This accounts for both functions changing simultaneously; you cannot simply differentiate each and multiply the results.</li>
+    <li><strong>Step-by-step process.</strong> 1) Label \( f(x) \) and \( g(x) \). 2) Differentiate \( f(x) \) while keeping \( g(x) \) unchanged, then add \( f(x) \) unchanged times the derivative of \( g(x) \). 3) Simplify only if it improves clarity. Example: \( \dfrac{d}{dx} \left[ x^2\sin x \right] = (2x)\sin x + (x^2)(\cos x) \).</li>
+    <li><strong>Why it works.</strong> The rule comes directly from the limit definition: the change in a product comes from the change in the first factor plus the change in the second factor, with both changes considered in small increments.</li>
+    <li><strong>Common mistakes.</strong> Students often forget one of the terms, reverse the order of multiplication without regard to function type (especially for vector/matrix calculus later), or think they can multiply derivatives directly. Always ensure both terms are present.</li>
+    <li><strong>Connections.</strong> The product rule is critical for differentiating physical formulas (e.g., \( F=ma(t) \), where both mass and acceleration vary) and appears in applications involving related rates and integration by parts.</li>
+  </ul>
+
+  <h4><strong>Quotient Rule</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Formula and concept.</strong> The quotient rule states that if \( h(x) = \dfrac{f(x)}{g(x)} \) and \( g(x) \neq 0 \), then
+      \[
+      h'(x) = \frac{f'(x)g(x) - f(x)g'(x)}{\left[g(x)\right]^2}.
+      \]
+      The order of subtraction matters: “low d-high minus high d-low, over low squared.”</li>
+    <li><strong>Step-by-step process.</strong> 1) Identify numerator \( f(x) \) and denominator \( g(x) \). 2) Differentiate \( f(x) \) and multiply by \( g(x) \). 3) Subtract \( f(x) \) times the derivative of \( g(x) \). 4) Place the result over \( g(x)^2 \). Example: \( \dfrac{d}{dx} \left[ \dfrac{\sin x}{x} \right] = \dfrac{\cos x \cdot x - \sin x \cdot 1}{x^2} \).</li>
+    <li><strong>Why it works.</strong> The quotient rule is derived from the product rule and chain rule applied to \( f(x) \cdot [g(x)]^{-1} \). Recognizing this connection helps in memorization and understanding.</li>
+    <li><strong>Common mistakes.</strong> Forgetting to square the denominator, reversing the subtraction order (leading to an overall sign error), and neglecting to check domain restrictions where \( g(x) = 0 \) are typical errors.</li>
+    <li><strong>Connections.</strong> The quotient rule is essential for differentiating rational functions, certain trigonometric expressions, and physical laws expressed as ratios (e.g., resistance, density, average rate formulas).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Higher-Order Derivatives</strong></h3>
+
+  <h4><strong>Definition and Notation</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>What they are.</strong> Higher-order derivatives are obtained by differentiating a derivative. The second derivative is \( f''(x) \) or \( \dfrac{d^2y}{dx^2} \), the third is \( f'''(x) \), and so on. This process can be repeated as long as the resulting function is differentiable.</li>
+    <li><strong>Notation styles.</strong> Prime notation \( f''(x) \) is common for low orders; Leibniz notation \( \dfrac{d^n y}{dx^n} \) is preferred for higher orders. In applied contexts, dots over variables (Newton notation) may be used for derivatives with respect to time.</li>
+    <li><strong>Step-by-step example.</strong> If \( f(x) = x^4 \), then \( f'(x) = 4x^3 \), \( f''(x) = 12x^2 \), \( f'''(x) = 24x \), and \( f^{(4)}(x) = 24 \). Each differentiation applies the rules from earlier sections independently.</li>
+    <li><strong>Common mistakes.</strong> Forgetting that each differentiation starts fresh from the previous derivative (not the original function) and carrying forward algebra errors from earlier steps. Also, some confuse \( (f'(x))^2 \) with \( f''(x) \), which are completely different.</li>
+    <li><strong>Connections.</strong> Second derivatives appear in concavity tests and acceleration in physics; third derivatives and beyond can model rates of change of rates (jerk in motion). Mastering basic differentiation rules ensures accuracy in higher orders.</li>
+  </ul>
+
+  <h4><strong>Applications and Interpretation</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>In physics.</strong> First derivative of position with respect to time is velocity, second is acceleration, third is jerk. Each step reveals a deeper level of how the system changes over time.</li>
+    <li><strong>In math analysis.</strong> Second derivatives test concavity and find points of inflection; higher derivatives are used in Taylor polynomial expansions and series approximations in AP Calculus BC’s later units.</li>
+    <li><strong>Worked example (concavity).</strong> Given \( f(x) = x^3 - 3x^2 + 2 \), \( f''(x) = 6x - 6 \). Setting \( f''(x) = 0 \) gives \( x=1 \) as a possible inflection point; testing intervals shows concave down for \( x<1 \) and concave up for \( x>1 \).</li>
+    <li><strong>Checking with graphs.</strong> Plotting the original function and its derivatives together clarifies the relationship: where \( f'(x) \) is increasing, \( f''(x) > 0 \) (concave up); where \( f'(x) \) is decreasing, \( f''(x) < 0 \) (concave down).</li>
+    <li><strong>Common pitfalls.</strong> Forgetting that points where \( f''(x) = 0 \) may not be inflection points — you must check for a sign change. Also, for motion problems, mixing up position, velocity, and acceleration graphs is a frequent error.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Practice Problems</strong></h3>
+
+  <h4><strong>Problem 1 (Enforcing Differentiability at a Junction (Solve for Parameters))</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Question.</strong> Let 
+      \[
+      f(x)=
+      \begin{cases}
+      x^{2}\sin x, & x<0,\\[4pt]
+      a\,x+b+e^{x}, & x\ge 0.
+      \end{cases}
+      \]
+      (a) Choose constants \( a \) and \( b \) so that \( f \) is <em>continuous</em> and <em>differentiable</em> at \( x=0 \). (b) Find the equation of the tangent line to \( f \) at \( x=0 \). Explain each step and why it works.</li>
+    <li><strong>Step 1: Enforce continuity at \( x=0 \) (Unit 1 connection).</strong> Continuity requires \( \lim_{x\to 0^-}f(x)=f(0)=\lim_{x\to 0^+}f(x) \). Left side: \( \lim_{x\to 0^-} x^{2}\sin x = 0 \) (since \( x^{2}\to 0 \) and \( |\sin x|\le 1 \)). Right side: \( f(0)=a\cdot 0 + b + e^{0}=b+1 \). Set equal to 0 to get \( b+1=0 \Rightarrow b=-1 \). This matches the three-part continuity test from Unit 1.</li>
+    <li><strong>Step 2: Enforce differentiability at \( x=0 \).</strong> Differentiability requires equal one-sided derivatives. Left derivative: \( \dfrac{d}{dx}(x^{2}\sin x)=2x\sin x + x^{2}\cos x \), so \( f'_-(0)=0 \). Right derivative: \( \dfrac{d}{dx}(a\,x+b+e^{x})=a+e^{x} \), hence \( f'_+(0)=a+1 \). Set \( f'_-(0)=f'_+(0) \Rightarrow 0=a+1 \Rightarrow a=-1 \). Differentiability ⇒ continuity, and we already satisfied continuity with \( b=-1 \).</li>
+    <li><strong>Step 3: State the parameters and justify.</strong> The only choice that makes \( f \) continuous and differentiable at \( 0 \) is \( a=-1 \) and \( b=-1 \). Any other pair would either break continuity (value mismatch) or produce unequal one-sided derivatives (slope mismatch).</li>
+    <li><strong>Step 4: Tangent line at \( x=0 \).</strong> With \( a=-1 \), \( b=-1 \): \( f(0)=0 \) and \( f'(0)=0 \). The tangent line is \( y=f(0)+f'(0)(x-0)=0 \), i.e., the \( x \)-axis. This follows from the point-slope form of a tangent using the derivative as slope.</li>
+    <li><strong>Common mistakes & connections.</strong> A typical error is to enforce only continuity (\( b=-1 \)) and forget to match derivatives; another is to treat \( x^{2}\sin x \) as non-differentiable at 0 despite being a product of smooth functions. This problem explicitly connects Unit 1 (continuity, one-sided limits) with Unit 2 (derivative as a slope and the requirement \( f'_-(0)=f'_+(0) \)).</li>
+  </ul>
+
+  <h4><strong>Problem 2 (Product & Quotient Rules with Higher-Order Derivatives)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Question.</strong> Define
+      \[
+      h(x)=\frac{(x^{2}+1)\,e^{3x}}{x-1}.
+      \]
+      (a) Compute \( h'(x) \) using product/quotient rules. (b) Compute \( h''(0) \). Show a clean workflow and justify each rule you use.</li>
+    <li><strong>Step 1: Organize with \( u\!/\!v \) structure.</strong> Let \( u(x)=(x^{2}+1)e^{3x} \) and \( v(x)=x-1 \), so \( h(x)=u/v \). The quotient rule gives 
+      \[
+      h'(x)=\frac{u'(x)v(x)-u(x)v'(x)}{[v(x)]^{2}}.
+      \]
+      We will find \( u'(x) \) by the product rule since \( u=(x^{2}+1)\cdot e^{3x} \).</li>
+    <li><strong>Step 2: Differentiate \( u \) via product rule.</strong> With \( p(x)=x^{2}+1 \) and \( q(x)=e^{3x} \), we have \( p'(x)=2x \) and \( q'(x)=3e^{3x} \). Thus 
+      \[
+      u'(x)=p'(x)q(x)+p(x)q'(x)=2x\,e^{3x}+(x^{2}+1)\cdot 3e^{3x}
+      =e^{3x}\big(2x+3x^{2}+3\big).
+      \]
+      Also \( v'(x)=1 \).</li>
+    <li><strong>Step 3: Assemble \( h'(x) \) and optionally factor.</strong> Substitute into the quotient rule:
+      \[
+      h'(x)=\frac{\;e^{3x}(2x+3x^{2}+3)\,(x-1)\;-\;(x^{2}+1)e^{3x}\cdot 1\;}{(x-1)^{2}}
+      =\frac{e^{3x}\Big[(2x+3x^{2}+3)(x-1)-(x^{2}+1)\Big]}{(x-1)^{2}}.
+      \]
+      Keeping \( e^{3x} \) factored helps later evaluations and reduces algebra slip-ups.</li>
+    <li><strong>Step 4: Prepare for \( h''(0) \) efficiently.</strong> It’s faster to evaluate needed pieces at \( x=0 \) rather than fully expanding everything. Compute base values: \( e^{0}=1 \), \( (x-1)|_{0}=-1 \), \( (x^{2}+1)|_{0}=1 \), and from Step 2 \( u'(0)=e^{0}(0+0+3)=3 \); also \( u(0)=1 \), \( v(0)=-1 \), \( v'(0)=1 \).</li>
+    <li><strong>Step 5: First derivative at 0 (as a checkpoint).</strong> Using \( h'=\dfrac{u'v-uv'}{v^{2}} \),
+      \[
+      h'(0)=\frac{(3)(-1)-(1)(1)}{(-1)^{2}}=\frac{-3-1}{1}=-4.
+      \]
+      This gives a reliable intermediate check before differentiating again.</li>
+    <li><strong>Step 6: Differentiate \( h' \) to get \( h'' \) (quotient rule again or use logarithmic differentiation idea).</strong> Continue with quotient rule on \( h'=\dfrac{N}{D} \) where \( N=u'v-uv' \) and \( D=v^{2} \). Then
+      \[
+      h''(x)=\frac{N'(x)D(x)-N(x)D'(x)}{[D(x)]^{2}}.
+      \]
+      At \( x=0 \), compute the needed pieces:  
+      • \( D(0)=v(0)^{2}=(-1)^{2}=1 \), \( D'(x)=2v(x)v'(x)\Rightarrow D'(0)=2(-1)(1)=-2 \).  
+      • \( N(x)=u'v-uv' \Rightarrow N(0)=3(-1)-1(1)=-4 \) (already used).  
+      • \( N'(x)=u''v+u'v'-u'v'-uv''=u''v-uv'' \) since the middle terms cancel. Here \( v''(x)=0 \), so \( N'(0)=u''(0)\,v(0) \).</li>
+    <li><strong>Step 7: Compute \( u''(0) \) cleanly.</strong> From Step 2, \( u'(x)=e^{3x}(2x+3x^{2}+3) \). Differentiate:
+      \[
+      u''(x)=3e^{3x}(2x+3x^{2}+3)+e^{3x}(2+6x)
+      =e^{3x}\big(6x+9x^{2}+9+2+6x\big)
+      =e^{3x}\big(9x^{2}+12x+11\big).
+      \]
+      Evaluate at 0: \( u''(0)=1\cdot 11=11 \). Thus \( N'(0)=u''(0)\,v(0)=11\cdot(-1)=-11 \).</li>
+    <li><strong>Step 8: Finish \( h''(0) \).</strong> Substitute into the quotient-once-more formula at \( x=0 \):
+      \[
+      h''(0)=\frac{N'(0)D(0)-N(0)D'(0)}{[D(0)]^{2}}
+      =\frac{(-11)(1)-(-4)(-2)}{1}
+      =-11-8=-19.
+      \]
+      Therefore \( h''(0)=-19 \). This uses a structured quotient-rule framework and targeted point evaluations to avoid unnecessary algebra.</li>
+    <li><strong>Common mistakes & connections.</strong> Frequent errors include forgetting the outer \( (x-1)^{2} \) in denominators, dropping the product-rule term when differentiating \( u \), or expanding everything before substituting \( x=0 \) (which increases algebra risk). This problem synthesizes: product rule, quotient rule, exponential derivatives, and higher-order derivatives with an efficient evaluation strategy.</li>
+  </ul>
+</div>
+
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, inital scale=1.0">
+     <title>Science Courses | Free Study Materials</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+     rel="stylesheet">
+          <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+.course-grid {
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive */
+  gap: 40px;               /* space between cards */
+  padding: 30px;
+  max-width: 1200px;       /* keeps grid neat */
+  margin: 50px auto;       /* centers grid horizontally */
+  justify-items: center;     /* center grid horizontally */
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 25px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 220px;          /* square cards for desktop */
+  aspect-ratio: 1 / 1;
+    }
+</style>
+
+     </head>
+    <body class="science-course">
+    <section class="sub-header">
+    <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+<i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSES</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+            </div>
+<i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+   <h1>Science Courses</h1>   
+</section>
+<!-------Science Courses------->
+ 
+<div class="course-grid">
+  <a href="apbiopage.html" class="course-card">
+  <img src="https://i.ibb.co/Mxz1gFdL/Screen-Shot-2025-08-26-at-12-28-02-AM.png" width="40" alt="AP Calculus AB" />
+    <h3>AP Biology</h3>
+<p>Notes & Practice</p>
+  </a>
+
+ <a href="apchempage.html" class="course-card">
+ <img src="https://i.ibb.co/j0mRV28/Screen-Shot-2025-08-26-at-12-29-19-AM.png" width="50" alt="AP Calculus AB" />
+    <h3>AP Chemistry</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+  <a href="apespage.html" class="course-card">
+  <img src="https://i.ibb.co/BV71Hvbc/Screen-Shot-2025-08-26-at-12-31-16-AM.png" width="45" alt="AP Calculus AB" />
+    <h3>AP Environmental Science</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+  <a href="apphysics1page.html" class="course-card">
+  <img src="https://i.ibb.co/Q3bx7bYn/Screen-Shot-2025-08-26-at-12-33-44-AM.png" width="50" alt="AP Calculus AB" />
+    <h3>AP Physics 1</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+  <a href="apphysicscpage.html" class="course-card">
+ <img src="https://i.ibb.co/qL2KHV9K/Screen-Shot-2025-08-26-at-12-37-49-AM.png" width="55" alt="AP Calculus AB" />
+    <h3>AP Physics C</h3>
+    <p>Notes & Practice</p>
+  </a>
+
+ <a href="appsychpage.html" class="course-card">
+ <img src="https://i.ibb.co/1Yxtw1jL/Screen-Shot-2025-08-26-at-12-39-32-AM.png" width="50" alt="AP Calculus AB" />
+    <h3>AP Psychology</h3>
+    <p>Notes & Practice</p>
+  </a>
+</div>
+
+<!----- JS ------->
+ <script>
+
+ var navLinks = document.getElementById("navLinks");
+function showMenu(){
+ navLinks.style.right = "0";
+}
+function hideMenu(){
+ navLinks.style.right = "-200px";
+}
+            </script>
+
+    </body>
+</html>

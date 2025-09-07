@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+      <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+   <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+ <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+      <div class="unit-list">
+          <div class="unit-static">
+        <h3>Unit 7: Inference for Quantitative Data: Means</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit7les.html">Lesson</a>
+              <a href="apstatsunit7.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+
+<!-- Unit 5: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 7: Inference for Quantitative Data: Means</h1>
+  <p>This unit focuses on using sample means to estimate population means and test hypotheses about them. It introduces t-distributions and inference for comparing two means.</p>
+
+<div class='note-section'>
+  <h3><strong>Why Do We Use Degrees of Freedom?</strong></h3>
+  <p><strong>Degrees of freedom (df)</strong> account for the fact that we estimate parameters (like the mean) from sample data, which limits how much the data can vary independently.</p>
+</div>
+
+<div class='note-section'>
+  <h4>Conceptual Intuition</h4>
+  <p>
+    When calculating the sample mean \( \bar{x} \), you use one piece of information from the data.<br>
+    Therefore, only \( n - 1 \) data values are free to vary independently when computing the sample standard deviation \( s \).<br>
+    Because we use \( s \) (not \( \sigma \)) in inference, we must account for this uncertainty using the <strong>t-distribution</strong> — not the normal (z) distribution.</p>
+  
+</div>
+
+<div class='note-section'>
+  <h4>What Does the t-Distribution Do?</h4>
+  
+    <p>Has <strong>fatter tails</strong> than the normal distribution to reflect increased variability in small samples.</p>
+    <p>The shape of the t-distribution depends on the <strong>degrees of freedom (df)</strong>:<br>
+        Smaller \( df \) → wider, flatter distribution (more uncertainty)<br>
+        Larger \( df \) → approaches the standard normal distribution<br>
+      </p>
+   
+</div>
+
+<div class='note-section'>
+  <h4>Degrees of Freedom by Procedure</h4>
+  <table style="border-collapse: collapse; width: 100%; text-align: left;">
+    <thead>
+      <tr>
+        <th style="border: 1px solid black; padding: 8px;">Procedure</th>
+        <th style="border: 1px solid black; padding: 8px;">Degrees of Freedom</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid black; padding: 8px;">One-sample t-test / t-interval</td>
+        <td style="border: 1px solid black; padding: 8px;">\( df = n - 1 \)</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black; padding: 8px;">Matched pairs t-test</td>
+        <td style="border: 1px solid black; padding: 8px;">\( df = n - 1 \) (where \( n \) = number of pairs)</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black; padding: 8px;">Two-sample t-test (conservative)</td>
+        <td style="border: 1px solid black; padding: 8px;">\( df = \min(n_1 - 1, n_2 - 1) \)</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black; padding: 8px;">Two-sample t-test (exact)</td>
+        <td style="border: 1px solid black; padding: 8px;">Calculated by software using a complex formula</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+<div class='note-section'>
+  <h3><strong>Confidence Interval for a Population Mean</strong></h3>
+
+    <p><strong>When population standard deviation is unknown</strong> (which is almost always), use a <strong>t-interval</strong>.<br>
+    <strong>Conditions</strong>:
+      <br>
+        -Random sample<br>
+        -10% condition if sampling without replacement: \(n \le 0.1N\)<br>
+        -Nearly normal population or large sample size (Central Limit Theorem says \(n \ge 30\) is generally safe)<br>
+    </p>
+   <strong>Formula</strong>:
+      <p>\[
+      \bar{x} \pm t^* \cdot \frac{s}{\sqrt{n}}
+      \]</p>
+   
+   <strong>Interpretation</strong>: “We are C% confident that the true population mean is between ___ and ___.”<br>
+   <strong>Example</strong>:
+      
+        <p>Sample: \(\bar{x} = 52\), \(s = 8\), \(n = 25\), 95% confidence<br>
+        df = 24 → \(t^* ≈ 2.064\)<br>
+        SE = \( \frac{8}{\sqrt{25}} = 1.6 \)<br>
+        CI = \( 52 \pm 2.064(1.6) = (48.7, 55.3) \)<br>
+   
+</div>
+
+<div class='note-section'>
+  <h3><strong>Hypothesis Test for a Population Mean</strong></h3>
+  
+    <p><strong>Hypotheses</strong>:
+      <br>
+        \(H_0: \mu = \mu_0\)<br>
+        \(H_a: \mu < \mu_0\), \(\mu > \mu_0\), or \(\mu \ne \mu_0\)<br>
+      
+        </p>
+    <p><strong>Conditions</strong>:
+      <br>
+        -Random sample<br>
+        -10% condition<br>
+        -Nearly normal population or large \(n\)<br>
+    </p>
+
+    <p><strong>Test statistic</strong>:
+      <p>\[
+      t = \frac{\bar{x} - \mu_0}{\frac{s}{\sqrt{n}}}
+      \]</p>
+    
+    <p>Find the p-value using the <strong>t-distribution</strong> with \(df = n - 1\)<br>
+    Compare p-value to significance level \( \alpha \) (typically 0.05)<br>
+  Conclusion</strong>: Reject or fail to reject \(H_0\) in context.<br>
+    <p><strong>Example</strong>:
+        <br>\(\bar{x} = 52\), \(\mu_0 = 50\), \(s = 8\), \(n = 25\)<br>
+        t = \( \frac{52 - 50}{8/\sqrt{25}} = \frac{2}{1.6} = 1.25 \)<br>
+        df = 24, p-value ≈ 0.112<br>
+        Since p > 0.05, fail to reject \(H_0\): insufficient evidence that mean differs from 50<br>
+     
+    </li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Interpreting a p-value and Justifying a Claim</strong></h3>
+
+    <p><strong>p-value</strong> = probability of obtaining a result as extreme or more extreme than the one observed, assuming \(H_0\) is true<br>
+    <strong>Low p-value</strong> (≤ α): sufficient evidence against \(H_0\), reject it<br>
+    <strong>High p-value</strong>: fail to reject \(H_0\)<br>
+    <strong>DO NOT SAY:</strong> "Accept \(H_0\)" or "p is the probability \(H_0\) is true"<br>
+    <strong>Good conclusion:</strong> “There is (not) sufficient evidence to support the claim that the true mean is…”<br>
+ 
+</div>
+
+<div class='note-section'>
+  <h3><strong>Confidence Intervals and Tests for Difference of Two Means</strong></h3>
+
+    <p><strong>Context</strong>: Comparing two independent groups (e.g., treatment vs. control)<br>
+    <strong>Conditions</strong>:
+      <br>
+      Two independent random samples<br>
+    10% condition for each<br>
+        Each population is approximately normal or sample sizes \( \ge 30 \)<br></p>
+  
+    <p>
+    <strong>Confidence interval</strong>:
+      <p>\[
+      (\bar{x}_1 - \bar{x}_2) \pm t^* \cdot \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2} }
+      \]</p>
+   
+    <p><strong>Hypothesis test</strong>:<br>
+        \(H_0: \mu_1 = \mu_2\) or \(\mu_1 - \mu_2 = 0\)<br>
+        \(H_a: \mu_1 - \mu_2 <, >, \ne 0\)<br></p>
+       <p><strong>Test statistic</strong>:<br>
+          <p>\[
+          t = \frac{(\bar{x}_1 - \bar{x}_2)}{ \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2} } }
+          \]</p>
+        
+        <p>Use conservative \(df = \min(n_1-1, n_2-1)\) or software-calculated degrees of freedom</p>
+
+    <strong>Example</strong>:
+      <p>
+        Group 1: \(\bar{x}_1 = 55\), \(s_1 = 10\), \(n_1 = 30\)<br>
+        Group 2: \(\bar{x}_2 = 50\), \(s_2 = 8\), \(n_2 = 35\)<br>
+       SE = \(\sqrt{ \frac{100}{30} + \frac{64}{35} } ≈ 2.43\)<br>
+      t = \( \frac{55 - 50}{2.43} ≈ 2.06 \)<br>
+          df = 29 → find p-value and interpret<br></p>
+    
+</div>
+
+  <h3><strong>Matched Pairs t-Procedures</strong></h3>
+  <p><strong>Matched Pairs:</strong> Use when each observation in one sample is paired with a related observation in the other sample (e.g., before/after measurements, twins, repeated trials).</p>
+    <p>Matched pairs are <em>not</em> two independent samples. Instead, treat the differences as a single sample of data.</p>
+    <p><strong>Step 1:</strong> Calculate the difference for each pair: \(d = x_1 - x_2\)<br>
+    <strong>Step 2:</strong> Find the mean and standard deviation of the differences: \(\bar{d}, s_d\)<br>
+        <strong>Step 3:</strong> Use a one-sample t-procedure on the differences.</p>
+
+<div class='note-section'>
+  <h3><strong>Tips & Calculator Hacks</strong></h3>
+  <ul>
+    <li>Use <code>Stat &gt; Tests</code> on the calculator:
+      <ul>
+        <li>1-Var T-Test: test for one mean</li>
+        <li>2-SampTTest: test for two means (assume unequal variances)</li>
+        <li>TInterval: CI for one mean</li>
+        <li>2-SampTInt: CI for difference of means</li>
+      </ul>
+    </li>
+    <li>Always sketch a curve showing critical t values and observed t</li>
+    <li>Be clear whether you're doing a one-sample or two-sample procedure</li>
+    <li>Use context in all interpretations!</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Common Mistakes to Avoid</strong></h3>
+  <ul>
+    <li>Forgetting to check conditions before inference</li>
+    <li>Using normal distribution when standard deviation is unknown</li>
+    <li>Confusing standard deviation and standard error</li>
+    <li>Misinterpreting the p-value or confidence level</li>
+    <li>Failing to tie conclusion back to the context of the problem</li>
+  </ul>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

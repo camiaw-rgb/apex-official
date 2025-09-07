@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+   <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+      <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+   <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+ <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+    <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+  <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+      <div class="unit-list">
+          <div class="unit-static">
+        <h3>Unit 9: Inference for Quantitative Data: Slopes</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit9les.html">Lesson</a>
+              <a href="apstatsunit9.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+      </div>
+    </aside>
+
+
+<!-- Unit 5: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 9: Inference for Quantitative Data: Slopes</h1>
+  <p>In this unit, you'll learn how to conduct inference on the slope of a population regression line using data from a linear regression model. You’ll construct confidence intervals, perform hypothesis tests, and select the appropriate procedure for bivariate quantitative data.</p>
+
+
+<div class='note-section'>
+  <h3><strong>Confidence Intervals for the Slope of a Regression Model</strong></h3>
+  <p>We can estimate the true slope of the population regression line using a confidence interval.</p>
+
+  <h4>Conditions for Regression Inference (LINE)</h4>
+  <p><strong>Linear:</strong> The relationship between the variables is linear.<br>
+  <strong>Independent:</strong> The observations are independent (check the design or residual plot).<br>
+      <strong>Normal:</strong> The residuals are approximately normally distributed.<br></p>
+<strong>Equal Variance:</strong> The residuals show no clear pattern and have constant spread (check residual plot).
+
+  <h4>Confidence Interval Formula</h4>
+  <p>
+    \[
+    b \pm t^* \cdot SE_b
+    \]
+    where:
+      <p>\( b \) = sample slope<br>
+      \( t^* \) = critical value from the t-distribution with \( df = n - 2 \)<br>
+      \( SE_b \) = standard error of the slope (from computer or calculator output)</p>
+  
+
+  <h4>Example</h4>
+  <p>A linear regression model estimates how temperature affects sales of ice cream. The slope of the least-squares line is 2.3 with standard error 0.5 and \( df = 18 \). A 95% confidence interval is:</p>
+  <p>
+    \[
+    2.3 \pm t^* \cdot 0.5 = 2.3 \pm 2.101 \cdot 0.5 = (1.25, 3.35)
+    \]
+  </p>
+
+  <h4>Calculator Tip</h4>
+    <p>- Run <code>LinRegTInt</code> on your calculator.<br>
+    - Enter the x- and y-lists, confidence level, and choose "Calculate".<br>
+    - It returns the interval for the slope \( b \).</p>
+
+
+<div class='note-section'>
+  <h3><strong>Hypothesis Test for the Slope of a Regression Model</strong></h3>
+  <p>We can test whether there is a significant linear relationship between two quantitative variables by testing whether the slope of the population regression line is zero.</p>
+
+  <h4>Hypotheses</h4>
+    <p>\( H_0: \beta = 0 \) (no linear relationship)<br>
+    \( H_a: \beta \ne 0 \), \( \beta > 0 \), or \( \beta < 0 \) (depending on context)</p>
+
+  <h4>Test Statistic</h4>
+  <p>
+    \[
+    t = \frac{b - \beta_0}{SE_b}
+    \]
+    where:
+      <p>\( b \) = sample slope<br>
+      \( \beta_0 \) = hypothesized slope (usually 0)<br>
+      \( SE_b \) = standard error of slope</p>
+  </p>
+
+  <h4>Degrees of Freedom</h4>
+  <p>\( df = n - 2 \)</p>
+
+  <h4>Example</h4>
+  <p>A regression of hours studied vs. exam scores yields \( b = 4.1 \), \( SE_b = 1.3 \), and \( n = 16 \). Is there evidence of a positive association?</p>
+  <p>
+    \[
+    t = \frac{4.1 - 0}{1.3} = 3.15, \quad df = 14
+    \]
+    Using a t-distribution table or calculator, find the p-value and compare it to α.
+  </p>
+
+  <h4>Conclusion</h4>
+  <p>If the p-value is less than the significance level (e.g., 0.05), reject \( H_0 \). Conclude that there is significant evidence of a linear relationship.</p>
+
+  <h4>Calculator Tip</h4>
+    <p>- Use <code>LinRegTTest</code> from the STAT → TESTS menu.<br>
+    - Enter the x- and y-lists, hypothesis for \( \beta \), and press Calculate.<br>
+    - You’ll get the t-statistic, p-value, and regression info.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Interpreting Computer Output</strong></h3>
+  <p>Regression output usually includes:</p>
+    <p><strong>Slope (\( b \))</strong>: coefficient for the explanatory variable<br>
+    <strong>Standard error (SE)</strong>: for the slope<br>
+    <strong>t</strong>: test statistic for \( H_0: \beta = 0 \)<br>
+    <strong>p-value</strong>: used to make decisions about the null hypothesis<br>
+    <strong>\( R^2 \)</strong>: percent of variation in response variable explained by the regression<br>
+    <strong>s</strong>: standard deviation of the residuals</p>
+  
+
+  <p><em>Tip:</em> Always use the row for the explanatory variable (not the constant/intercept row) when conducting inference for slope.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Selecting an Appropriate Inference Procedure</strong></h3>
+  <p>Use regression inference procedures when:</p>
+    <p>You have two quantitative variables (explanatory and response)<br>
+    You are using a linear regression model to describe the relationship<br>
+        You want to estimate or test the slope of the population regression line</p>
+ 
+
+  <h4>How to Choose:</h4>
+    <p><strong>Use a confidence interval</strong> if the question asks to estimate the slope.<br>
+    <strong>Use a significance test</strong> if the question asks whether there is convincing evidence of a relationship.</p>
+
+
+  <p><strong>Note:</strong> Don’t use a chi-square test (used for categorical data) or a proportion test (used for categorical proportions).</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Summary Table</strong></h3>
+  <table style="border-collapse: collapse;" cellpadding="8">
+    <thead>
+      <tr>
+        <th style="border: 1px solid black;">Procedure</th>
+        <th style="border: 1px solid black;">Calculator</th>
+        <th style="border: 1px solid black;">Formula</th>
+        <th style="border: 1px solid black;">df</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid black;">CI for slope</td>
+        <td style="border: 1px solid black;"><code>LinRegTInt</code></td>
+        <td style="border: 1px solid black;">\( b \pm t^* \cdot SE_b \)</td>
+        <td style="border: 1px solid black;">\( n - 2 \)</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black;">Test for slope</td>
+        <td style="border: 1px solid black;"><code>LinRegTTest</code></td>
+        <td style="border: 1px solid black;">\( t = \frac{b - 0}{SE_b} \)</td>
+        <td style="border: 1px solid black;">\( n - 2 \)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Final Tips</strong></h3>
+  <ul>
+    <li>Check residual plots to verify LINE conditions.</li>
+    <li>Use the regression output row corresponding to the explanatory variable.</li>
+    <li>Don’t interpret a significant slope as causation unless it’s from a randomized experiment.</li>
+    <li>Always write conclusions in context of the variables and data.</li>
+  </ul>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

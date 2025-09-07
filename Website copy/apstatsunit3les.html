@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+   <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+
+      <div class="unit-list">
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+      <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+          <div class="unit-static">
+        <h3>Unit 3: Collecting Data</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit3les.html">Lesson</a>
+              <a href="apstatsunit3.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+        <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+        <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+        <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+
+<!-- Unit 2: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 3: Collecting Data</h1>
+
+    <p>Unit 3 of AP Statistics focuses on how to properly collect data to answer a statistical question of interest. This includes designing studies, understanding sampling methods, identifying sources of bias, planning and interpreting experiments, and more.</p>
+
+  <!-- Unit 2: Exploring Two-Variable Data -->
+
+
+<div class='note-section'>
+  <h3><strong>Planning a Study</strong></h3>
+  <p>Before collecting data, it's important to clearly define the objective and the population of interest. Key components of planning a study include:</p>
+    <p><strong>Identify the population:</strong> The group you want to draw conclusions about.</p>
+    <p><strong>Define the sample:</strong> The subset of the population you will collect data from.</p>
+    <p><strong>Determine how data will be collected:</strong> Will it be through a survey, experiment, or observational study?</p>
+  <p><strong>Tip:</strong> Always distinguish between a <em>parameter</em> (a value that describes the population) and a <em>statistic</em> (a value that describes the sample).</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Sampling Methods</strong></h3>
+  <p>Choosing a good sample is critical to obtaining reliable results. A <strong>random sample</strong> helps reduce bias and allows for generalization to the population.</p>
+ <p><strong>Simple Random Sample (SRS):</strong> Every individual and every group of individuals has an equal chance of being selected.<br><strong>Pros:</strong> Unbiased, easy to analyze.<br><strong>Cons:</strong> Can be impractical for large populations without a list of all members.</p>
+    <p><strong>Stratified Random Sample:</strong> Divide the population into strata (groups of similar individuals), then take an SRS from each stratum.<br><strong>Pros:</strong> Reduces variability, ensures representation of key subgroups.<br><strong>Cons:</strong> Requires knowledge of strata beforehand.</p>
+
+    <p><strong>Cluster Sample:</strong> Divide the population into clusters, randomly select some clusters, and include all individuals in the selected clusters.<br><strong>Pros:</strong> Cost-effective, especially with geographically spread populations.<br>
+        <strong>Cons:</strong> Higher variability if clusters differ significantly.</p>
+
+    <p><strong>Systematic Sample:</strong> Select every \( n^{th} \) individual after a random starting point.<br><strong>Pros:</strong> Quick and easy.<br><strong>Cons:</strong> Can introduce bias if there's a pattern in the list.</p>
+
+  <p><strong>Example:</strong> To survey students in a school, you could:
+    <ul>
+      <li>Use SRS: Randomly pick 50 students from the whole school.</li>
+      <li>Use stratified: Pick 10 students from each grade level.</li>
+      <li>Use cluster: Randomly pick 2 classes and survey all students in them.</li>
+    </ul>
+  </p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>How to Describe Sampling Methods (with Examples)</strong></h3>
+  <p>In free-response questions, you’ll often be asked to describe how to carry out a sampling method. To earn full credit, you must describe the <strong>how</strong> with sufficient detail and not just name the method. Here are the four most common methods with correct descriptions and examples.</p>
+</div>
+
+<div class='note-section'>
+  <h4><i>1. Simple Random Sample (SRS)</i></h4>
+  <p><strong>How to describe:</strong> Assign a number to each individual in the population (e.g., 001 to 100), then use a random number generator to select individuals without replacement until the desired sample size is reached.</p>
+  <p><strong>Example:</strong> Suppose a school has 500 students and you want to select a random sample of 50 students.</p>
+  <p>- Label each student with a unique number from 001 to 500.</p>
+    <p>- Use a random number generator to generate 50 unique numbers.</p>
+    <p>- Select the students who correspond to those numbers to form your sample, ignoring all repeating numbers.</p>
+</div>
+
+<div class='note-section'>
+  <h4><i>2. Systematic Sample</i></h4>
+  <p><strong>How to describe:</strong> Randomly select a starting position, then sample every \( k^{\text{th}} \) individual thereafter.</p>
+  <p><strong>Example:</strong> You want to sample 20 people from a list of 200 households.</p>
+    <p>- Divide 200 by 20 to get \( k = 10 \).</p>
+    <p>- Use a random number generator to pick a number between 1 and 10 (say it’s 7).</p>
+    <p>- Select every 10th person starting with the 7th (e.g., 7, 17, 27, 37, … until you have 20 households).</p>
+  <p><strong>Important Tip:</strong> Make sure there is no periodic pattern in the list that could bias the result.</p>
+</div>
+
+<div class='note-section'>
+  <h4><i>3. Stratified Random Sample</i></h4>
+  <p><strong>How to describe:</strong> Divide the population into non-overlapping subgroups (strata) based on a characteristic. Then take a separate SRS from each stratum.</p>
+  <p><strong>Example:</strong> A researcher wants to sample students from a school, ensuring equal representation from each grade level (9th–12th).</p>
+    <p>- Divide the population into four strata based on grade: 9th, 10th, 11th, and 12th.</p>
+    <p>- From each grade, use a random number generator to select 25 students.</p>
+    <p>- Combine the selected students from all four grades into one sample of 100 students.</p>
+  <p><strong>Why it works:</strong> It reduces variability and ensures representation from all important subgroups.</p>
+</div>
+
+<div class='note-section'>
+  <h4><i>4. Cluster Sample</i></h4>
+  <p><strong>How to describe:</strong> Divide the population into clusters (usually based on geography or groups that already exist), randomly select a few clusters, and sample <strong>all individuals</strong> within the chosen clusters.</p>
+  <p><strong>Example:</strong> A school has 100 homerooms, each with about 25 students. You want to sample around 100 students.</p>
+    <p>- List all 100 homerooms as clusters.</p>
+    <p>- Use a random number generator to select 4 homerooms.</p>
+    <p>- Survey every student in those 4 selected homerooms.</p>
+  <p><strong>Key Difference from Stratified:</strong> In stratified, you randomly sample <em>within</em> every group. In cluster, you randomly select <em>entire groups</em>.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Sources of Bias in Sampling</strong></h3>
+  <p>Bias occurs when a sampling method systematically favors certain outcomes. Common sources of bias include:</p>
+
+    <p><strong>Undercoverage:</strong> Some groups are left out of the sampling frame.</p>
+    <p><strong>Nonresponse:</strong> Selected individuals cannot be contacted or refuse to participate.</p>
+    <p><strong>Response bias:</strong> Individuals give inaccurate responses due to wording, interviewer influence, or social desirability.</p>
+    <p><strong>Voluntary response bias:</strong> People with strong opinions are more likely to respond (e.g., online polls).</p>
+    <p><strong>Convenience sampling:</strong> Choosing individuals who are easiest to reach.</p>
+
+  <p><strong>Tip:</strong> Random sampling minimizes bias; bad sampling leads to misleading conclusions.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Types of Studies</strong></h3>
+ 
+    <p><strong>Observational Study:</strong> Observes individuals and measures variables of interest but does not attempt to influence responses.</p>
+    <p><strong>Experiment:</strong> Deliberately imposes a treatment to measure a response.</p>
+
+  <p><strong>Key Difference:</strong> Only <em>experiments</em> can establish causation if properly designed with random assignment.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Designing an Experiment</strong></h3>
+  <p>Experiments are used to determine cause-and-effect relationships. Key principles of experimental design:</p>
+
+    <p><strong>Comparison:</strong> Compare two or more treatments.</p>
+    <p><strong>Random Assignment:</strong> Use chance to assign subjects to treatments to create roughly equivalent groups.</p>
+    <p><strong>Control:</strong> Keep other variables constant to isolate treatment effects.</p>
+    <p><strong>Replication:</strong> Use enough subjects to reduce variability.</p>
+
+    <h3><strong>Types of experimental designs:</strong></h3>
+    <p><strong>Completely randomized design:</strong> All subjects are randomly assigned to treatment groups.</p>
+    <p><strong>Randomized block design:</strong> Subjects are first grouped into blocks (e.g., by age or gender), then randomly assigned to treatments within each block.</p>
+      <p><strong>Matched pairs design:</strong> Each subject receives both treatments (in random order), or subjects are paired and randomly assigned to treatments.</p>
+  <p><strong>Tip:</strong> Random assignment allows for causal conclusions. Random sampling allows for generalizing to a population.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Blinding and Placebos</strong></h3>
+  <p>Blinding reduces bias due to expectations. Types include:</p>
+    <p><strong>Single-Blind:</strong> Either the subject or the experimenter does not know which treatment is being given.</p>
+    <p><strong>Double-Blind:</strong> Neither the subject nor the experimenter knows the treatment assignment.</p>
+    <p><strong>Placebo:</strong> A fake treatment that mimics the real one; used to measure the placebo effect (response due to belief, not treatment).</p>
+  <p><strong>Purpose:</strong> Prevent conscious or unconscious influence on the subject’s behavior or the evaluator’s measurement.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Interpreting the Results of an Experiment</strong></h3>
+  <p>After conducting an experiment, analyze whether differences in outcomes are statistically significant and determine if causality can be established.</p>
+
+    <p><strong>Statistical significance:</strong> An observed effect so large that it would rarely occur by chance.</p>
+    <p><strong>Causation:</strong> Can only be inferred when random assignment is used.</p>
+    <p><strong>Confounding variables:</strong> Variables not controlled for that could influence results, making it unclear which variable caused the effect.</p>
+
+  <p><strong>Example:</strong> In a drug trial, subjects are randomly assigned to receive either Drug A or a placebo. If the treatment group significantly improves compared to the control group, and random assignment was used, then it’s valid to infer causation.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Summary: Key Differences</strong></h3>
+
+    <p><strong>Random Sampling:</strong> Allows generalizing to the population but not causation.</p>
+    <p><strong>Random Assignment:</strong> Allows causation but not generalization unless sample is random.</p>
+
+  <p><strong>Pro Tip:</strong> Use this table to remember the difference:</p>
+  <table border="1" cellpadding="1">
+    <tr>
+      <th></th>
+      <th>Can Generalize?</th>
+      <th>Can Establish Causation?</th>
+    </tr>
+    <tr>
+      <td>Observational Study with Random Sample</td>
+      <td>Yes</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Experiment with Random Assignment</td>
+      <td>No</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Experiment with Random Assignment and Random Sample</td>
+      <td>Yes</td>
+      <td>Yes</td>
+    </tr>
+  </table>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

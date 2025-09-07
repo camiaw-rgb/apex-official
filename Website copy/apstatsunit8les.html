@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+      <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+   <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+ <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+    <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+      <div class="unit-list">
+          <div class="unit-static">
+        <h3>Unit 8: Inference for Categorical Data: Chi-Square</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit8les.html">Lesson</a>
+              <a href="apstatsunit8.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+
+<!-- Unit 5: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 8: Inference for Categorical Data: Chi-Square</h1>
+  <p>This unit focuses on performing inference for categorical variables using chi-square (\( \chi^2 \)) procedures. You'll learn to test for the distribution of a single categorical variable (goodness of fit), compare distributions across multiple groups (homogeneity), and assess association between two categorical variables (independence).</p>
+
+
+<div class='note-section'>
+  <h3><strong>Chi-Square Test for Goodness of Fit</strong></h3>
+  <p>This test determines whether the distribution of a categorical variable matches an expected distribution.</p>
+
+  <h4><i>Key Conditions</i></h4>
+  <p>
+    <strong>Random:</strong> Data should come from a random sample or randomized experiment.<br>
+    <strong>Expected Counts:</strong> All expected counts must be at least 5.<br>
+  </p>
+
+  <h4>Hypotheses</h4>
+    <p><strong>\( H_0 \):</strong> The categorical variable follows the specified distribution.<br>
+        <strong>\( H_a \):</strong> The categorical variable does not follow the specified distribution.<br></p>
+
+  <h4>Test Statistic</h4>
+  <p>
+    \[
+    \chi^2 = \sum \frac{(O_i - E_i)^2}{E_i}
+    \]
+    where \( O_i \) = observed count, \( E_i \) = expected count.
+  </p>
+
+  <h4>Degrees of Freedom</h4>
+  <p>\( df = \text{number of categories} - 1 \)</p>
+
+  <h4>Example</h4>
+  <p>A genetics researcher expects flower colors in a ratio of red:white:pink = 1:2:1. In a sample of 100 flowers, she observes 20 red, 50 white, and 30 pink. Is this consistent with the expected distribution?</p>
+
+  <h4>Calculator Tip</h4>
+    <p>Use <code>STAT &gt; TESTS &gt; χ²GOF-Test</code> on a TI-84.<br>
+    Enter observed values in <code>L1</code> and expected values in <code>L2</code><br>
+    </p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Chi-Square Test for Homogeneity</strong></h3>
+  <p>Used to compare the distribution of a categorical variable across two or more populations or treatments.</p>
+
+  <h4><i>Key Conditions</i></h4>
+    <p><strong>Random:</strong> Each group should be a random sample.<br>
+    <strong>Independent Groups:</strong> The samples must be independent.<br>
+   <strong>Expected Counts:</strong> All expected counts ≥ 5.</p>
+  
+
+  <h4>Hypotheses</h4>
+ 
+    <p><strong>\( H_0 \):</strong> The distribution of the categorical variable is the same for all groups.<br>
+        <strong>\( H_a \):</strong> The categorical variable does not follow the specified distribution.</p>
+
+  <h4>Test Statistic</h4>
+  <p>
+    \[
+    \chi^2 = \sum \frac{(O_i - E_i)^2}{E_i}
+    \]
+  </p>
+
+  <h4>Degrees of Freedom</h4>
+  <p>\( df = (r - 1)(c - 1) \), where \( r \) = number of rows, \( c \) = number of columns.</p>
+
+  <h4>Example</h4>
+  <p>A researcher compares soda preferences across 3 regions. Do the distributions of preferences differ?</p>
+
+  <h4>Calculator Tip</h4>
+ 
+    <p>Use <code>STAT &gt; TESTS &gt; χ²-Test</code>.<br>
+    Enter observed data in a matrix. Expected counts are calculated automatically.<br>
+  </p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Chi-Square Test for Independence</strong></h3>
+  <p>This test assesses whether two categorical variables are associated in a single population.</p>
+
+  <h4><i>Key Conditions</i></h4>
+    <p><strong>Random:</strong> Data must come from a random sample.<br>
+        <strong>Expected Counts:</strong> All expected counts ≥ 5.</p>
+
+  <h4>Hypotheses</h4>
+
+    <p><strong>\( H_0 \):</strong> The two variables are independent.<br>
+        <strong>\( H_a \):</strong> The two variables are not independent (i.e., they are associated).</p>
+
+  <h4>Test Statistic</h4>
+  <p>Same as other chi-square tests: 
+    \[
+    \chi^2 = \sum \frac{(O_i - E_i)^2}{E_i}
+    \]
+  </p>
+
+  <h4>Degrees of Freedom</h4>
+  <p>\( df = (r - 1)(c - 1) \)</p>
+
+  <h4>Example</h4>
+  <p>A school collects data on gender and club membership. Is there a relationship between the two?</p>
+
+  <h4>Calculator Tip</h4>
+    <p>Use <code>STAT &gt; TESTS &gt; χ²-Test</code> with a two-way table.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Selecting an Appropriate Inference Procedure</strong></h3>
+  <p>To choose the right test:</p>
+    <p><strong>Goodness of Fit:</strong> One categorical variable, testing one distribution.<br>
+    <strong>Homogeneity:</strong> Comparing distributions of a variable across multiple groups.<br>
+        <strong>Independence:</strong> Testing for an association between two variables in one group.</p>
+ 
+
+  <h4>Tips</h4>
+    <p>If your data is from <strong>multiple random samples</strong>, use the chi-square test for homogeneity.<br>
+    If your data is from <strong>one sample and two variables</strong>, use the test for independence.<br>
+        Always check conditions before conducting the test.</p>
+  
+
+<div class='note-section'>
+  <h3><strong>Summary Table</strong></h3>
+<table style="border-collapse: collapse;" cellpadding="6">
+  <thead>
+    <tr>
+      <th style="border: 1px solid black; padding: 8px;">Test</th>
+      <th style="border: 1px solid black; padding: 8px;">When to Use</th>
+      <th style="border: 1px solid black; padding: 8px;">Hypotheses</th>
+      <th style="border: 1px solid black; padding: 8px;">Degrees of Freedom</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid black; padding: 8px;"> Goodness of Fit</td>
+      <td style="border: 1px solid black; padding: 8px;">1 variable, 1 sample</td>
+      <td style="border: 1px solid black; padding: 8px;">Distribution matches expectation?</td>
+      <td style="border: 1px solid black; padding: 8px;">\( k - 1 \)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 8px;">Homogeneity</td>
+      <td style="border: 1px solid black; padding: 8px;">1 variable, 2+ groups</td>
+      <td style="border: 1px solid black; padding: 8px;">Same distribution across groups?</td>
+      <td style="border: 1px solid black; padding: 8px;">\( (r - 1)(c - 1) \)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 8px;">Independence</td>
+      <td style="border: 1px solid black; padding: 8px;">2 variables, 1 sample</td>
+      <td style="border: 1px solid black; padding: 8px;">Are the variables associated?</td>
+      <td style="border: 1px solid black; padding: 8px;">\( (r - 1)(c - 1) \)</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class='note-section'>
+  <h3><strong>Expected Counts</strong></h3>
+  <p>Before running any chi-square test, you must check that all <strong>expected counts are at least 5</strong>. This ensures the sampling distribution of the test statistic is approximately chi-square.</p>
+
+  <h4>How to Calculate Expected Counts:</h4>
+    <p><strong>Goodness of Fit:</strong> Use the expected proportions provided in the hypothesis. Multiply the proportion by the total sample size.
+      <br><em>Example:</em> If expecting 25% of 120 students to prefer chocolate, then \( E = 0.25 \times 120 = 30 \).</p>
+    <p><strong>Homogeneity or Independence:</strong> Use the formula:
+      \[
+      E = \frac{(\text{row total}) \times (\text{column total})}{\text{grand total}}
+      \]
+    </p>
+  
+
+  <h4>Expected Count Condition:</h4>
+  <p>All expected counts must be ≥ 5. If this condition is not met, the chi-square test is not valid, and another method may be needed.</p>
+
+    <h3><strong>Calculator Hacks (TI-84):</strong></h3>
+
+  <h4>Goodness of Fit Test</h4>
+    <p>- Enter observed counts in <code>L1</code> and expected counts in <code>L2</code>.<br>
+    - Press <code>STAT</code> → <code>EDIT</code> to enter lists.<br>
+    - Go to <code>STAT TESTS</code> → select <code>χ²GOF-Test</code> (often found in <code>DISTR</code> on some calculators).<br>
+    - Set degrees of freedom: \( df = \text{number of categories} - 1 \).<br>
+    - Run the test and interpret the test statistic and p-value.</p>
+ 
+
+  <h4>Homogeneity or Independence Test (Using a Matrix)</h4>
+  <p>- Go to <code>2nd</code> → <code>x⁻¹</code> to access the Matrix menu.<br>
+    - Use <code>Edit</code> to enter your observed values in a matrix (e.g., [A]).<br>
+    - Go to <code>STAT TESTS</code> → select <code>χ²-Test</code>.<br>
+      Choose the matrix for observed and leave expected blank (calculator will compute it).</p>
+    <p>Run the test. The calculator gives:<br>
+        - \( \chi^2 \) statistic<br>
+        - p-value<br>
+        - Degrees of freedom (automatically calculated as \( (r - 1)(c - 1) \))<br></p>
+    
+    <p>To see expected counts: Go to <code>2nd</code> → <code>x⁻¹</code> and open matrix [B].</p>
+  
+
+  <h4>Tip:</h4>
+  <p>If the <strong>p-value</strong> is small (typically less than 0.05), reject the null hypothesis. Always state your conclusion in context!</p>
+</div>
+
+
+<div class='note-section'>
+  <h3><strong>Practice Tip</strong></h3>
+  <p>Students often confuse the three tests. Ask yourself:</p>
+    <p>-How many variables?<br>
+    -One sample or multiple?<br>
+        -Are you testing distribution or association?</p>
+  <p>Make sure you use the right test and interpret the p-value in context of your hypotheses!</p>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX | Courses Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="courses-page">
+
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+<i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+<i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Courses</h1>     
+    </section>
+
+    <section class="course">
+        <h10>Courses We Offer</h10>
+        <p>Get started on learning today!</p>
+        <div class="row">
+            <a href="math.html" class="course-link">
+                <div class="course-col">
+                    <h3>Mathematics</h3>
+                    <p>AP Pre-Calculus, AP Calculus AB, <br>AP Calculus BC, AP Statistics<br><br><br></p>
+                </div>
+            </a>
+            <a href="science.html" class="course-link">
+                <div class="course-col">
+                    <h3>Science</h3>
+                    <p>AP Environmental Science, AP Biology, AP Chemistry, AP Physics 1, AP Physics C, AP Psychology<br><br></p>
+                </div>
+            </a>
+            <a href="history.html" class="course-link">
+                <div class="course-col">
+                    <h3>Social Studies</h3>
+                    <p>AP World History, AP US History, <br>AP US Government, <br>AP Human Geography, AP Macroeconomics, AP Microeconomics</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+
+<!----- JS ------->
+ <script>
+
+ var navLinks = document.getElementById("navLinks");
+function showMenu(){
+ navLinks.style.right = "0";
+}
+function hideMenu(){
+ navLinks.style.right = "-200px";
+}
+            </script>
+
+</body>
+</html>
+        
+        
+        
+        
+        
+        
+        

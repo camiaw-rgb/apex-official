@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, inital scale=1.0">
+     <title>APEX | Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+     rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body class="contact-page">
+    <section class="sub-header">
+    <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+  <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSES</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+            </div>
+       <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+   <h1>Contact Us</h1>     
+</section>
+        
+<!--------Contact Us------->
+
+<section class="contact-us">
+    
+    <div class="row">
+        <div class="contact-col">
+
+            <div class="icon">
+                <i class="fa-brands fa-instagram"></i>
+                <span>
+                <h5>@apexprepped</h5>
+                    <p>Take a look!</p>
+                </span>
+            </div>
+
+            <div class="icon">
+                <i class="fa-solid fa-envelope"></i>
+                <span>
+                    <h5>apexprepped@gmail.com</h5>
+                    <p>Email us!</p>
+                </span>
+            </div> 
+          <div class="icon">
+                <i class="fab fa-tiktok"></i>
+                <span>
+                    <h5>@apexprepped</h5>
+                    <p>Check us out!</p>
+                </span>
+            </div>
+    </div>
+        <div class="contact-col">
+       
+        <form action="https://formsubmit.co/89d0f17fee15568e17797ba4eb04bbda" method="POST">
+            <input type="text" name="name" placeholder="Enter Your Name" required>
+            <input type="email" name="email" placeholder="Enter Your Email Address" required>
+            <input type="text" name="subject" placeholder="Enter Your Subject" required>
+            <textarea rows="8" name="message" placeholder="Message" required></textarea>
+            <button type="submit" class="hero-btn blue-btn">Send Message</button>
+            </form>
+        
+        </div>
+    </div>
+        </section>
+
+ <script>
+
+ var navLinks = document.getElementById("navLinks");
+function showMenu(){
+ navLinks.style.right = "0";
+}
+function hideMenu(){
+ navLinks.style.right = "-200px";
+}
+            </script>
+
+    </body>
+</html>
+
+        
+        
+        
+        
+        
+        
+        
+        
+        

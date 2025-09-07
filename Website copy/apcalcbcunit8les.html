@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Calculus BC Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Calculus BC</h2>
+        <p>10 Units</p>
+      </div>
+
+  <a href="apcalcbcunit1les.html" class="unit-link">Unit 1: Limits and Continuity</a>
+    <a href="apcalcbcunit2les.html" class="unit-link">Unit 2: Differentiation: Definition and Fundamental Properties</a>
+ <a href="apcalcbctunit3les.html" class="unit-link">Unit 3: Differentiation: Composite, Implicit, and Inverse Functions</a>
+       <a href="apcalcbcunit4les.html" class="unit-link">Unit 4: Contextual Applications of Differentiation</a>
+     <a href="apcalcbcunit5les.html" class="unit-link">Unit 5: Analytical Applications of Differentiation </a>
+<a href="apcalcbcunit6les.html" class="unit-link">Unit 6: Integration and Accumulation of Change</a>
+<a href="apcalcbcunit7les.html" class="unit-link">Unit 7: Differential Equations</a>
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 8: Applications of Integration</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apcalcbcunit8les.html">Notes</a>
+              <a href="apcalcbcunit8.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+          </div>
+<a href="apcalcbcunit9les.html" class="unit-link">Unit 9: Parametric Equations, Polar Coordinates, and Vector-Valued Functions</a>
+<a href="apcalcbcunit10les.html" class="unit-link">Unit 10: Infinite Sequences and Series</a>
+      </div>
+    </aside>
+
+<!------- Notes -------->
+<div class="quiz">
+<h1><strong>Unit 8: Applications of Integration</strong></h1>
+<p>Students will make mathematical connections that will allow them to solve a wide range of problems involving net change over an interval of time and to find lengths of curves, areas of regions, or volumes of solids defined using functions.</p>
+
+<div class='note-section'>
+  <h3><strong>Average Value of a Function</strong></h3>
+
+  <h4><strong>Formula, Interpretation, and How to Use It</strong></h4>
+  <ul class="bullet-list">
+    <li>The average value of a continuous function on an interval is \(f_{\text{avg}}=\dfrac{1}{b-a}\int_a^b f(x)\,dx\). This formula comes from “total accumulated height” divided by “length of the interval,” exactly mirroring average speed as total distance over total time. It turns an area (the definite integral) into a representative constant height that would produce the same area if drawn as a horizontal strip.</li>
+    <li>To compute \(f_{\text{avg}}\), first evaluate the definite integral with the Fundamental Theorem of Calculus, then divide by \((b-a)\). If the integral is hard symbolically, approximate it using geometry (triangles, rectangles, trapezoids) or numerical rules like trapezoidal. Always attach correct units, which are the same as the function’s units (not “units squared”).</li>
+    <li>Worked mini-example: For \(f(x)=x^2\) on \([0,3]\), \(\int_0^3 x^2\,dx=\left[\tfrac{x^3}{3}\right]_0^3=9\), so \(f_{\text{avg}}=\tfrac{1}{3}\cdot 9=3\). The line \(y=3\) has the same area over \([0,3]\) as the region under \(y=x^2\), which is the precise geometric interpretation of average value.</li>
+    <li>Reasoning: The integral aggregates signed “heights,” so if parts of \(f\) are negative, the average can be below zero. This is why the average value depends on signed area, unlike an average of absolute heights; knowing this prevents misinterpreting contexts where negative contributions matter (for example, velocity to the left).</li>
+    <li>Common pitfalls: confusing \(f_{\text{avg}}\) with \(\tfrac{f(a)+f(b)}{2}\), which is only valid for linear functions; forgetting to divide by \((b-a)\), which yields total accumulation not an average; and losing units. A good check is to ensure \(f_{\text{avg}}\) has the same units as \(f\).</li>
+  </ul>
+
+  <h4><strong>Finding Points Where \(f(x)=f_{\text{avg}}\) (MVT for Integrals)</strong></h4>
+  <ul class="bullet-list">
+    <li>The Mean Value Theorem for Integrals guarantees a point \(c\in[a,b]\) with \(f(c)=f_{\text{avg}}\) when \(f\) is continuous. This provides existence, not a formula for \(c\), so in practice you compute \(f_{\text{avg}}\) first, then solve \(f(x)=f_{\text{avg}}\). Having a concrete value for the average turns the existence theorem into a solvable equation.</li>
+    <li>Worked mini-example: For \(f(x)=\sin x\) on \([0,\pi]\), \(f_{\text{avg}}=\dfrac{1}{\pi}\int_0^\pi \sin x\,dx=\dfrac{2}{\pi}\). Solve \(\sin x=\tfrac{2}{\pi}\) to find the times when instantaneous height equals the average height, usually two symmetric solutions inside the interval.</li>
+    <li>Reasoning: Because \(\int_a^b (f(x)-f_{\text{avg}})\,dx=0\), regions where \(f\) is above the average must balance regions where it is below. This balance view helps you estimate where solutions might live even before solving algebraically, especially with graphs or tables.</li>
+    <li>Connections: This topic ties to Unit 6’s accumulation functions \(F(x)=\int_a^x f(t)\,dt\). Since \(F'(x)=f(x)\), horizontal tangents of the line \(y=f_{\text{avg}}\) correspond to equal-area reasoning for \(F\), linking averages to area balance and derivative signs.</li>
+    <li>AP tips and pitfalls: Put calculators in radian mode for trig; watch domain restrictions when solving \(f(x)=\) constant; and if \(f\) is not one-to-one, expect multiple \(c\)-values. When a table is provided, approximate the integral first (e.g., trapezoid) and then divide by \((b-a)\).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Modeling Particle Motion</strong></h3>
+
+  <h4><strong>Displacement vs. Total Distance (How to Compute Step by Step)</strong></h4>
+  <ul class="bullet-list">
+    <li>Displacement on \([t_1,t_2]\) is the signed integral \(\displaystyle \int_{t_1}^{t_2} v(t)\,dt\), which adds positive motion and subtracts motion in the opposite direction. This directly uses Unit 6’s “integral of rate equals net change” principle with velocity as the rate. Always interpret sign: negative results mean net movement in the negative direction.</li>
+    <li>Total distance is \(\displaystyle \int_{t_1}^{t_2}\!|v(t)|\,dt\), which requires splitting at the zeros of \(v\). The workflow is: solve \(v(t)=0\), partition the interval, remove absolute value by assigning the correct sign on each subinterval, and integrate piecewise. This prevents cancellation that would hide actual path length.</li>
+    <li>Worked mini-example: \(v(t)=t^2-4t+3=(t-1)(t-3)\) on \([0,4]\). Displacement is \(\int_0^4 v(t)\,dt\) which evaluates to \( \left[\tfrac{t^3}{3}-2t^2+3t\right]_0^4= \tfrac{64}{3}-32+12= \tfrac{4}{3}\). Total distance splits at \(t=1,3\); compute each piece’s magnitude and sum to avoid cancellations.</li>
+    <li>Reasoning: The sign of \(v\) tells direction, and the magnitude \(|v|\) controls “speed” of accumulation in distance. Checking signs first provides a roadmap for both conceptual interpretation and correct computation, which is especially important on free-response.</li>
+    <li>Common pitfalls: forgetting to split at zeros when integrating \(|v|\), losing units (distance should be in length units), and mixing up displacement with total distance. A quick units check and sign chart typically catch these errors.</li>
+  </ul>
+
+  <h4><strong>From Acceleration to Velocity and Position (Using Initial Conditions)</strong></h4>
+  <ul class="bullet-list">
+    <li>When \(a(t)\) is given, integrate once to recover velocity: \(v(t)=v(t_0)+\int_{t_0}^{t} a(s)\,ds\). Then integrate velocity to recover position: \(x(t)=x(t_0)+\int_{t_0}^{t} v(s)\,ds\). These are direct applications of FTC and net change, with initial conditions anchoring the constants.</li>
+    <li>Worked mini-example: \(a(t)=6t\), \(v(0)=4\), \(x(0)=3\). First, \(v(t)=4+\int_0^t 6s\,ds=4+3t^2\). Next, \(x(t)=3+\int_0^t (4+3s^2)\,ds=3+4t+t^3\). Each step includes evaluation at bounds and is validated by differentiating back to check consistency.</li>
+    <li>Reasoning: Each integral accumulates the effect of a rate, so units progress from \(\text{m/s}^2\) to \(\text{m/s}\) to \(\text{m}\). Integrating with bounds (rather than “+C” first) keeps constants organized and reduces algebraic mistakes when multiple initial values are given.</li>
+    <li>Connections: Sign analysis of \(v\) and zeros of \(v\) link to displacement and total distance, while concavity of \(x\) is controlled by acceleration \(a=x''\). This mirrors Unit 5 derivative tests, now interpreted within motion.</li>
+    <li>Common pitfalls: dropping constants, misreading initial conditions, and evaluating integrals without matching the correct bounds. A clean computation ladder (acceleration → velocity → position) and consistent bounds avoid these errors.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Solving Accumulation Problems</strong></h3>
+
+  <h4><strong>Net Change Theorem in Context (How-To Template)</strong></h4>
+  <ul class="bullet-list">
+    <li>Template: identify the <em>rate</em> \(R(t)\) of the quantity of interest and the time window \([a,b]\), then compute total change as \(\displaystyle \int_a^b R(t)\,dt\). Add this to the initial amount to get the final amount: \(\text{final}=\text{initial}+\int_a^b R(t)\,dt\). This single sentence converts word problems into math consistently across physics, biology, and economics.</li>
+    <li>Worked mini-example (inflow/outflow): If a tank starts with \(V_0\) liters and fills at \(r_{\text{in}}(t)\) while draining at \(r_{\text{out}}(t)\), the amount at time \(b\) is \(V(b)=V_0+\int_a^b\!\big(r_{\text{in}}(t)-r_{\text{out}}(t)\big)\,dt\). The sign convention “in minus out” ensures correct direction for accumulation.</li>
+    <li>Reasoning: Integrals aggregate rate “instants” over time, so the units of the integral are the quantity’s units (rate × time). This dimensional check is your fastest correctness filter and should be stated when justifying answers on FRQs.</li>
+    <li>Connections: This is the same logic as motion with velocity and distance, only with a different context-specific rate. It also connects to Unit 7 differential equations, where solving a separable DE essentially integrates a rate law to recover the quantity.</li>
+    <li>Pitfalls: forgetting signs (especially when rates can be negative), mixing initial values from different times, and averaging rates incorrectly instead of integrating. If only a table is provided, use trapezoidal rule to approximate the integral and clearly state over/underestimation based on concavity.</li>
+  </ul>
+
+  <h4><strong>Piecewise Rates, Absolute Values, and Units/Reasonableness Checks</strong></h4>
+  <ul class="bullet-list">
+    <li>For piecewise rates, split the integral at the breakpoints and integrate each piece with its own formula before summing. This mirrors how you handled piecewise velocity for total distance and ensures you respect the definition on each subinterval. Clean bounds and labels are crucial for partial credit.</li>
+    <li>When the question asks for “total amount accumulated” independent of sign (e.g., total rainfall regardless of evaporation), integrate the absolute value of the signed rate. You must first identify where the rate changes sign and treat each segment accordingly.</li>
+    <li>Worked mini-example (table): Given equally spaced times \(t_0,\ldots,t_n\) and a rate column \(R(t_i)\), approximate \(\int_a^b R(t)\,dt\) with \(T=\tfrac{\Delta t}{2}\big(R_0+2\sum R_i+R_n\big)\). State whether \(T\) is an over- or under-estimate using concavity or monotonicity clues if provided.</li>
+    <li>Reasonableness: compare your final value to simple bounds like \((b-a)\cdot \min R\) and \((b-a)\cdot \max R\). If your answer lies outside these, re-check arithmetic or sign choices; this quick bounding argument is an AP-friendly way to justify accuracy.</li>
+    <li>Common pitfalls: integrating across discontinuities without splitting, ignoring units in the final answer, and forgetting that “net” and “total” are different. Write “net change = signed accumulation” and “total = absolute accumulation” in your notes to avoid last-minute confusion.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Solving Accumulation Problems</strong></h3>
+  <ul class="bullet-list">
+    <li>An <strong>accumulation problem</strong> involves determining the net amount of a quantity that has built up over a time interval, given its rate of change. If \( F'(x) = f(x) \) represents the rate, then \( F(b) - F(a) = \int_a^b f(x)\,dx \) gives the net change from \( x = a \) to \( x = b \). This allows us to connect instantaneous rates with total changes.</li>
+    <li>The initial value of the quantity is critical to finding the total amount present at a later time. The formula becomes \( F(b) = F(a) + \int_a^b f(x)\,dx \), where \( F(a) \) is the starting amount. This is why initial conditions are always explicitly given in AP problems.</li>
+    <li>In real-world applications, the rate function \( f(x) \) might represent velocity, growth rate, or flow rate. The integral can then represent displacement, total growth, or total inflow/outflow. In some cases, absolute value is needed if the problem asks for <em>total distance traveled</em> instead of displacement.</li>
+    <li>For example, if a tank initially contains 50 liters of water and water flows in at a rate of \( r(t) = 5\sqrt{t} \) liters per minute for \( 0 \leq t \leq 9 \), then the total amount after 9 minutes is \( 50 + \int_0^9 5\sqrt{t} \, dt \), which we can evaluate directly.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Finding the Area Between Curves</strong></h3>
+  <ul class="bullet-list">
+    <li>The area between curves measures the total space enclosed vertically between two functions over a specific interval. If \( f(x) \geq g(x) \) on the interval \([a, b]\), the area is given by \( A = \int_a^b [f(x) - g(x)] \, dx \). This formula subtracts the lower curve from the upper curve point-by-point.</li>
+    <li>When curves intersect within the interval, the problem must be split into subintervals where the "top" function remains consistent. Intersections are found by solving \( f(x) = g(x) \). This is especially important in AP problems where graphs change which function is on top.</li>
+    <li>If the curves are given in terms of \( y \) (horizontal slices), we integrate with respect to \( y \) instead: \( A = \int_{y_{\text{min}}}^{y_{\text{max}}} [x_{\text{right}}(y) - x_{\text{left}}(y)] \, dy \). This approach is required when vertical slices are impractical due to function orientation.</li>
+    <li>Graphical interpretation is crucial — sketching the curves ensures the correct order of subtraction and prevents negative area errors. Common mistakes include forgetting to split intervals or integrating the wrong variable.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Determining Volume with Cross-Sections</strong></h3>
+  <ul class="bullet-list">
+    <li>If a solid has a known base in the \( xy \)-plane and a known cross-sectional shape perpendicular to an axis, its volume can be computed using \( V = \int_a^b A(x) \, dx \), where \( A(x) \) is the area of the cross-section at position \( x \). The key step is expressing \( A(x) \) in terms of the base dimensions.</li>
+    <li>Common cross-sectional shapes include squares, semicircles, equilateral triangles, and rectangles. For example, if the cross-section is a square of side length \( s(x) \), then \( A(x) = [s(x)]^2 \). If it is a semicircle of diameter \( d(x) \), then \( A(x) = \frac{\pi}{8}[d(x)]^2 \).</li>
+    <li>The limits of integration \([a, b]\) are determined by the base region’s projection on the axis of integration. If integrating with respect to \( y \), use \( V = \int_{y_{\min}}^{y_{\max}} A(y) \, dy \).</li>
+    <li>Visualizing the solid and its slices is essential. Many AP questions will give the base region explicitly and specify the type of cross-section, requiring you to construct \( A(x) \) or \( A(y) \) from geometric reasoning before integrating.</li>
+  </ul>
+</div>
+<div class='note-section'> 
+<h3><strong>Finding the Area Between Curves</strong></h3> 
+<h4><strong>Concept and Setup</strong></h4> 
+<ul class="bullet-list"> 
+<li>The area between two curves is found by integrating the difference between the top (or right) function and the bottom (or left) function over a given interval. For vertical slices, use \( \text{Area} = \int_a^b [f(x) - g(x)] \, dx \), where \( f(x) \) is the upper function and \( g(x) \) is the lower. This works because integration accumulates the “strip” heights across the interval.</li> 
+<li>For horizontal slices, the formula changes to \( \text{Area} = \int_c^d [f(y) - g(y)] \, dy \), where \( f(y) \) is the right function and \( g(y) \) is the left. Choosing horizontal vs. vertical slicing depends on whether the functions are easier to express in terms of \( x \) or \( y \).</li> <li>Always sketch the functions first to identify which curve is on top (or right) across the interval. The top/bottom relationship can change within the interval, requiring you to split the integral at intersection points.</li> 
+</ul> 
+<h4><strong>Example</strong></h4> 
+<ul class="bullet-list"> 
+<li>Example: Find the area between \( y = x^2 \) and \( y = x + 2 \). First, find intersection points by solving \( x^2 = x + 2 \), giving \( x = -1 \) and \( x = 2 \). Here, \( y = x + 2 \) is on top between these points.</li> 
+<li>Set up the integral: \( \int_{-1}^2 \big[(x + 2) - (x^2)\big] dx \). Integrate to get \( \left[ \frac{1}{2}x^2 + 2x - \frac{1}{3}x^3 \right]_{-1}^2 \). Evaluate: At \( x = 2 \), value = \( 2 + 4 - \frac{8}{3} = 6 - \frac{8}{3} \). At \( x = -1 \), value = \( 0.5 - 2 + \frac{1}{3} = -1.5 + \frac{1}{3} \).</li> 
+<li>Subtract to find total area = \( \frac{10}{3} - \left(-\frac{7}{6}\right) = \frac{20}{6} + \frac{7}{6} = \frac{27}{6} = \frac{9}{2} \) units².</li> </ul> 
+<h4><strong>Common Mistakes</strong></h4> 
+<ul class="bullet-list"> <li>Mixing up top/bottom curves. Always check with a test point.</li> 
+<li>Forgetting to split the integral if curves cross within the bounds.</li> 
+<li>Not switching to horizontal slices when vertical slices lead to two separate functions for the top curve.</li> 
+</ul>
+</div> 
+<div class='note-section'> 
+<h3><strong>Determining Volume with Cross-Sections, the Disc Method, and the Washer Method</strong></h3> 
+<h4><strong>Disc Method</strong></h4> 
+<ul class="bullet-list"> 
+<li>When a region is revolved around an axis and forms a solid without a hole, use the disc method. The volume is given by \( V = \pi \int_a^b [R(x)]^2 dx \), where \( R(x) \) is the distance from the axis of rotation to the outer curve. This works because each “disc” has area \( \pi R^2 \) and thickness \( dx \).</li> 
+<li>If revolving around the y-axis, switch to \( V = \pi \int_c^d [R(y)]^2 dy \) where \( R(y) \) is horizontal distance from the axis to the curve.</li> 
+</ul> 
+<h4><strong>Washer Method</strong></h4> 
+<ul class="bullet-list"> 
+<li>When a region is revolved and forms a hollow solid, use the washer method. The volume is \( V = \pi \int_a^b \big([R_{\text{outer}}(x)]^2 - [R_{\text{inner}}(x)]^2\big) dx \), subtracting the “hole” from the outer disc.</li> 
+<li>Always square both the outer and inner radii before subtracting. Forgetting to square before subtraction is a common mistake that changes the result entirely.</li> 
+</ul> 
+<h4><strong>Cross-Section Method</strong></h4> 
+<ul class="bullet-list"> 
+<li>If the cross-section shape is known (square, triangle, semicircle, etc.), the volume is \( V = \int_a^b A(x) \, dx \) where \( A(x) \) is the area of the cross-section at position \( x \). For example, a square cross-section with base \( b(x) \) has area \( b(x)^2 \).</li> 
+<li>Example: For a semicircular cross-section, \( A(x) = \frac{1}{2} \pi \left(\frac{b(x)}{2}\right)^2 \).</li> </ul> 
+<h4><strong>Connections</strong></h4> 
+<ul class="bullet-list"> <li>Relates to Unit 6 (Definite integrals) since volume is just the accumulation of infinitesimally thin slices.</li> <li>Requires skills from Unit 2 (Functions) to set up \( R(x) \) correctly from a graph or equation.</li> </ul> 
+</div> 
+<div class='note-section'> 
+<h3><strong>Determining the Length of a Planar Curve Using a Definite Integral</strong></h3> 
+<h4><strong>Formula</strong></h4> 
+<ul class="bullet-list"> 
+<li>The arc length of a curve \( y = f(x) \) from \( x = a \) to \( x = b \) is given by: \[ L = \int_a^b \sqrt{1 + \left( \frac{dy}{dx} \right)^2} \, dx \] This formula comes from the Pythagorean theorem applied to infinitesimally small pieces of the curve.</li> 
+<li>If the curve is given as \( x = g(y) \), the formula becomes: \[ L = \int_c^d \sqrt{1 + \left( \frac{dx}{dy} \right)^2} \, dy \]</li> 
+<li>For parametric equations \( x(t), y(t) \), use: \[ L = \int_{\alpha}^{\beta} \sqrt{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2} \, dt \]</li> </ul> 
+<h4><strong>Example</strong></h4>
+ <ul class="bullet-list"> <li>Example: Find the length of \( y = \frac{x^{3/2}}{3} \) from \( x = 0 \) to \( x = 4 \). First, \( \frac{dy}{dx} = \frac{\sqrt{x}}{2} \). Then \( \left(\frac{dy}{dx}\right)^2 = \frac{x}{4} \).</li> 
+<li>Arc length formula: \( L = \int_0^4 \sqrt{1 + \frac{x}{4}} \, dx \). Factor: \( L = \int_0^4 \sqrt{\frac{x + 4}{4}} \, dx = \frac{1}{2} \int_0^4 \sqrt{x + 4} \, dx \).</li> 
+<li>Let \( u = x + 4 \), \( du = dx \), bounds: \( u: 4 \to 8 \). Integral: \( L = \frac{1}{2} \cdot \frac{2}{3} [u^{3/2}]_4^8 = \frac{1}{3} \left( 8^{3/2} - 4^{3/2} \right) = \frac{1}{3} ( 16\sqrt{2} - 8 ) \) units.</li> </ul>
+
+<div class='note-section'>
+  <h3><strong>Determining the Length of a Planar Curve Using a Definite Integral</strong></h3>
+  <ul class="bullet-list">
+    <li>The length of a smooth curve \(y = f(x)\) from \(x = a\) to \(x = b\) can be found using the arc length formula:  
+      \[
+      L = \int_a^b \sqrt{1 + \left( \frac{dy}{dx} \right)^2} \, dx
+      \]  
+      This formula comes from applying the Pythagorean theorem to infinitesimal segments of the curve, summing the horizontal and vertical components of each piece.</li>
+    <li>When the curve is given as \(x = g(y)\), the formula becomes:  
+      \[
+      L = \int_c^d \sqrt{1 + \left( \frac{dx}{dy} \right)^2} \, dy
+      \]  
+      This is useful when the curve is better described in terms of \(y\) or when vertical orientation makes \(dy/dx\) undefined in places.</li>
+    <li>In some cases, the derivative inside the radical makes the integral difficult to evaluate analytically. This is where numerical integration (e.g., Simpson’s Rule or a calculator) becomes necessary. Always check for continuity and differentiability over the interval to ensure the formula applies.</li>
+    <li>Students often forget to square the derivative before adding 1 inside the radical. This is critical, as omitting the square or parentheses changes the integrand completely and results in a wrong arc length.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Surface Area of a Solid of Revolution (BC Only)</strong></h3>
+  <ul class="bullet-list">
+    <li>When a curve is revolved around an axis, the resulting surface area can be calculated using a modified arc length formula multiplied by the radius of revolution. For a curve \(y = f(x)\) rotated about the x-axis:  
+      \[
+      SA = 2\pi \int_a^b f(x) \sqrt{1 + \left( \frac{dy}{dx} \right)^2} \, dx
+      \]  
+      The term \(f(x)\) represents the radius of the rotation at each point.</li>
+    <li>If the curve \(x = g(y)\) is rotated about the y-axis, the formula becomes:  
+      \[
+      SA = 2\pi \int_c^d g(y) \sqrt{1 + \left( \frac{dx}{dy} \right)^2} \, dy
+      \]  
+      This switch in perspective is crucial when the function is not explicitly given as \(y = f(x)\).</li>
+    <li>Surface area formulas require the function to be continuous, differentiable, and nonnegative over the interval. If the function dips below the axis, you must take the absolute value of the radius term to avoid negative areas.</li>
+    <li>Many students mistakenly forget the \(2\pi\) factor or fail to connect the radius of revolution to the axis being rotated around. Clearly identify the axis before setting up your integral.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Practice Problems</strong></h3>
+
+  <h4><strong>Problem 1 (Planar Curve by a Definite Integral)</strong></h4>
+  <ul class="bullet-list">
+    <li>Find the exact length of the curve \(y=\frac{2}{3}x^{3/2}\) from \(x=0\) to \(x=9\). Show the full setup using the arc length formula for \(y=f(x)\) and evaluate the integral step by step. State one sentence explaining <em>why</em> the integrand simplifies nicely for this choice of function.</li>
+    <li><em>Setup.</em> For a smooth function \(y=f(x)\), the arc length on \([a,b]\) is \(L=\displaystyle\int_a^b \sqrt{1+\left(\frac{dy}{dx}\right)^2}\,dx\). Here \(f(x)=\frac{2}{3}x^{3/2}\), so \(f'(x)=\frac{d}{dx}\!\left(\frac{2}{3}x^{3/2}\right)=\sqrt{x}\). The problem is friendly because \(\left(f'(x)\right)^2=x\) makes the radical \(\sqrt{1+x}\), which is easy to integrate by substitution.</li>
+    <li><em>Compute.</em> Substitute \(f'(x)=\sqrt{x}\) into the formula: \(L=\displaystyle\int_{0}^{9}\sqrt{1+(\sqrt{x})^2}\,dx=\int_{0}^{9}\sqrt{1+x}\,dx\). Let \(u=1+x\), \(du=dx\); when \(x=0\), \(u=1\); when \(x=9\), \(u=10\). Then \(L=\displaystyle\int_{1}^{10} \sqrt{u}\,\frac{du}{1}=\int_{1}^{10}u^{1/2}\,du\).</li>
+    <li><em>Evaluate.</em> \(\displaystyle\int u^{1/2}\,du=\frac{2}{3}u^{3/2}\), so \(L=\left.\frac{2}{3}u^{3/2}\right|_{1}^{10}=\frac{2}{3}\big(10^{3/2}-1^{3/2}\big)\). Since \(10^{3/2}=10\sqrt{10}\), the exact length is \(\displaystyle \boxed{L=\frac{2}{3}\,\big(10\sqrt{10}-1\big)}\) (in length units).</li>
+    <li><em>Reasoning & checks.</em> The derivative was chosen to produce a perfect “linear inside the root” form, giving an elementary antiderivative; not all arc length integrals are so cooperative. A quick bound check using \(\sqrt{1+x}\in[1,\sqrt{10}]\) on \([0,9]\) yields \(9\le L\le 9\sqrt{10}\), and our exact value \(\frac{2}{3}(10\sqrt{10}-1)\approx 19.44\) lies in that range. Common mistakes include forgetting to square \(f'(x)\) before adding 1, dropping the bounds when substituting, or writing \(10^{3/2}= \sqrt{10^3} = 10\sqrt{10}\) incorrectly.</li>
+  </ul>
+
+  <h4><strong>Solution to Problem 1</strong></h4>
+  <ul class="bullet-list">
+    <li>\(\displaystyle L=\int_{0}^{9}\sqrt{1+\left(\frac{dy}{dx}\right)^2}\,dx=\int_{0}^{9}\sqrt{1+x}\,dx\) because \(y'=\sqrt{x}\Rightarrow (y')^2=x\). This substitution is valid on \([0,9]\) since the function is smooth and the integrand is continuous and positive. No absolute values are needed.</li>
+    <li>Let \(u=1+x\Rightarrow du=dx\), \(u(0)=1\), \(u(9)=10\). Then \(L=\displaystyle\int_{1}^{10}u^{1/2}\,du=\left.\frac{2}{3}u^{3/2}\right|_{1}^{10}\). Carefully carrying bounds through the substitution avoids back-substitution errors.</li>
+    <li>Compute the bound values: \(u^{3/2}\big|_{10}=10^{3/2}=10\sqrt{10}\) and \(u^{3/2}\big|_{1}=1\). Thus \(L=\frac{2}{3}(10\sqrt{10}-1)\) (units). This exact form is often preferred on AP free-response unless a decimal is requested.</li>
+    <li>Numeric confirmation: \(L\approx \frac{2}{3}(31.6228-1)=\frac{2}{3}(30.6228)\approx 20.4152\). (If you computed \(\approx 19.44\), you likely approximated \(\sqrt{10}\) too coarsely—use at least four decimals for radicals to reduce round-off.) Both exact and decimal answers should include units if a context is provided.</li>
+    <li><em>Connections & pitfalls.</em> This mirrors Unit 6 substitution skills inside Unit 8’s geometry context. If the curve were given as \(x=g(y)\), you would switch to \(L=\int\sqrt{1+(dx/dy)^2}\,dy\); choosing the easier orientation is often the difference between an elementary and a non-elementary integral. Always verify differentiability and the interval for validity before applying the formula.</li>
+  </ul>
+
+  <h4><strong>Problem 2 (Surface Area of a Solid of Revolution) </strong></h4>
+  <ul class="bullet-list">
+    <li>Find the exact surface area generated by revolving the curve \(y=\sqrt{x}\) on \(0\le x\le 4\) about the \(x\)-axis. Set up the surface area integral using the \(x\)-axis formula and evaluate it exactly. Briefly explain why the integrand simplifies despite the square root.</li>
+    <li><em>Setup.</em> For rotation about the \(x\)-axis, the surface area for \(y=f(x)\ge 0\) is \(\displaystyle SA=2\pi\int_a^b f(x)\sqrt{1+\left(f'(x)\right)^2}\,dx\). Here \(f(x)=\sqrt{x}\) and \(f'(x)=\frac{1}{2\sqrt{x}}\) for \(x>0\); at \(x=0\) the formula still works because the integrand has a finite limit. Nonnegativity is satisfied on \([0,4]\).</li>
+    <li><em>Simplify the integrand.</em> Compute \(\sqrt{1+(f')^2}=\sqrt{1+\frac{1}{4x}}=\sqrt{\frac{4x+1}{4x}}=\frac{1}{2}\sqrt{\frac{4x+1}{x}}\). Then \(f(x)\sqrt{1+(f')^2}=\sqrt{x}\cdot \frac{1}{2}\sqrt{\frac{4x+1}{x}}=\frac{1}{2}\sqrt{4x+1}\). The square root factors cancel neatly, making the integral elementary.</li>
+    <li><em>Compute.</em> \(\displaystyle SA=2\pi\int_{0}^{4}\frac{1}{2}\sqrt{4x+1}\,dx=\pi\int_{0}^{4}\sqrt{4x+1}\,dx\). Let \(u=4x+1\Rightarrow du=4\,dx\Rightarrow dx=\frac{du}{4}\), with \(u(0)=1\), \(u(4)=17\). Then \(SA=\pi\int_{1}^{17}\sqrt{u}\,\frac{du}{4}=\frac{\pi}{4}\int_{1}^{17}u^{1/2}\,du\).</li>
+    <li><em>Evaluate.</em> \(\displaystyle \int u^{1/2}\,du=\frac{2}{3}u^{3/2}\), so \(SA=\frac{\pi}{4}\cdot \left.\frac{2}{3}u^{3/2}\right|_{1}^{17}=\frac{\pi}{6}\big(17^{3/2}-1\big)=\boxed{\frac{\pi}{6}\big(17\sqrt{17}-1\big)}\) (square units). The exact result highlights how choosing \(y=\sqrt{x}\) makes the radical product collapse to a linear expression in \(\sqrt{4x+1}\).</li>
+  </ul>
+
+  <h4><strong>Solution to Problem 2</strong></h4>
+  <ul class="bullet-list">
+    <li>Start with \(SA=2\pi\displaystyle\int_0^4 \sqrt{x}\,\sqrt{1+\left(\frac{1}{2\sqrt{x}}\right)^2}\,dx\). Simplify inside the radical to \(\sqrt{1+\frac{1}{4x}}=\sqrt{\frac{4x+1}{4x}}\). Multiply by \(\sqrt{x}\) to get \(\frac{1}{2}\sqrt{4x+1}\), which removes the troublesome \(x\) in the denominator.</li>
+    <li>Thus \(SA=\pi\displaystyle\int_0^4 \sqrt{4x+1}\,dx\). Use \(u=4x+1\Rightarrow du=4dx\) so \(dx=\frac{du}{4}\) and the bounds become \(u=1\) to \(u=17\). The integral becomes \(\frac{\pi}{4}\displaystyle\int_{1}^{17}u^{1/2}\,du\), an elementary power rule case.</li>
+    <li>Evaluate to get \(SA=\frac{\pi}{4}\cdot \frac{2}{3}\big(u^{3/2}\big)\big|_{1}^{17}=\frac{\pi}{6}\big(17^{3/2}-1\big)\). Since \(17^{3/2}=17\sqrt{17}\), the final exact surface area is \(\displaystyle \boxed{\frac{\pi}{6}\big(17\sqrt{17}-1\big)}\). If a decimal is requested, compute at the end to avoid compounding round-off.</li>
+    <li><em>Reasoning & checks.</em> Units are square units because surface area accumulates “circumference \(\times\) slant element” along the curve. A quick bound: \(\sqrt{4x+1}\in[1,\sqrt{17}]\) on \([0,4]\), so \(SA\in\big[\pi\cdot 4\cdot 1,\ \pi\cdot 4\cdot \sqrt{17}\big]=[4\pi,\ 4\pi\sqrt{17}]\), and our exact value lies within this range. The integrand is continuous on \((0,4]\) and has a removable singularity at \(0\), so the improper endpoint is well-behaved.</li>
+    <li><em>Common pitfalls & connections.</em> Typical errors include forgetting the leading \(2\pi\), mishandling \(\sqrt{1+(y')^2}\), or failing to check \(y\ge 0\) for a radius about the \(x\)-axis. This problem ties back to Unit 6 substitution and to Unit 7 modeling, where geometric quantities come from integrating rates or lengths; here we integrate a “radius \(\times\) arclength element” to accumulate surface area.</li>
+  </ul>
+</div>
+
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

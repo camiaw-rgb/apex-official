@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnity Sidebar Test</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: #02198B;
+      color: white;
+      position: relative;
+    }
+
+    nav img {
+      width: 100px;
+    }
+
+    nav .fa-bars {
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      right: -250px;   /* hidden off screen */
+      height: 100vh;
+      width: 250px;
+      background: white;
+      box-shadow: -10px 0 10px rgba(0,0,0,0.2);
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      padding: 20px;
+      transition: right 0.3s ease; /* smooth slide */
+    }
+
+    .sidebar.active {
+      right: 0; /* slide in */
+    }
+
+    .sidebar li {
+      list-style: none;
+      margin: 15px 0;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #02198B;
+    }
+
+    .sidebar .fa-times {
+      align-self: flex-end;
+      font-size: 22px;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#"><img src="images/logo6.png" alt="Logo"></a>
+    <i class="fa fa-bars" id="openBtn"></i>
+  </nav>
+
+  <!-- Sidebar -->
+  <ul class="sidebar" id="sidebar">
+    <i class="fa fa-times" id="closeBtn"></i>
+    <li><a href="#">HOME</a></li>
+    <li><a href="#">ABOUT</a></li>
+    <li><a href="#">COURSES</a></li>
+    <li><a href="#">CONTACT</a></li>
+  </ul>
+
+  <script>
+    const sidebar = document.getElementById("sidebar");
+    const openBtn = document.getElementById("openBtn");
+    const closeBtn = document.getElementById("closeBtn");
+
+    openBtn.addEventListener("click", () => {
+      sidebar.classList.add("active");
+    });
+
+    closeBtn.addEventListener("click", () => {
+      sidebar.classList.remove("active");
+    });
+  </script>
+
+</body>
+</html>

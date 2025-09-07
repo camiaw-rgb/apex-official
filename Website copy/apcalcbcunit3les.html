@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Calculus BC Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Calculus BC</h2>
+        <p>10 Units</p>
+      </div>
+
+  <a href="apcalcbcunit1les.html" class="unit-link">Unit 1: Limits and Continuity</a>
+    <a href="apcalcbcunit2les.html" class="unit-link">Unit 2: Differentiation: Definition and Fundamental Properties</a>
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 3: Differentiation: Composite, Implicit, and Inverse Functions</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apcalcbcunit3les.html">Notes</a>
+              <a href="apcalcbcunit3.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apcalcbctunit4les.html" class="unit-link">Unit 4: Contextual Applications of Differentiation</a>
+        <a href="apcalcbcunit5les.html" class="unit-link">Unit 5: Analytical Applications of Differentiation</a>
+        <a href="apcalcbcunit6les.html" class="unit-link">Unit 6: Integration and Accumulation of Change</a>
+ <a href="apcalcbcunit7les.html" class="unit-link">Unit 7: Differential Equations</a>
+<a href="apcalcbcunit8les.html" class="unit-link">Unit 8: Applications of Integration</a>
+<a href="apcalcbcunit9les.html" class="unit-link">Unit 9: Parametric Equations, Polar Coordinates, and Vector-Valued Functions</a>
+<a href="apcalcbcunit10les.html" class="unit-link">Unit 10: Infinite Sequences and Series</a>
+      </div>
+    </aside>
+
+
+<!----- Notes Section -------->
+<div class="quiz">
+<h1><strong>Unit 3: Differentiation: Composite, Implicit, and Inverse Functions</strong></h1>
+<p>Students will master using the chain rule, develop new differentiation techniques, and be introduced to higher-order derivatives.</p>
+
+
+<div class='note-section'>
+  <h3><strong>Chain Rule</strong></h3>
+
+  <h4><strong>Concept and Step-by-Step Application</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Definition.</strong> The chain rule states that if \( y = f(g(x)) \) is a composition of two functions, then
+      \[
+      \frac{dy}{dx} = f'(g(x)) \cdot g'(x).
+      \]
+      This means you differentiate the outer function first (keeping the inside unchanged) and then multiply by the derivative of the inside. This rule accounts for how both the outer and inner functions change.</li>
+    <li><strong>Step-by-step process.</strong> 1) Identify the “outer” function and the “inner” function. 2) Differentiate the outer function with respect to the inner variable. 3) Multiply by the derivative of the inner function with respect to \( x \). 4) Simplify if needed. Example: \( \frac{d}{dx}[\sin(3x)] = \cos(3x) \cdot 3 \).</li>
+    <li><strong>Why it works.</strong> The change in \( y \) is proportional to the change in the inner variable times the change in the outer variable. This relationship comes directly from the limit definition of the derivative and the chain of dependencies in composite functions.</li>
+    <li><strong>Example with multiple layers.</strong> For \( y = \sqrt{5x^2 + 1} \), the outer function is \( \sqrt{u} \) (or \( u^{1/2} \)) and the inner function is \( u = 5x^2 + 1 \). Differentiating: \( \frac{dy}{dx} = \frac{1}{2\sqrt{5x^2 + 1}} \cdot (10x) = \frac{10x}{2\sqrt{5x^2 + 1}} \).</li>
+    <li><strong>Common mistakes.</strong> Forgetting to multiply by the derivative of the inside function is the most common error. Another mistake is differentiating the inside first instead of the outer, which changes the meaning entirely. Always label “outer” and “inner” before starting.</li>
+  </ul>
+
+  <h4><strong>Extended Chain Rule (Multiple Compositions)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Formula.</strong> For \( y = f(g(h(x))) \), the derivative is
+      \[
+      \frac{dy}{dx} = f'(g(h(x))) \cdot g'(h(x)) \cdot h'(x).
+      \]
+      This works the same way as the basic chain rule but continues through multiple layers.</li>
+    <li><strong>Step-by-step example.</strong> \( y = \sin^4(2x) \) means \( [\sin(2x)]^4 \). Outer function: \( u^4 \), derivative \( 4u^3 \). Inner function 1: \( \sin(2x) \), derivative \( \cos(2x) \). Inner function 2: \( 2x \), derivative \( 2 \). Multiply all: \( y' = 4\sin^3(2x) \cdot \cos(2x) \cdot 2 = 8\sin^3(2x)\cos(2x) \).</li>
+    <li><strong>Applications.</strong> Extended chain rule is essential for derivatives involving powers of trig, exponentials of logs, or radicals of polynomials. It appears in physics formulas where variables depend on intermediate quantities.</li>
+    <li><strong>Connections.</strong> The chain rule links directly to implicit differentiation (next section), because implicit differentiation is essentially applying the chain rule to \( y \) when it is treated as a function of \( x \).</li>
+    <li><strong>Common mistakes.</strong> Skipping an inner derivative in multi-layer problems leads to missing a factor, producing completely wrong answers. Also, misidentifying the true outermost layer can cause the wrong derivative structure.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Derivatives of Composite Functions</strong></h3>
+
+  <h4><strong>Trig, Exponential, Logarithmic, and Power Compositions</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Trig with inner functions.</strong> Example: \( \frac{d}{dx}[\sin(5x^2)] = \cos(5x^2) \cdot (10x) \). Identify “outer” as \( \sin u \), derivative \( \cos u \), and “inner” as \( 5x^2 \), derivative \( 10x \). The chain rule ensures we account for the rate of change of the inside angle.</li>
+    <li><strong>Exponential with inner functions.</strong> \( \frac{d}{dx}[e^{3x+1}] = e^{3x+1} \cdot 3 \). Outer: \( e^u \), derivative \( e^u \); inner: \( 3x+1 \), derivative \( 3 \). This pattern appears frequently in growth/decay models with shifts or scaling in the exponent.</li>
+    <li><strong>Logarithmic with inner functions.</strong> \( \frac{d}{dx}[\ln(7x^2+1)] = \frac{1}{7x^2+1} \cdot 14x \). Outer: \( \ln u \), derivative \( 1/u \); inner: \( 7x^2+1 \), derivative \( 14x \). This is common when differentiating composite log expressions.</li>
+    <li><strong>Power of an inner function.</strong> \( \frac{d}{dx}[(4x^3 - x)^{5}] = 5(4x^3 - x)^{4} \cdot (12x^2 - 1) \). Outer: \( u^5 \), derivative \( 5u^4 \); inner: \( 4x^3 - x \), derivative \( 12x^2 - 1 \).</li>
+    <li><strong>Common pitfalls.</strong> Failing to multiply by the inner derivative or attempting to simplify the inner before differentiating (which can lead to incorrect terms if you’re not careful). The chain rule works without needing to expand the inside unless it simplifies calculation.</li>
+  </ul>
+
+  <h4><strong>Multiple-Inner Compositions</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Example with exponential and trig.</strong> \( y = e^{\sin(3x)} \) → Outer: \( e^u \), derivative \( e^u \); Inner 1: \( \sin(3x) \), derivative \( \cos(3x) \); Inner 2: \( 3x \), derivative \( 3 \). Result: \( y' = e^{\sin(3x)} \cdot \cos(3x) \cdot 3 \).</li>
+    <li><strong>Example with log of a power.</strong> \( y = \ln(\sqrt{2x+5}) \) → Outer: \( \ln u \), derivative \( 1/u \); Inner 1: \( \sqrt{2x+5} = (2x+5)^{1/2} \), derivative \( \frac{1}{2}(2x+5)^{-1/2} \cdot 2 \). Combine to get \( y' = \frac{1}{\sqrt{2x+5}} \cdot \frac{1}{2\sqrt{2x+5}} \cdot 2 = \frac{1}{2x+5} \).</li>
+    <li><strong>Connections.</strong> Many AP questions combine chain rule with product or quotient rules, so being fluent in combining them is essential. Example: differentiating \( x^2 e^{\sin x} \) uses both product and chain rules.</li>
+    <li><strong>Tip.</strong> Always explicitly identify the layers in your function. This helps prevent skipping derivatives when there are multiple inner functions.</li>
+    <li><strong>Common mistakes.</strong> Students sometimes “flatten” multiple layers into one and miss parts of the derivative. Writing each layer out in substitution form (e.g., \( u, v \)) before differentiating keeps the process organized.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Implicit Differentiation</strong></h3>
+
+  <h4><strong>Concept and Method</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>When to use it.</strong> Implicit differentiation is used when \( y \) is defined implicitly in an equation with \( x \) rather than as an explicit \( y = f(x) \). This is common with circles, ellipses, and other curves that are not functions in the \( y = \) form.</li>
+    <li><strong>Basic idea.</strong> Differentiate both sides of the equation with respect to \( x \), treating \( y \) as a function of \( x \) and using the chain rule when differentiating terms with \( y \). Every time you differentiate \( y \), multiply by \( \frac{dy}{dx} \).</li>
+    <li><strong>Step-by-step example.</strong> Given \( x^2 + y^2 = 25 \): Differentiate → \( 2x + 2y\frac{dy}{dx} = 0 \). Solve for \( \frac{dy}{dx} \): \( \frac{dy}{dx} = -\frac{x}{y} \). This gives the slope of the tangent line at any point on the circle.</li>
+    <li><strong>Why it works.</strong> This method applies the chain rule to \( y \) because \( y \) depends on \( x \) even if we don’t know the exact formula. It allows slope calculation without explicitly solving for \( y \).</li>
+    <li><strong>Common mistakes.</strong> Forgetting the \( \frac{dy}{dx} \) factor when differentiating a \( y \)-term, or trying to solve for \( y \) before differentiating when it’s not feasible. Also, mixing up \( y \) and \( \frac{dy}{dx} \) during algebra simplification can lead to errors.</li>
+  </ul>
+
+  <h4><strong>Applications and Extensions</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Slopes of tangent lines.</strong> Once \( \frac{dy}{dx} \) is found, substitute the coordinates of the point to get the slope of the tangent line at that point.</li>
+    <li><strong>Related rates problems.</strong> Implicit differentiation is essential in related rates because it allows you to differentiate with respect to time \( t \) when multiple variables depend on \( t \).</li>
+    <li><strong>Higher-order derivatives.</strong> After finding \( \frac{dy}{dx} \) implicitly, you can differentiate again (still implicitly) to find \( \frac{d^2y}{dx^2} \) for curvature or concavity analysis.</li>
+    <li><strong>Example.</strong> For \( xy = 1 \), differentiate: \( y + x\frac{dy}{dx} = 0 \), so \( \frac{dy}{dx} = -\frac{y}{x} \). Differentiating again: \( \frac{d^2y}{dx^2} = -\frac{dy/dx \cdot x - y}{x^2} \), then substitute \( \frac{dy}{dx} \) into the result.</li>
+    <li><strong>Connections.</strong> This method connects to the chain rule (every \( y \)-term is an inner function) and higher-order derivatives (where you repeatedly apply implicit differentiation).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Differentiation of Inverse Functions</strong></h3>
+
+  <h4><strong>General Formula and Why It Works</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Statement of the inverse-derivative formula.</strong> If \( f \) is differentiable with a nonzero derivative near \( a \), and \( f \) has an inverse \( f^{-1} \) near \( b=f(a) \), then
+      \[
+      (f^{-1})'(b)=\frac{1}{f'(a)}=\frac{1}{f'\!\big(f^{-1}(b)\big)}.
+      \]
+      This expresses the slope of the inverse at an output \( b \) in terms of the slope of the original function at the corresponding input \( a \). The requirement \( f'(a)\neq 0 \) ensures local invertibility and avoids vertical tangents in the inverse.</li>
+    <li><strong>Reasoning via chain rule.</strong> The identity \( f\!\big(f^{-1}(x)\big)=x \) holds for \( x \) in the inverse’s domain. Differentiating both sides gives \( f'\!\big(f^{-1}(x)\big)\cdot (f^{-1})'(x)=1 \) by the chain rule. Solving for \( (f^{-1})'(x) \) yields \( \dfrac{1}{f'\!\big(f^{-1}(x)\big)} \), which is the general formula used in AP problems.</li>
+    <li><strong>Geometric interpretation.</strong> At a corresponding pair of points \( (a,f(a)) \) on \( y=f(x) \) and \( (f(a),a) \) on \( y=f^{-1}(x) \), the tangent slopes are reciprocal when neither slope is zero or infinite. A steep slope on \( f \) implies a shallow slope on \( f^{-1} \), reflecting how “stretching” in one direction becomes “compressing” in the inverse.</li>
+    <li><strong>Continuity and monotonicity conditions.</strong> For a <em>local</em> inverse to exist, \( f \) must be differentiable and have \( f'(a)\neq 0 \) (by the Inverse Function Theorem). Strict monotonicity on an interval guarantees a <em>global</em> inverse there, simplifying questions about domain and range for \( f^{-1} \).</li>
+    <li><strong>Common mistakes.</strong> Students often try to compute \( (f^{-1})'(x) \) by literally inverting the function first; this is unnecessary and frequently impossible in closed form. Others plug \( x=a \) into \( f' \) instead of \( x=f^{-1}(b) \); always evaluate \( f' \) at the <em>matching input</em> of \( f \), not at the inverse’s \( x \)-coordinate directly unless you convert it via \( a=f^{-1}(b) \).</li>
+  </ul>
+
+  <h4><strong>Point-Based Evaluation and Table/Graph Problems</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Point method.</strong> To find \( (f^{-1})'(b) \) when given a point on \( f \), first locate \( a \) such that \( f(a)=b \). Then compute \( f'(a) \) (from a formula, graph slope, or table) and take its reciprocal: \( (f^{-1})'(b)=1/f'(a) \). This bypasses solving explicitly for \( f^{-1} \).</li>
+    <li><strong>Example (table).</strong> Suppose a table gives \( f(2)=7 \) and \( f'(2)=4 \). Then \( (f^{-1})'(7)=\dfrac{1}{f'(2)}=\dfrac{1}{4} \). If the table also lists \( f(3)=9 \), you can similarly conclude \( (f^{-1})'(9)=\dfrac{1}{f'(3)} \) once \( f'(3) \) is known.</li>
+    <li><strong>Example (graph).</strong> If the graph of \( y=f(x) \) shows a tangent at \( x=1 \) with slope \( -2 \) and passes through \( (1,5) \), then \( (f^{-1})'(5)=\dfrac{1}{-2}=-\dfrac{1}{2} \). Estimating slopes from the graph requires careful attention to scale and units on both axes.</li>
+    <li><strong>Units and interpretation.</strong> If \( f \) maps input units “seconds” to output units “meters,” then \( f'(a) \) has units m/s; its reciprocal \( (f^{-1})'(b) \) has units s/m. This helps catch sign and magnitude errors by checking whether the units make sense.</li>
+    <li><strong>Common pitfalls.</strong> Mixing up which value is the input for \( f' \) (must be \( a=f^{-1}(b) \)) and failing to verify \( f'(a)\neq 0 \). When a table is coarse, avoid assuming linear behavior across wide intervals; read or approximate the slope at the correct \( a \) as best as the data allow.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Derivatives of Inverse Trigonometric Functions</strong></h3>
+
+  <h4><strong>Core Formulas and Derivations (Domains Matter)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Key results (for \( |x|<1 \) where required).</strong> 
+      \[
+      \frac{d}{dx}\big(\arcsin x\big)=\frac{1}{\sqrt{1-x^{2}}},\quad
+      \frac{d}{dx}\big(\arccos x\big)=-\frac{1}{\sqrt{1-x^{2}}},\quad
+      \frac{d}{dx}\big(\arctan x\big)=\frac{1}{1+x^{2}}.
+      \]
+      These come from implicit differentiation of \( \sin y=x, \cos y=x, \tan y=x \) with ranges chosen so the inverses are single-valued.</li>
+    <li><strong>Why \(\arcsin\) works.</strong> If \( y=\arcsin x \), then \( \sin y=x \) and \( \cos y\,\dfrac{dy}{dx}=1 \) by differentiating implicitly. Using \( \cos y=\sqrt{1-\sin^{2}y}=\sqrt{1-x^{2}} \) (with the principal branch), we get \( \dfrac{dy}{dx}=\dfrac{1}{\sqrt{1-x^{2}}} \). The square root reflects the restricted range for \( y \in [-\pi/2,\pi/2] \).</li>
+    <li><strong>Why \(\arccos\) gets a negative.</strong> If \( y=\arccos x \), then \( \cos y=x \) and \( -\sin y\,\dfrac{dy}{dx}=1 \). Because \( \sin y=\sqrt{1-\cos^{2}y}=\sqrt{1-x^{2}} \) on the principal range \( [0,\pi] \), we find \( \dfrac{dy}{dx}=-\dfrac{1}{\sqrt{1-x^{2}}} \). The negative is consistent with the decreasing nature of \( \arccos x \).</li>
+    <li><strong>\(\arctan\) derivation.</strong> If \( y=\arctan x \), then \( \tan y=x \) and \( \sec^{2}y\,\dfrac{dy}{dx}=1 \). Since \( \sec^{2}y=1+\tan^{2}y=1+x^{2} \), we get \( \dfrac{dy}{dx}=\dfrac{1}{1+x^{2}} \). This derivative is defined for all real \( x \) and aligns with the smooth, monotone growth of \( \arctan x \).</li>
+    <li><strong>Other inverse trig derivatives.</strong> You should know
+      \[
+      \frac{d}{dx}(\mathrm{arccsc}\,x)=-\frac{1}{|x|\sqrt{x^{2}-1}},\quad
+      \frac{d}{dx}(\mathrm{arcsec}\, x)=\frac{1}{|x|\sqrt{x^{2}-1}},\quad
+      \frac{d}{dx}(\mathrm{arccot}\, x)=-\frac{1}{1+x^{2}},
+      \]
+      with their appropriate domains. Absolute values reflect principal-branch choices and ensure correct signs where the functions are defined.</li>
+  </ul>
+
+
+
+  <h4><strong>Applications, Signs, and Domain/Range Awareness</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Compositions via chain rule.</strong> For \( y=\arcsin(u(x)) \), use \( y'=\dfrac{u'(x)}{\sqrt{1-u(x)^{2}}} \) provided \( |u(x)|<1 \). Similarly, \( \dfrac{d}{dx}[\arctan(u(x))]=\dfrac{u'(x)}{1+u(x)^{2}} \). Always apply chain rule carefully to the inner function \( u(x) \).</li>
+    <li><strong>Example.</strong> Differentiate \( y=\arctan(3x^{2}) \): \( y'=\dfrac{6x}{1+9x^{4}} \). The denominator is always positive, so the sign of \( y' \) matches the sign of \( x \), reflecting the function’s increasing/decreasing behavior around 0.</li>
+    <li><strong>Domain and range checks.</strong> Inverse trig functions have restricted ranges, which affect sign choices when simplifying radicals (e.g., \( \cos(\arcsin x)=\sqrt{1-x^{2}} \) for \( x \in [-1,1] \)). Remember that \( \arccos \) is decreasing on \( [-1,1] \), so its derivative is negative.</li>
+    <li><strong>Units and modeling.</strong> When angles represent physical quantities, ensure you’re differentiating with respect to the correct variable (usually time or a linear dimension). The chain rule captures how changing inputs propagate through trig inverses to change angles.</li>
+</ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Logarithmic Differentiation</strong></h3>
+
+  <h4><strong>Method and Step-by-Step Workflow</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>When to use it.</strong> Apply logarithmic differentiation to functions that are products, quotients, or powers with variable exponents such as \( y=\big(f(x)\big)^{g(x)} \), or large products like \( y=\prod_{k} u_{k}(x) \). Taking logs turns products into sums and powers into multipliers, simplifying differentiation.</li>
+    <li><strong>Core idea.</strong> Start with \( y>0 \) and take natural logs: \( \ln y=\ln(\text{expression}) \). Differentiate both sides with respect to \( x \), using implicit differentiation on \( \ln y \) to get \( \dfrac{y'}{y} \). Solve for \( y' \) by multiplying both sides by \( y \) (i.e., the original function).</li>
+    <li><strong>Example (product/quotient/power mix).</strong> For \( y=\dfrac{(x^{2}+1)^{5}\sqrt{3x-1}}{e^{x}\sin^{2}x} \), write
+      \[
+      \ln y=5\ln(x^{2}+1)+\tfrac{1}{2}\ln(3x-1)-x-2\ln(\sin x).
+      \]
+      Differentiate term-by-term, then multiply by \( y \) to get \( y' \). This avoids repeated product/quotient/chain-rule explosions.</li>
+    <li><strong>Example (variable exponent).</strong> For \( y=(x^{x}) \) on \( x>0 \), \( \ln y=\ln(x^{x})=x\ln x \Rightarrow \dfrac{y'}{y}=\ln x+1 \Rightarrow y'=x^{x}(\ln x+1) \). Log differentiation elegantly handles \( x^{x} \) without rewriting as \( e^{x\ln x} \) first (though that is equivalent).</li>
+    <li><strong>Common mistakes.</strong> Forgetting to multiply by \( y \) after differentiating \( \ln y \), dropping domain restrictions (e.g., \( 3x-1>0 \) for \( \ln(3x-1) \)), or mishandling the derivative of \( \ln(\sin x) \) which is \( \cot x \) times chain rule if there’s an inner function. Always restore \( y \) at the end using the original expression.</li>
+  </ul>
+
+  <h4><strong>Applications and Efficiency Tips</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Large products and sums of logs.</strong> When \( y=\prod_{k=1}^{n} u_{k}(x) \), \( \ln y=\sum_{k=1}^{n}\ln u_{k}(x) \) turns one huge product into many manageable pieces. Differentiate term-by-term and reassemble to get \( y' \) succinctly.</li>
+    <li><strong>Precision and simplification.</strong> Log differentiation often yields cleaner algebra and reduces sign errors, especially when many chain, product, and quotient rules would otherwise stack. It is a preferred method on free-response when clarity matters.</li>
+    <li><strong>Connection to inverse functions.</strong> Since \( \ln \) is the inverse of \( e^{x} \), logarithmic differentiation leverages inverse properties to simplify exponentials and powers. Recognizing \( y=e^{\ln y} \) helps convert difficult forms into sums before differentiating.</li>
+    <li><strong>Combining with chain rule.</strong> Every \( \ln(u(x)) \) differentiates to \( \dfrac{u'(x)}{u(x)} \), which is a built-in chain rule. This consistency keeps the workflow uniform even for nested compositions.</li>
+    <li><strong>Quick check strategy.</strong> After obtaining \( y' \), do a units/behavior sanity check: if \( y \) increases rapidly (e.g., \( x^{x} \)), \( y' \) should also be large and positive for \( x>1 \). Check special points like \( x=1 \) where \( x^{x}=1 \) to verify \( y'=1\cdot(\ln 1+1)=1 \), which matches expectations.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Differentiation of General and Particular Inverse Functions</strong></h3>
+  <ul class="bullet-list">
+    <li>To differentiate an inverse function \( f^{-1}(x) \), use the formula 
+    \( \frac{d}{dx} \big[ f^{-1}(x) \big] = \frac{1}{f'\big(f^{-1}(x)\big)} \).
+    This works because inverse functions "undo" each other, so the chain rule applies in reverse.
+    Always verify that \( f(x) \) is one-to-one and differentiable before applying this rule.</li>
+    <li>Example: If \( f(x) = x^3 + 1 \), then \( f^{-1}(x) = \sqrt[3]{x-1} \).
+    Differentiate by finding \( f'(x) = 3x^2 \), then \( \frac{d}{dx}f^{-1}(x) = \frac{1}{3\big( \sqrt[3]{x-1} \big)^2} \).
+    This method avoids having to explicitly solve for \( f^{-1}(x) \) when it's hard to isolate.</li>
+    <li>Particular inverse functions like \( \arcsin(x) \), \( \arccos(x) \), and \( \arctan(x) \) have standard derivatives:
+    \( \frac{d}{dx}[\arcsin(x)] = \frac{1}{\sqrt{1-x^2}} \), 
+    \( \frac{d}{dx}[\arccos(x)] = -\frac{1}{\sqrt{1-x^2}} \),
+    and \( \frac{d}{dx}[\arctan(x)] = \frac{1}{1+x^2} \).
+    These are derived from implicit differentiation of their trigonometric definitions.</li>
+    <li>When differentiating inverse trig functions of more complex arguments (e.g., \( \arcsin(3x) \)),
+    apply the chain rule after using the basic formula.
+    For example: \( \frac{d}{dx}[\arcsin(3x)] = \frac{3}{\sqrt{1-9x^2}} \).</li>
+    <li>Common mistake: forgetting to evaluate \( f' \) at \( f^{-1}(x) \) instead of \( x \) itself.
+    This error leads to completely incorrect expressions, especially when the inverse is not a simple algebraic function.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Parametric Differentiation (Intro Level)</strong></h3>
+
+  <h4><strong>Definition and Purpose</strong></h4>
+  <ul class="bullet-list">
+    <li>In parametric equations, both \( x \) and \( y \) are defined in terms of a third variable (the parameter), usually \( t \). For example: \( x(t) = t^2 + 1 \), \( y(t) = \sin t \). Parametric differentiation helps us find \( \frac{dy}{dx} \) without eliminating \( t \).</li>
+    <li>The derivative \( \frac{dy}{dx} \) is found using the chain rule: \( \frac{dy}{dx} = \frac{\frac{dy}{dt}}{\frac{dx}{dt}} \). This works because \( \frac{dy}{dx} = \frac{dy/dt}{dx/dt} \) follows directly from dividing both rates of change with respect to \( t \).</li>
+    <li>When \( \frac{dx}{dt} = 0 \), the tangent line is vertical because the change in \( x \) is zero at that moment. Similarly, if \( \frac{dy}{dt} = 0 \) but \( \frac{dx}{dt} \neq 0 \), the tangent line is horizontal.</li>
+    <li>This method is especially useful in physics, motion problems, and calculus modeling, where eliminating \( t \) can be messy or impossible. It connects directly to earlier derivative rules and builds toward curvature and arc length later.</li>
+    <li><strong>Example:</strong> If \( x = t^2 + 2t \) and \( y = t^3 \), then \( \frac{dy}{dt} = 3t^2 \) and \( \frac{dx}{dt} = 2t + 2 \), so \( \frac{dy}{dx} = \frac{3t^2}{2t + 2} \).</li>
+  </ul>
+
+  <h4><strong>Common Mistakes</strong></h4>
+  <ul class="bullet-list">
+    <li>Forgetting to divide \( dy/dt \) by \( dx/dt \) and instead differentiating \( y \) with respect to \( x \) directly without parametric rules.</li>
+    <li>Not checking for vertical or horizontal tangents by examining when \( dx/dt \) or \( dy/dt \) equals zero.</li>
+    <li>Misapplying the quotient rule inside the parametric derivative — remember the division is only between the two derivatives, not the original equations.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Determining Higher-Order Derivatives of Functions</strong></h3>
+
+  <h4><strong>Definition and Process</strong></h4>
+  <ul class="bullet-list">
+    <li>The first derivative \( f'(x) \) represents the rate of change of the function. The second derivative \( f''(x) \) represents the rate of change of the first derivative, telling us about concavity and acceleration. Higher-order derivatives are found by differentiating repeatedly.</li>
+    <li>To find \( f''(x) \), take the derivative of \( f'(x) \). To find \( f'''(x) \), take the derivative of \( f''(x) \), and so on. For example, if \( f(x) = x^4 \), then \( f'(x) = 4x^3 \), \( f''(x) = 12x^2 \), \( f'''(x) = 24x \), and \( f^{(4)}(x) = 24 \).</li>
+    <li>In parametric form, the second derivative requires an extra step: \( \frac{d^2y}{dx^2} = \frac{\frac{d}{dt} \left( \frac{dy}{dx} \right)}{\frac{dx}{dt}} \). This formula ensures that both derivatives are properly expressed in terms of \( x \).</li>
+    <li>Higher-order derivatives connect directly to Taylor polynomials, motion problems, and curve sketching. For example, in physics, \( y''(t) \) can represent acceleration, and \( y'''(t) \) can represent jerk (rate of change of acceleration).</li>
+    <li><strong>Example:</strong> If \( y = e^{2x} \), then \( y' = 2e^{2x} \), \( y'' = 4e^{2x} \), and \( y^{(n)} = 2^n e^{2x} \) by pattern recognition.</li>
+    </ul>
+
+  <h4><strong>Step-by-Step Process</strong></h4>
+  <ul class="bullet-list">
+    <li>Higher-order derivatives are obtained by repeatedly differentiating. The second derivative is \( \frac{d^2y}{dx^2} \), which measures the rate of change of the slope (concavity). For parametric equations:
+      \[
+      \frac{d^2y}{dx^2} = \frac{d}{dt}\left(\frac{dy}{dx}\right) \div \frac{dx}{dt}.
+      \]
+      This formula comes from applying the chain rule again, but now to \( \frac{dy}{dx} \) as a function of \( t \).</li>
+    <li>Example: Continuing the example above where \( \frac{dy}{dx} = \frac{3t}{2} \):
+      \[
+      \frac{d}{dt} \left( \frac{3t}{2} \right) = \frac{3}{2}, \quad \frac{dx}{dt} = 2t,
+      \]
+      so
+      \[
+      \frac{d^2y}{dx^2} = \frac{\frac{3}{2}}{2t} = \frac{3}{4t}.
+      \]
+      This tells us how the slope changes with \( x \).</li>
+    <li>Reasoning: The second derivative is important for identifying concavity and inflection points, which play a key role in graph analysis and motion studies.</li>
+    <li>Connection: In AP Calculus, higher-order derivatives are essential for curvature formulas, Taylor polynomials, and motion analysis (acceleration is the second derivative of position).</li>
+    <li>Common Mistake: Mixing up the derivative with respect to \( t \) and with respect to \( x \), or forgetting to divide by \( dx/dt \) when finding \( d^2y/dx^2 \) in parametric form.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Parametric Differentiation (Intro Level)</strong></h3>
+
+  <h4><strong>Understanding the Basics</strong></h4>
+  <ul class="bullet-list">
+    <li>In parametric equations, \( x \) and \( y \) are expressed as separate functions of a third variable, usually \( t \) (the parameter). The goal of parametric differentiation is to find \( \frac{dy}{dx} \) even though both \( x \) and \( y \) depend on \( t \). We use the chain rule in the form:
+      \[
+      \frac{dy}{dx} = \frac{\frac{dy}{dt}}{\frac{dx}{dt}}
+      \]
+      This works because \( \frac{dy}{dx} = \frac{dy/dt}{dx/dt} \) links the rates of change with respect to \( t \).</li>
+    <li>Example: If \( x = t^2 + 1 \) and \( y = t^3 \), then:
+      \[
+      \frac{dx}{dt} = 2t, \quad \frac{dy}{dt} = 3t^2
+      \]
+      so
+      \[
+      \frac{dy}{dx} = \frac{3t^2}{2t} = \frac{3t}{2}.
+      \]
+      This tells us the slope at a given \( t \) without needing an explicit \( y(x) \) equation.</li>
+    <li>Reasoning: We divide \( dy/dt \) by \( dx/dt \) because both derivatives measure change per unit of \( t \), so the ratio measures how much \( y \) changes for a given change in \( x \). This preserves the definition of slope while accommodating the parametric form.</li>
+    <li>Connection: This method connects directly to chain rule ideas and will be critical when we study motion in the plane, where \( t \) often represents time and we want velocity, acceleration, and curvature.</li>
+    <li>Common Mistake: Forgetting to compute \( dx/dt \) before dividing or not checking that \( dx/dt \neq 0 \). If \( dx/dt = 0 \), the slope is undefined (vertical tangent).</li>
+  </ul>
+
+<div class='note-section'>
+  <h3><strong>Parametric Differentiation (Intro Level)</strong></h3>
+  <ul class="bullet-list">
+    <li>In parametric differentiation, both \(x\) and \(y\) are given as functions of a third variable, usually \(t\) (the parameter). This means you cannot directly find \(\frac{dy}{dx}\) from \(y\) and \(x\) — instead, you must first find \(\frac{dy}{dt}\) and \(\frac{dx}{dt}\). The chain rule gives the connection: 
+    \[
+    \frac{dy}{dx} = \frac{\frac{dy}{dt}}{\frac{dx}{dt}}
+    \]
+    provided that \(\frac{dx}{dt} \neq 0\).</li>
+    <li>Step-by-step:
+      <ol>
+        <li>Differentiate \(y(t)\) with respect to \(t\) to find \(\frac{dy}{dt}\).</li>
+        <li>Differentiate \(x(t)\) with respect to \(t\) to find \(\frac{dx}{dt}\).</li>
+        <li>Divide \(\frac{dy}{dt}\) by \(\frac{dx}{dt}\) to get \(\frac{dy}{dx}\).</li>
+      </ol>
+      Example: If \(x = t^2 + 1\) and \(y = t^3 - 2\), then:
+      \[
+      \frac{dx}{dt} = 2t, \quad \frac{dy}{dt} = 3t^2, \quad \frac{dy}{dx} = \frac{3t^2}{2t} = \frac{3t}{2} \quad (t \neq 0)
+      \]</li>
+    <li>Why this works: Since \(y\) depends on \(t\) and \(x\) depends on \(t\), changes in \(y\) relative to \(x\) can be seen as “how \(y\) changes with \(t\)” divided by “how \(x\) changes with \(t\)”. This is a direct application of the chain rule. A common mistake is to try differentiating \(y\) directly with respect to \(x\) without accounting for \(t\).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Determining Higher-Order Derivatives of Functions</strong></h3>
+  <ul class="bullet-list">
+    <li>Higher-order derivatives are derivatives taken more than once. The second derivative, \(\frac{d^2y}{dx^2}\), measures how the rate of change of a function is itself changing. Third derivatives and beyond extend this process. For parametric functions, the second derivative requires an extra step to account for \(\frac{dy}{dx}\) being a function of \(t\).</li>
+    <li>Step-by-step (standard function \(y=f(x)\)):
+      <ol>
+        <li>Find the first derivative, \(y'\).</li>
+        <li>Differentiating \(y'\) again gives \(y''\).</li>
+        <li>Continue the process for higher orders, using product/quotient/chain rules as needed.</li>
+      </ol>
+      Example: \(y = x^4 - 5x^2\)
+      \[
+      y' = 4x^3 - 10x, \quad y'' = 12x^2 - 10, \quad y''' = 24x
+      \]</li>
+    <li>Step-by-step (parametric case):
+      <ol>
+        <li>First find \(\frac{dy}{dx}\) using \(\frac{\frac{dy}{dt}}{\frac{dx}{dt}}\).</li>
+        <li>Differentiating \(\frac{dy}{dx}\) with respect to \(t\) gives \(\frac{d}{dt}\left(\frac{dy}{dx}\right)\).</li>
+        <li>Divide by \(\frac{dx}{dt}\) to get \(\frac{d^2y}{dx^2}\).</li>
+      </ol>
+      Example: \(x = t^2, \quad y = t^3\)
+      \[
+      \frac{dy}{dx} = \frac{3t^2}{2t} = \frac{3t}{2}, \quad \frac{d}{dt}\left(\frac{3t}{2}\right) = \frac{3}{2}, \quad \frac{d^2y}{dx^2} = \frac{\frac{3}{2}}{2t} = \frac{3}{4t}
+      \]</li>
+    <li>Why this matters: Higher-order derivatives reveal deeper patterns, like concavity (\(y''\)) or rate-of-change of acceleration in physics (\(y'''\)). A common mistake is to forget that in parametric form, you must divide by \(\frac{dx}{dt}\) each time you differentiate with respect to \(t\).</li>
+  </ul>
+</div>
+<div class="practice-section">
+  <h3><strong>Practice Problem 1: Implicit Differentiation with Higher-Order Derivatives</strong></h3>
+  <p><strong>Problem:</strong> The curve is defined by \( x^2 + xy + y^2 = 7 \). Find \( \frac{dy}{dx} \) and \( \frac{d^2y}{dx^2} \) at the point (2, 1).</p>
+
+  <h4><strong>Solution:</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Step 1: Differentiate both sides with respect to \(x\)</strong>  
+      Using implicit differentiation and the product rule for \( xy \):  
+      \[
+      \frac{d}{dx}(x^2) + \frac{d}{dx}(xy) + \frac{d}{dx}(y^2) = \frac{d}{dx}(7)
+      \]  
+      This becomes:  
+      \[
+      2x + \left(1 \cdot y + x \cdot \frac{dy}{dx}\right) + 2y \frac{dy}{dx} = 0
+      \]
+    </li>
+
+    <li><strong>Step 2: Group \(\frac{dy}{dx}\) terms</strong>  
+      \[
+      2x + y + x\frac{dy}{dx} + 2y\frac{dy}{dx} = 0
+      \]  
+      Factor out \(\frac{dy}{dx}\):  
+      \[
+      2x + y + (x + 2y)\frac{dy}{dx} = 0
+      \]
+    </li>
+
+    <li><strong>Step 3: Solve for \(\frac{dy}{dx}\)</strong>  
+      \[
+      (x + 2y)\frac{dy}{dx} = -(2x + y)
+      \]  
+      \[
+      \frac{dy}{dx} = \frac{-(2x + y)}{x + 2y}
+      \]  
+      At (2, 1):  
+      \[
+      \frac{dy}{dx} = \frac{-(4 + 1)}{2 + 2} = \frac{-5}{4}
+      \]
+    </li>
+
+    <li><strong>Step 4: Find \(\frac{d^2y}{dx^2}\)</strong>  
+      Start from \(\frac{dy}{dx} = \frac{-(2x + y)}{x + 2y}\) and use the quotient rule:  
+      \[
+      \frac{d^2y}{dx^2} = \frac{[-(2 + \frac{dy}{dx})](x + 2y) - [-(2x + y)](1 + 2\frac{dy}{dx})}{(x + 2y)^2}
+      \]
+      Substitute \(\frac{dy}{dx} = -\frac{5}{4}\) and (2, 1):  
+      Numerator step-by-step:  
+      - First term: \( -(2 - \frac{5}{4})(4) = -( \frac{3}{4} )(4) = -3 \)  
+      - Second term: \(-(-(5)))(1 + 2(-\frac{5}{4})) = (5)(1 - \frac{5}{2}) = (5)(-\frac{3}{2}) = -\frac{15}{2}\)  
+      Combine: \(-3 - \frac{15}{2} = -\frac{6}{2} - \frac{15}{2} = -\frac{21}{2}\)  
+      Denominator: \((4)^2 = 16\)  
+      \[
+      \frac{d^2y}{dx^2} = \frac{-21/2}{16} = -\frac{21}{32}
+      \]
+    </li>
+
+    <li><strong>Final Answer:</strong>  
+      \[
+      \frac{dy}{dx} = -\frac{5}{4}, \quad \frac{d^2y}{dx^2} = -\frac{21}{32}
+      \]  
+      This process reinforces both implicit differentiation and second derivatives.
+    </li>
+  </ul>
+</div>
+
+<div class="practice-section">
+  <h3><strong>Practice Problem 2: Parametric Differentiation and Tangent Line</strong></h3>
+  <p><strong>Problem:</strong> A curve is given parametrically by \( x(t) = t^2 + 1 \) and \( y(t) = t^3 - t \). Find \( \frac{dy}{dx} \) and the equation of the tangent line at \( t = 2 \).</p>
+
+  <h4><strong>Solution:</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Step 1: Differentiate \( x(t) \) and \( y(t) \) with respect to \( t \)</strong>  
+      \[
+      \frac{dx}{dt} = 2t, \quad \frac{dy}{dt} = 3t^2 - 1
+      \]
+    </li>
+
+    <li><strong>Step 2: Compute \(\frac{dy}{dx}\)</strong>  
+      \[
+      \frac{dy}{dx} = \frac{\frac{dy}{dt}}{\frac{dx}{dt}} = \frac{3t^2 - 1}{2t}
+      \]  
+      At \( t = 2 \):  
+      \[
+      \frac{dy}{dx} = \frac{3(4) - 1}{4} = \frac{12 - 1}{4} = \frac{11}{4}
+      \]
+    </li>
+
+    <li><strong>Step 3: Find the point on the curve</strong>  
+      At \( t = 2 \):  
+      \[
+      x = 2^2 + 1 = 5, \quad y = 2^3 - 2 = 8 - 2 = 6
+      \]
+    </li>
+
+    <li><strong>Step 4: Write the tangent line equation</strong>  
+      Using point-slope form:  
+      \[
+      y - 6 = \frac{11}{4}(x - 5)
+      \]
+    </li>
+
+    <li><strong>Final Answer:</strong>  
+      \[
+      \frac{dy}{dx} = \frac{11}{4}, \quad \text{Tangent line: } y - 6 = \frac{11}{4}(x - 5)
+      \]  
+      This shows how parametric differentiation directly finds slopes without eliminating the parameter.
+    </li>
+  </ul>
+</div>
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

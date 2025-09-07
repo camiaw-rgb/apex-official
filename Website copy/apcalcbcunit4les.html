@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Calculus BC Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Calculus BC</h2>
+        <p>10 Units</p>
+      </div>
+
+  <a href="apcalcbcunit1les.html" class="unit-link">Unit 1: Limits and Continuity</a>
+    <a href="apcalcbcunit2les.html" class="unit-link">Unit 2: Differentiation: Definition and Fundamental Properties</a>
+ <a href="apcalcbctunit3les.html" class="unit-link">Unit 3: Differentiation: Composite, Implicit, and Inverse Functions</a>
+      <div class="unit-list">
+ <div class="unit-static">
+        <h3>Unit 4: Contextual Applications of Differentiation</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apcalcbcunit4les.html">Notes</a>
+              <a href="apcalcbcunit4.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apcalcbcunit5les.html" class="unit-link">Unit 5: Analytical Applications of Differentiation</a>
+        <a href="apcalcbcunit6les.html" class="unit-link">Unit 6: Integration and Accumulation of Change</a>
+ <a href="apcalcbcunit7les.html" class="unit-link">Unit 7: Differential Equations</a>
+<a href="apcalcbcunit8les.html" class="unit-link">Unit 8: Applications of Integration</a>
+<a href="apcalcbcunit9les.html" class="unit-link">Unit 9: Parametric Equations, Polar Coordinates, and Vector-Valued Functions</a>
+<a href="apcalcbcunit10les.html" class="unit-link">Unit 10: Infinite Sequences and Series</a>
+      </div>
+    </aside>
+
+
+<!----- Notes Section -------->
+
+<div class="quiz">
+<h1><strong>Unit 4: Contextual Applications of Differentiation</strong></h1>
+<p>Students will apply derivatives to set up and solve real-world problems involving instantaneous rates of change and use mathematical reasoning to determine limits of certain indeterminate forms.</p>
+
+<div class='note-section'>
+  <h3><strong>Interpreting the Meaning of the Derivative in Context</strong></h3>
+
+  <h4><strong>Understanding the Derivative as a Rate of Change</strong></h4>
+  <ul class="bullet-list">
+    <li>The derivative \( f'(x) \) tells you the instantaneous rate of change of a function \( f(x) \) at a specific value of \( x \). This means it shows how quickly the dependent variable is changing at that exact point, not just on average. For example, if \( f(t) \) represents position in meters, \( f'(t) \) represents instantaneous velocity in meters per second.</li>
+    <li>Always interpret the derivative in the **units of the problem**. If the function represents revenue in dollars over time in months, then \( f'(x) \) has units of dollars per month. Units are essential for giving meaning to your answer and checking that your reasoning makes sense.</li>
+    <li>In real-world problems, derivatives connect abstract functions to practical meanings. If \( P(t) \) represents population, \( P'(t) \) could tell you how many people per year the population is growing or shrinking. Positive derivatives indicate growth; negative derivatives indicate decline.</li>
+    <li>When interpreting a derivative from a graph, look at the slope of the tangent line at the given point. A steeper slope means a greater rate of change; a flat slope (\( f'(x) = 0 \)) means no change at that instant. This graphical perspective helps visualize the derivative's meaning.</li>
+    <li>Context can change the interpretation of a derivative. In economics, a derivative might represent marginal cost or marginal revenue; in physics, it could represent velocity or acceleration; in biology, it might show how a population changes over time. Always tie the meaning back to the scenario.</li>
+  </ul>
+
+  <h4><strong>Relating Derivative Signs to Real-World Trends</strong></h4>
+  <ul class="bullet-list">
+    <li>If \( f'(x) > 0 \), the quantity represented by \( f(x) \) is increasing at that moment. If \( f'(x) < 0 \), the quantity is decreasing. This interpretation is critical for predicting trends and making decisions in applied settings.</li>
+    <li>Zero derivative values (\( f'(x) = 0 \)) often correspond to peak, trough, or stationary points. In context, this might be the moment when velocity is zero (object stops), when profit stops increasing, or when a chemical reaction reaches equilibrium.</li>
+    <li>The size (magnitude) of the derivative tells you how rapidly change is happening. A large positive or negative derivative means the quantity changes quickly; a small derivative means it changes slowly. This is especially important when comparing different scenarios.</li>
+    <li>Graphs of the derivative itself can reveal acceleration and deceleration trends in real-life contexts. For instance, if the derivative is decreasing but still positive, the quantity is still increasing, just at a slower rate.</li>
+    <li>Sometimes a derivative might represent a maximum sustainable rate or a physical limitation, such as the maximum speed a machine can achieve. Recognizing such constraints requires combining derivative analysis with real-world knowledge.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Identifying Relevant Mathematical Information in Verbal Representations of Real-World Problems Involving Rates of Change</strong></h3>
+
+  <h4><strong>Extracting Variables and Their Meanings</strong></h4>
+  <ul class="bullet-list">
+    <li>Read the problem carefully to identify **what quantities are changing** and **with respect to what**. The "with respect to" variable is your independent variable (often time), while the quantity that changes is your dependent variable. For example, "water flows into a tank" tells you volume is changing with respect to time.</li>
+    <li>Assign symbols to each relevant quantity, such as \( V(t) \) for volume, \( r(t) \) for radius, or \( s(t) \) for distance. This step transforms words into mathematical variables, making it easier to write equations and take derivatives.</li>
+    <li>Note any rates explicitly stated in the problem. A phrase like "the balloon’s radius is increasing at 3 cm/s" directly gives \( dr/dt = 3 \) with correct units. Rates often appear with keywords like "per second," "per year," or "per unit."</li>
+    <li>Pay attention to constraints or constants given in the problem, such as fixed lengths, shapes, or total quantities. These help define relationships between variables (e.g., the volume of a sphere is \( \frac{4}{3} \pi r^3 \)).</li>
+    <li>Recognize implied rates even if they are not stated explicitly. If the problem says "the temperature drops by 10 degrees in 5 minutes," you can deduce a rate of \(-2 \ \text{degrees/minute}\).</li>
+  </ul>
+
+  <h4><strong>Setting Up Equations from Verbal Descriptions</strong></h4>
+  <ul class="bullet-list">
+    <li>Translate sentences into equations that link the variables. For example, "the area of a circle depends on its radius" becomes \( A = \pi r^2 \). This equation allows you to differentiate both sides when solving a related rates problem.</li>
+    <li>Look for geometric, physical, or functional relationships in the problem. Volume formulas, Pythagorean theorem, and distance formulas are common in rate problems. Write them before differentiating.</li>
+    <li>Always include units when setting up the equation. They help prevent mistakes and ensure that the derivative has meaningful units later.</li>
+    <li>If the problem involves motion, clearly define directions as positive or negative. This prevents confusion when interpreting velocity or acceleration signs later.</li>
+    <li>Once your equations are ready, you can apply differentiation rules to relate the rates of different quantities. This step is only possible if your setup from the verbal description is correct.</li>
+  </ul>
+</div>
+<div class='note-section'>
+ <h3><strong>Generalizing Understandings of Motion Problems to Other Situations Involving Rates of Change</strong></h3> 
+<h4><strong>Recognizing Similarity Between Motion and Other Rate-of-Change Problems</strong></h4> 
+<ul class="bullet-list"> 
+<li>Many rate-of-change problems outside of motion share the same mathematical structure as velocity and acceleration problems. Instead of distance, the changing quantity could be temperature, volume, population, or area. By identifying the "position" equivalent and its derivative, you can adapt familiar motion concepts to new contexts.</li> 
+<li>For example, if \( T(t) \) is the temperature of an object, then \( \frac{dT}{dt} \) acts like velocity, describing the instantaneous rate of change. Acceleration equivalents exist too, such as \( \frac{d^2T}{dt^2} \), which could describe how quickly the heating rate changes.</li> <li>Understanding these parallels allows you to transfer problem-solving methods from one domain to another without relearning the entire process. The main skill is correctly identifying what each derivative represents in the given context.</li> 
+<li>Graphical interpretations also transfer—just as a velocity-time graph’s slope gives acceleration, a population-growth-rate graph’s slope gives the change in growth rate. This makes visual analysis a universal tool across different contexts.</li> 
+<li>In AP Calculus BC, recognizing that “velocity” is simply the first derivative and “acceleration” is the second derivative allows you to map physical ideas into abstract problems in economics, biology, chemistry, or environmental science.</li>
+ </ul> 
+<h4><strong>Using Units and Dimensional Analysis in Non-Motion Rate Problems</strong></h4>
+ <ul class="bullet-list">
+ <li>Units play a critical role in interpreting derivatives in any real-world context. For example, if \( V(t) \) is in liters, then \( \frac{dV}{dt} \) is in liters per second. This is similar to meters per second in motion but adapted to the situation’s quantity.</li> 
+<li>Dimensional analysis ensures that you interpret rates correctly and avoid nonsensical results. This is especially important when combining rates from multiple quantities, such as converting a rate of heating into a rate of expansion.</li>
+ <li>Checking units helps verify that your answer matches the problem’s context. If the units don’t match the quantity you are solving for, there’s likely an error in your differentiation or variable assignment.</li>
+ <li>For problems involving second derivatives, units must be squared in the denominator—e.g., liters per second squared—just like acceleration’s meters per second squared.</li>
+ <li>AP Calculus free-response questions often include unit interpretation, so practicing unit-based reasoning in non-motion contexts is critical for high scores.</li> 
+</ul> 
+<h4><strong>Modeling Non-Motion Situations Mathematically</strong></h4> 
+<ul class="bullet-list"> 
+<li>To model a non-motion rate-of-change problem, first define a function for the quantity changing over time, such as \( A(t) \) for the area of a melting ice sheet. Identify the derivative that matches the given rate information.</li>
+ <li>If a rate is given as a function of time, integrate to find the total change in the quantity, just as you would integrate velocity to find displacement. This integration principle applies universally, regardless of the context.</li>
+ <li>When multiple related quantities change together (e.g., temperature and reaction rate in chemistry), you may need to use related rates methods, substituting known derivative values into a chain rule expression.</li> 
+<li>Sometimes, the relationship between variables is implicit, requiring implicit differentiation to link the given rate to the desired rate. This mirrors motion problems with multi-variable constraints.</li> 
+<li>In AP-style problems, your final step is to translate the numerical answer back into a real-world statement, ensuring the conclusion makes sense in context.</li> 
+</ul> 
+<h4><strong>Recognizing Second Derivative Applications Beyond Acceleration</strong></h4> 
+<ul class="bullet-list"> <li>While the second derivative often represents acceleration in physics, in other contexts it represents the rate of change of a rate, such as the rate at which a population’s growth rate is increasing or decreasing.</li> 
+<li>In economics, a second derivative might show whether profit growth is speeding up or slowing down, influencing investment decisions. In biology, it could describe how quickly a disease spread rate is accelerating.</li> 
+<li>Interpreting second derivatives correctly requires understanding the meaning of the first derivative in context and then extending that interpretation one step further.</li>
+ <li>Graphically, concavity still applies. If the first derivative is increasing, the graph of the original function is concave up; if it is decreasing, concave down. This remains true across all applications.</li> 
+<li>Second derivative sign analysis is essential for determining maximum or minimum rates in optimization problems outside of motion, such as when finding peak production rates in manufacturing.</li> 
+</ul>
+ <h4><strong>Translating Between Graphical, Numerical, and Verbal Representations</strong></h4> 
+<ul class="bullet-list"> 
+<li>Problems often give rates of change in one form (e.g., a graph of rate vs. time) but ask for answers in another (e.g., a numerical total change). The process for solving is identical to motion problems—integrate to move “down” from rates to quantities, differentiate to move “up.”</li>
+ <li>Verbal descriptions of non-motion problems frequently use phrases like “increasing at a faster rate” or “slowing down,” which directly correspond to first and second derivative signs. Translating these words into calculus terms ensures accurate problem-solving.</li>
+ <li>Table-based rate problems may require estimating derivatives using slope calculations between given points, just as with velocity or acceleration data tables.</li>
+ <li>Switching between representations is a tested AP skill. Being fluent in these conversions prevents confusion when faced with unfamiliar contexts.</li>
+ <li>In exam settings, always sketch or annotate the given information in a format you are comfortable with, such as a quick rate vs. time graph, to make derivative and integral reasoning clearer.</li> </ul> </div>
+
+<div class='note-section'> 
+<h3><strong>Applying Understandings of Differentiation to Problems Involving Motion</strong></h3> 
+<h4><strong>Connecting Position, Velocity, and Acceleration</strong></h4> 
+<ul class="bullet-list"> 
+<li>In motion problems, the position function \( s(t) \) describes where an object is along a line (or in space) at time \( t \). Differentiating \( s(t) \) gives the velocity function \( v(t) \), which represents the rate of change of position. Differentiating \( v(t) \) gives the acceleration function \( a(t) \), which represents the rate of change of velocity.</li>
+ <li>Knowing these relationships allows you to move between position, velocity, and acceleration as needed. For example, if you have acceleration, integrating once gives velocity (plus a constant), and integrating velocity gives position (plus another constant). These constants are often determined using given initial conditions.</li>
+ <li>When a velocity function changes sign, the object changes direction. Identifying the points where \( v(t) = 0 \) is essential for analyzing turning points and determining total distance traveled. Remember: velocity being zero doesn’t necessarily mean the object has stopped permanently. It could just be switching direction.</li>
+ <li>Acceleration tells you whether velocity is increasing or decreasing, but it must be interpreted in combination with velocity’s sign. If velocity and acceleration have the same sign, the object is speeding up; if they have opposite signs, the object is slowing down. This concept is frequently tested in AP Calculus motion problems.</li> 
+<li>Always label units when interpreting motion. For example, if \( s(t) \) is in meters and \( t \) is in seconds, then \( v(t) \) is in meters per second (m/s), and \( a(t) \) is in meters per second squared (m/s²). This ensures your answer matches the physical context and avoids misinterpretation.</li> 
+</ul> 
+<h4><strong>Finding and Interpreting Displacement and Distance</strong></h4> 
+<ul class="bullet-list"> 
+<li>Displacement is the net change in position: \( s(t_2) - s(t_1) \). It can be positive, negative, or zero depending on the motion’s direction. This is different from total distance traveled, which is always non-negative and accounts for direction changes.</li> 
+<li>Total distance traveled is found by integrating the absolute value of velocity: \( \int_{t_1}^{t_2} |v(t)| \, dt \). This process requires determining when \( v(t) \) changes sign, splitting the integral at those points, and making all distance contributions positive.</li> 
+<li>To find when an object is moving forward or backward, check the sign of \( v(t) \) over intervals between critical points (where \( v(t) = 0 \) or undefined). Positive velocity means forward motion; negative velocity means backward motion.</li> 
+<li>Displacement problems often appear in real-world contexts like tracking a car’s net change in position or analyzing a particle’s motion along a line. You must be able to interpret your results verbally to describe the movement accurately.</li> 
+<li>On the AP Exam, expect to interpret both displacement and total distance in terms of the context — for example, “The runner finished 10 meters ahead of the starting line” (displacement) vs. “The runner traveled a total of 400 meters” (distance).</li> 
+</ul> 
+<h4><strong>Determining Speed and Understanding Its Relationship to Velocity</strong></h4> 
+<ul class="bullet-list"> 
+<li>Speed is the magnitude of velocity: \( \text{speed} = |v(t)| \). While velocity includes direction, speed only measures “how fast” something is moving, regardless of forward or backward motion.</li>
+ <li>Speed increases when velocity and acceleration have the same sign and decreases when they have opposite signs. This rule applies in all motion problems, whether the object is moving forward or backward.</li>
+ <li>When solving speed problems, you may be asked to determine when an object is moving fastest or slowest. This involves finding the derivative of speed (or \(|v(t)|\)) and setting it equal to zero, or alternatively analyzing \( v(t)^2 \) to avoid absolute value complications.</li>
+ <li>In many contexts, speed is more relevant than velocity. For example, in safety problems (minimum stopping distance) or race scenarios (maximum pace). Understanding the distinction between the two is essential for correct problem interpretation.</li>
+ <li>Speed problems on the AP Exam often require interpreting a graph of velocity or position, so be prepared to identify the fastest/slowest points by reasoning about slopes and acceleration.</li>
+ </ul>
+ </div>
+
+<div class='note-section'>
+  <h3><strong>Solving Related Rates Problems</strong></h3>
+
+  <h4><strong>Understanding Related Rates</strong></h4>
+  <ul class="bullet-list">
+    <li>Related rates problems involve finding the rate at which one quantity changes by relating it to another quantity whose rate of change is known. These problems always involve variables that are functions of time, meaning derivatives must be taken with respect to \( t \). Recognizing which rates are given and which rate is being asked for is the first crucial step in solving them.</li>
+    <li>The key to solving related rates is to create an equation that relates the given quantities before taking derivatives. This equation should come from geometry, physics, or other mathematical relationships inherent to the problem. Without this foundational equation, the derivative process will not yield a meaningful solution.</li>
+    <li>When differentiating, remember to apply implicit differentiation because most variables change over time. This means using the chain rule, multiplying by \( \frac{dx}{dt} \), \( \frac{dy}{dt} \), or similar terms as appropriate. This is essential because rates are expressed as derivatives with respect to time.</li>
+    <li>Always substitute numerical values only after differentiating the equation. This ensures you capture all rate relationships before plugging in specific numbers, which prevents loss of generality and maintains accuracy. Substituting too early can result in incorrect derivative calculations.</li>
+    <li>Make sure the units of all rates are consistent before computing the final answer. Converting to compatible units (e.g., feet per second vs. meters per second) will prevent errors and make the solution logically consistent with the real-world scenario. Clearly label your final answer with units to ensure clarity.</li>
+  </ul>
+
+  <h4><strong>Step-by-Step Process</strong></h4>
+  <ul class="bullet-list">
+    <li>Step 1: Identify all given rates and the rate you need to find. Read the problem carefully and determine which quantities change over time.</li>
+    <li>Step 2: Draw a diagram if applicable, labeling all variables with their names and functions. This helps visualize the relationships between the quantities.</li>
+    <li>Step 3: Write an equation that relates the variables, based on geometric, physical, or algebraic relationships relevant to the problem.</li>
+    <li>Step 4: Differentiate both sides of the equation with respect to \( t \), applying the chain rule to all variables. Be systematic in tracking each derivative.</li>
+    <li>Step 5: Substitute all known values, including given rates and variable values at the instant in question, then solve for the unknown rate.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Local Linearity and Approximation (Including Linearization)</strong></h3>
+
+  <h4><strong>Concept of Local Linearity</strong></h4>
+  <ul class="bullet-list">
+    <li>Local linearity means that when you zoom in very close to a point on a differentiable curve, the curve looks almost like a straight line. This is because the tangent line at that point is the best local approximation of the curve. Understanding this is essential for using derivatives to approximate function values.</li>
+    <li>The tangent line equation at a point \( x = a \) is \( L(x) = f(a) + f'(a)(x-a) \). This linear equation is the foundation of linearization, giving an estimate for \( f(x) \) when \( x \) is close to \( a \). The accuracy of this estimate improves the closer \( x \) is to \( a \).</li>
+    <li>Local linearity is particularly useful for estimating values of functions that are difficult or impossible to compute directly. By using a tangent line, you avoid complex calculations but maintain reasonable accuracy. This is especially valuable in physics, engineering, and real-time applications.</li>
+    <li>The slope \( f'(a) \) determines how steeply the tangent line rises or falls, while \( f(a) \) sets its vertical position. Together, they define how well the line approximates the curve near the chosen point.</li>
+    <li>Be aware that if the function is highly curved near \( a \), the linear approximation will be less accurate further from that point. This limitation means local linearity is most reliable for small intervals around \( a \).</li>
+  </ul>
+
+  <h4><strong>Using Linearization for Approximation</strong></h4>
+  <ul class="bullet-list">
+    <li>Step 1: Choose a point \( x = a \) close to the desired approximation point, where \( f(a) \) and \( f'(a) \) are easy to compute.</li>
+    <li>Step 2: Find \( f(a) \) and \( f'(a) \) exactly, using known formulas or direct computation.</li>
+    <li>Step 3: Write the tangent line equation \( L(x) = f(a) + f'(a)(x-a) \).</li>
+    <li>Step 4: Plug in the value of \( x \) you want to approximate into \( L(x) \) instead of \( f(x) \).</li>
+    <li>Step 5: Compare your approximation with the actual value (if possible) to check accuracy.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>L’Hôpital’s Rule for Determining Limits</strong></h3>
+
+  <h4><strong>Understanding L’Hôpital’s Rule</strong></h4>
+  <ul class="bullet-list">
+    <li>L’Hôpital’s Rule is a method for evaluating limits that result in indeterminate forms like \( \frac{0}{0} \) or \( \frac{\infty}{\infty} \). It states that if \( \lim_{x \to a} f(x) = 0 \) and \( \lim_{x \to a} g(x) = 0 \) (or both go to infinity), then \( \lim_{x \to a} \frac{f(x)}{g(x)} = \lim_{x \to a} \frac{f'(x)}{g'(x)} \), provided the latter limit exists. This allows simplification by differentiating numerator and denominator separately.</li>
+    <li>The rule applies only under specific conditions: the original limit must produce an indeterminate form, and \( f \) and \( g \) must be differentiable near \( a \). Applying the rule without meeting these conditions can lead to incorrect results.</li>
+    <li>L’Hôpital’s Rule can be applied repeatedly if the first differentiation still yields an indeterminate form. This iterative process continues until a determinate value emerges or the limit does not exist.</li>
+    <li>It is important to note that differentiating numerator and denominator is not the same as differentiating the entire fraction as a quotient. Instead, you differentiate each separately and then form the ratio of the derivatives.</li>
+    <li>This rule is particularly useful for complex rational functions, transcendental functions, and exponential/logarithmic expressions where direct substitution is difficult or impossible.</li>
+  </ul>
+
+  <h4><strong>Step-by-Step Use of L’Hôpital’s Rule</strong></h4>
+  <ul class="bullet-list">
+    <li>Step 1: Substitute the limit value into the function to check if it results in \( \frac{0}{0} \) or \( \frac{\infty}{\infty} \).</li>
+    <li>Step 2: Confirm that the numerator and denominator are differentiable near the point of interest.</li>
+    <li>Step 3: Differentiate the numerator and denominator separately.</li>
+    <li>Step 4: Evaluate the new limit using the simplified fraction \( \frac{f'(x)}{g'(x)} \).</li>
+    <li>Step 5: If the result is still indeterminate, repeat the process until a determinate value is found or the limit is shown not to exist.</li>
+  </ul>
+</div>
+<div class="practice-section">
+  <h3><strong>Practice Problem 1: Related Rates</strong></h3>
+  <p><strong>Question:</strong> A ladder 10 meters long is leaning against a vertical wall. The bottom of the ladder slides away from the wall at a rate of 0.5 m/s. How fast is the top of the ladder sliding down the wall when the bottom is 6 meters away from the wall?</p>
+  
+  <h4><strong>Solution:</strong></h4>
+  <ul class="bullet-list">
+    <li>Let \( x \) be the distance from the bottom of the ladder to the wall, and \( y \) be the height of the ladder on the wall. We are given \( \frac{dx}{dt} = 0.5 \) m/s, \( x = 6 \) m, and the ladder length is constant at 10 m.</li>
+    <li>From the Pythagorean Theorem: \( x^2 + y^2 = 10^2 \).</li>
+    <li>Differentiate both sides with respect to time \( t \):
+      \[
+      2x \frac{dx}{dt} + 2y \frac{dy}{dt} = 0
+      \]
+    </li>
+    <li>Substitute known values: First, find \( y \) when \( x = 6 \): \( 6^2 + y^2 = 100 \Rightarrow y^2 = 64 \Rightarrow y = 8 \) m.</li>
+    <li>Now substitute into the differentiated equation:
+      \[
+      2(6)(0.5) + 2(8) \frac{dy}{dt} = 0 \quad \Rightarrow \quad 6 + 16\frac{dy}{dt} = 0
+      \]
+      \[
+      16\frac{dy}{dt} = -6 \quad \Rightarrow \quad \frac{dy}{dt} = -\frac{3}{8} \ \text{m/s}
+      \]
+    </li>
+    <li><strong>Final Answer:</strong> The top of the ladder is sliding down at \( \mathbf{-0.375 \ m/s} \) (negative sign indicates downward motion).</li>
+  </ul>
+</div>
+
+<div class="practice-section">
+  <h3><strong>Practice Problem 2: L’Hôpital’s Rule</strong></h3>
+  <p><strong>Question:</strong> Evaluate the limit:
+    \[
+    \lim_{x \to 0} \frac{\sin(5x)}{x}
+    \]
+  </p>
+  
+  <h4><strong>Solution:</strong></h4>
+  <ul class="bullet-list">
+    <li>Direct substitution gives \( \frac{\sin(0)}{0} = \frac{0}{0} \), which is an indeterminate form suitable for L’Hôpital’s Rule.</li>
+    <li>L’Hôpital’s Rule states: If \(\lim_{x \to a} \frac{f(x)}{g(x)}\) yields \(\frac{0}{0}\) or \(\frac{\infty}{\infty}\), then
+      \[
+      \lim_{x \to a} \frac{f(x)}{g(x)} = \lim_{x \to a} \frac{f'(x)}{g'(x)}
+      \]
+      if the latter limit exists.
+    </li>
+    <li>Here, \( f(x) = \sin(5x) \) and \( g(x) = x \). Their derivatives are \( f'(x) = 5\cos(5x) \) and \( g'(x) = 1 \).</li>
+    <li>Apply L’Hôpital’s Rule:
+      \[
+      \lim_{x \to 0} \frac{\sin(5x)}{x} = \lim_{x \to 0} \frac{5\cos(5x)}{1}
+      \]
+    </li>
+    <li>Substitute \( x = 0 \):
+      \[
+      5\cos(0) = 5(1) = 5
+      \]
+    </li>
+    <li><strong>Final Answer:</strong> The limit is \( \mathbf{5} \).</li>
+  </ul>
+</div>
+
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

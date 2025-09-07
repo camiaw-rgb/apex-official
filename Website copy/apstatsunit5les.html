@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+    
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+      <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+   <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+      <div class="unit-list">
+          <div class="unit-static">
+        <h3>Unit 5: Sampling Distributions</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit5les.html">Lesson</a>
+              <a href="apstatsunit5.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+        <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+        <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+
+<!-- Unit 5: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 5: Sampling Distributions</h1>
+<p>In this unit, we investigate how statistics from samples vary, how we can model this variation, and how we can use sampling distributions to estimate unknown population parameters. This unit builds on the concept of randomness and prepares us for statistical inference.</p>
+
+<div class="note-section">
+  <h3><strong>What Is a Sampling Distribution?</strong></h3>
+  <p>A <strong>sampling distribution</strong> is the distribution of a statistic (like a sample mean or sample proportion) from all possible samples of the same size taken from the same population.</p>
+  <p>For example, if you repeatedly take samples of size 30 from a population and calculate the mean each time, the distribution of those 30-sample means is the <strong>sampling distribution of the sample mean</strong>.</p>
+ <p>Each dot in a sampling distribution graph represents a different sample statistic.<br>
+    Sampling distributions help us understand what values of the statistic are likely or unlikely to occur by chance.</p>
+  
+  <p><strong>Key takeaway:</strong> A statistic is a random variable with its own distribution—the sampling distribution—centered around the true parameter (if unbiased) and with predictable spread (if random).</p>
+</div>
+
+<div class="note-section">
+  <h3><strong>Variation in Statistics for Samples from the Same Population</strong></h3>
+  <p>Even when we sample from the same population, different samples produce different statistics. This is called <strong>sampling variability</strong>.</p>
+    <p>Different samples yield different values for statistics like sample means (\( \bar{x} \)) or sample proportions (\( \hat{p} \)).</p>
+    <p>This variation is predictable when we know the sampling distribution.</li>
+  </p>
+  <p><strong>Key Idea:</strong> The statistics we use to estimate population parameters will vary from sample to sample. Understanding this variability helps us judge how trustworthy our estimates are.</p>
+  <p><strong>Tip:</strong> Larger sample sizes generally lead to less variability in the statistic.</p>
+</div>
+
+<div class="note-section">
+  <h3><strong>Biased and Unbiased Point Estimates</strong></h3>
+  <p>A <strong>point estimate</strong> is a single value (statistic) that we use to estimate a population parameter.</p>
+
+    <p><strong>Unbiased Estimator:</strong> A statistic is unbiased if the mean of its sampling distribution equals the true parameter.</p>
+    <p><strong>Biased Estimator:</strong> A statistic is biased if its sampling distribution is centered at a value different from the parameter.</p>
+  </ul>
+    <p><i>Common unbiased estimators:</i></p>
+    <p>\( \bar{x} \) for population mean \( \mu \)<br>
+    \( \hat{p} \) for population proportion \( p \)<br>
+    </p>
+  <p><strong>Bias vs. Variability:</strong></p>
+  
+    <p>Bias refers to accuracy (centered or not).<br>
+    Variability refers to consistency (spread of the statistic).</p>
+
+  <p><strong>Example:</strong> If you're using a faulty measuring device, your measurements may all be off in the same direction- that’s bias. If your device is accurate but inconsistent, that’s high variability.</p>
+</div>
+
+<div class="note-section">
+  <h3><strong>Conditions Checklist for Sampling Distributions</strong></h3>
+  <p>Before using any formulas or normal approximations, you must check the following conditions:</p>
+  <h4>Sample Proportions (\( \hat{p} \))</h4>
+    <p><i><strong>Random:</strong></i> The data must come from a random sample or randomized experiment.<br>
+    <i><strong>10% Condition:</strong></i> The sample size \( n \) must be no more than 10% of the population.<br>
+    <i><strong>Large Counts:</strong></i> \( np \ge 10 \) and \( n(1 - p) \ge 10 \)</p>
+  
+    <h4>Sample Means (\( \bar{x} \))</h4>
+  
+      <p><i><strong>Random:</strong></i> Data must come from a random process.<br>
+      <i><strong>10% Condition:</strong></i> \( n \le 0.10 \times N \)<br>
+      <i><strong>Normal/Large Sample:</strong></i> If the population is normal, any \( n \) is okay. If not, use \( n \ge 30 \) (Central Limit Theorem).</p>
+  
+</div>
+
+<div class="note-section">
+  <h3><strong>Sampling Distributions for Sample Proportions</strong></h3>
+  <p>The sampling distribution of a sample proportion \( \hat{p} \) describes how \( \hat{p} \) varies in repeated random sampling.</p>
+  <p>When conditions are met, the distribution of \( \hat{p} \) is approximately normal:</p>
+  
+    <p><strong>Shape:</strong> Approximately normal if \( np \ge 10 \) and \( n(1 - p) \ge 10 \)<br>
+    <strong>Center:</strong> Mean \( \mu_{\hat{p}} = p \)<br>
+        <strong>Spread:</strong> Standard deviation \( \sigma_{\hat{p}} = \sqrt{ \dfrac{p(1 - p)}{n} } \), only valid if sampling is random and \( n \le 10\%\text{ of the population} \)<br></p>
+  
+  <p><strong>Example:</strong> If 60% of a large population support a policy, and we take an SRS of 100 people, then:</p>
+ 
+    <p>\( \mu_{\hat{p}} = 0.60 \)<br>
+    \( \sigma_{\hat{p}} = \sqrt{ \dfrac{0.6 \times 0.4}{100} } = 0.049 \)</p>
+  
+</div>
+
+<div class="note-section">
+  <h3><strong>Sampling Distributions for Sample Means</strong></h3>
+  <p>The sampling distribution of the sample mean \( \bar{x} \) describes how \( \bar{x} \) varies in repeated samples.</p>
+  <p>
+    <strong>Center:</strong> \( \mu_{\bar{x}} = \mu \)<br>
+    <strong>Spread:</strong> \( \sigma_{\bar{x}} = \dfrac{\sigma}{\sqrt{n}} \), valid if \( n \le 10\%\text{ of the population} \)<br>
+      <strong>Shape:</strong><br>
+        If population is normal, \( \bar{x} \) is normal for any \( n \)<br>
+        If not normal, \( \bar{x} \) is approximately normal if \( n \ge 30 \) (Central Limit Theorem)<br>
+    </p>
+  <p><strong>Example:</strong> If a population has mean \( \mu = 100 \) and standard deviation \( \sigma = 20 \), and we take samples of size 25:</p>
+    <p>\( \mu_{\bar{x}} = 100 \)<br>
+    \( \sigma_{\bar{x}} = \dfrac{20}{\sqrt{25}} = 4 \)</p>
+  
+</div>
+
+<div class="note-section">
+  <h3><strong>The Central Limit Theorem (CLT)</strong></h3>
+  <p>The Central Limit Theorem (CLT) is one of the most important ideas in statistics.</p>
+  <p><strong>CLT Statement:</strong> When sampling from any population with mean \( \mu \) and standard deviation \( \sigma \), the sampling distribution of \( \bar{x} \) approaches a normal distribution as the sample size \( n \) increases. This is true regardless of the shape of the population distribution, provided \( n \ge 30 \).</p>
+  <p><strong>Implications:</strong></p>
+    <p>Allows us to use normal probability models for inference even when the population is skewed.<br>
+    Explains why averages are more normal than the population they're drawn from.</p>
+
+  <p><strong>Tip:</strong> Always check the conditions before applying CLT: Random, 10%, and Normal/Large sample.</p>
+</div>
+
+<div class="note-section">
+  <h3><strong>Calculator Hacks and Tips</strong></h3>
+    <p><strong>Simulate Sampling Distribution:</strong> Use <code>randNorm(mean, sd, n)</code> in your TI calculator to simulate samples from a normal distribution.<br>
+    <p><strong>Find z-scores:</strong> Use <code>normalcdf</code> to find probabilities from a normal distribution, and <code>invNorm</code> for percentiles.<br>
+    <strong>Standardizing:</strong> To calculate a z-score for a statistic:
+    </p>
+      \( z = \dfrac{\text{statistic} - \text{mean}}{\text{standard deviation}} \)
+    </li>
+  </ul>
+</div>
+
+<div class="note-section">
+  <h3><strong>Summary: Key Formulas</strong></h3>
+    <p>Standard deviation of sample proportion: 
+      \( \sigma_{\hat{p}} = \sqrt{ \dfrac{p(1 - p)}{n} } \)<br><br>
+    Standard deviation of sample mean: 
+      \( \sigma_{\bar{x}} = \dfrac{\sigma}{\sqrt{n}} \)
+    <br><br>
+    Z-score: 
+      \( z = \dfrac{\text{sample statistic} - \text{parameter}}{\text{standard deviation of statistic}} \)
+    <br>
+</div>
+
+<div class="note-section">
+  <h3><strong>Example Problem<strong></h3>
+  <p><strong>Problem:</strong> A population has mean \( \mu = 90 \) and standard deviation \( \sigma = 12 \). What is the probability that the sample mean of a random sample of size 36 is greater than 92?</p>
+  <p><strong>Solution:</strong></p>
+    <p>\( \mu_{\bar{x}} = 90 \)<br>
+    \( \sigma_{\bar{x}} = \dfrac{12}{\sqrt{36}} = 2 \)<br>
+    \( z = \dfrac{92 - 90}{2} = 1 \)<br>
+    \( P(\bar{x} > 92) = P(z > 1) = 0.1587 \)<br>
+</div>
+
+<div class="note-section">
+  <h3><strong>Key Takeaways</strong></h3>
+  <ul class="bullet-list">
+    <li>Statistics vary, but their variability follows predictable patterns.</li>
+    <li>Sampling distributions let us use probability to assess accuracy of statistics.</li>
+    <li>The Central Limit Theorem is essential for inference. It is what makes most of statistics work.</li>
+    <li>Always check conditions before applying normal models.</li>
+  </ul>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

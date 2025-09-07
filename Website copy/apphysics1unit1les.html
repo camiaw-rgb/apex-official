@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Physics 1 Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Physics 1</h2>
+        <p>8 Units</p>
+      </div>
+
+ <div class="unit-list">
+  <div class="unit-static">
+        <h3>Unit 1: Kinematics</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apphysics1unit1les.html">Lesson</a>
+              <a href="apphysics1unit1.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+ <a href="apphysics1unit2les.html" class="unit-link">Unit 2: Force and Translational Dynamics</a>
+<a href="apphysic1sunit3les.html" class="unit-link">Unit 3: Work, Energy, and Power</a>
+ <a href="apphysics1unit4les.html" class="unit-link">Unit 4: Linear Momentum</a>
+ <a href="apphysics1unit5les.html" class="unit-link">Unit 5: Torque and Rotational Dynamics</a>
+        <a href="apphysics1unit6les.html" class="unit-link">Unit 6: Energy and Momentum of Rotating Systems</a>
+ <a href="apphysics1unit7les.html" class="unit-link">Unit 7: Oscillations</a>
+<a href="apphysics1unit8les.html" class="unit-link">Unit 8: Fluids</a>
+      </div>
+    </aside>
+
+<!---- Notes ------>
+
+<div class="quiz">
+  <h1>Unit 1: Kinematics</h1>
+  <p>Kinematics is the branch of physics that studies the motion of objects without considering the forces that cause the motion. It focuses on describing how objects move in terms of displacement, velocity, acceleration, and time. Understanding kinematics is essential because it provides the foundation for later topics in AP Physics 1, such as dynamics and energy. In this unit, we learn to analyze motion using words, diagrams, equations, and graphs.</p>
+
+<div class='note-section'>
+  <h3><strong>Distance and Displacement</strong></h3>
+  <p>Distance and displacement are two fundamental ways to describe how far and in what manner an object moves. While both measure motion, distance refers only to the total path length traveled, whereas displacement focuses on the change in position from start to finish. This distinction is important in physics because displacement includes direction, which affects how we calculate velocity and acceleration. In real-world applications, distance might tell you how far you ran, but displacement tells you your overall change in position, which can sometimes be much less.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Distance</strong></h4>
+  <ul class="bullet-list">
+    <li>Distance is the total length of the path traveled by an object, regardless of direction.</li>
+    <li>It is a scalar quantity, meaning it has only magnitude and no direction.</li>
+    <li>Commonly measured in meters, kilometers, or miles, depending on the scale of motion.</li>
+    <li>In AP Physics 1, distance is less commonly used than displacement because it does not account for direction.</li>
+      <li><strong>Example</strong>: If you walk 3 m east and then 4 m west, the total distance is 7 m.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Displacement</strong></h4>
+  <ul class="bullet-list">
+    <li>Displacement is the change in position of an object from its initial position to its final position.</li>
+    <li>It is a vector quantity, meaning it includes both magnitude and direction.</li>
+    <li>Measured in units such as meters, kilometers, or miles, and denoted in AP Physics by \( \Delta x \) or \( \Delta s \).</li>
+    <li>Graphically represented by an arrow pointing from the starting position to the ending position.</li>
+      <li><strong>Example</strong>: If you walk 3 m east and then 4 m west, your displacement is 1 m west.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Vector and Scalar Quantities</strong></h3>
+  <p>All physical quantities fall into two categories: scalars and vectors. Scalars are quantities that have only magnitude, such as mass or temperature, while vectors have both magnitude and direction, such as velocity or displacement. This distinction is important because the rules for combining them differ. Scalars combine through normal arithmetic, while vectors require vector addition, often represented graphically using arrows or mathematically using trigonometry. Understanding the difference helps students avoid common mistakes, such as treating speed and velocity as the same thing.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Scalar Quantities</strong></h4>
+  <ul class="bullet-list">
+    <li>Scalars only have magnitude (size) and no direction.</li>
+    <li>Examples include mass, time, temperature, energy, power, and speed.</li>
+    <li>Scalars are usually measured with a single number and standard units (e.g., kilograms, seconds, joules).</li>
+    <li>They are combined using normal arithmetic addition and subtraction.</li>
+      <li><strong>Example</strong>: If two blocks each have a mass of 3 kg, their total mass is simply 6 kg.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Vector Quantities</strong></h4>
+  <ul class="bullet-list">
+    <li>Vectors have both magnitude and direction, making them essential for describing motion.</li>
+    <li>Examples include displacement, velocity, acceleration, force, and momentum.</li>
+    <li>Vectors are graphically represented by arrows, where arrow length shows magnitude and arrow direction shows the vector’s direction.</li>
+    <li>Vectors can be added or subtracted using vector algebra, which accounts for both magnitude and direction.</li>
+      <li><strong>Example</strong>: Walking 5 m north and 12 m east can be represented as a right triangle, with total displacement found using the Pythagorean theorem.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Distance and Displacement</strong></h3>
+  <p>Distance and displacement are two fundamental ways to describe how far and in what manner an object moves. Distance measures the total path length traveled, while displacement focuses on the straight-line change in position from start to finish. This distinction is crucial because physics often requires knowing not just how far something moved, but also in what direction. For example, a runner completing a full lap on a track covers a large distance, but their displacement is zero because they end up back where they started. This is why AP Physics 1 emphasizes displacement more heavily than distance.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Position, Velocity, and Acceleration</strong></h3>
+  <p>To describe motion in physics, we use three connected quantities: position, velocity, and acceleration. Position tells us where an object is relative to a chosen reference point. Velocity describes how quickly and in what direction the position is changing. Acceleration shows how the velocity itself is changing over time. These three ideas are the backbone of kinematics, and they are often represented graphically using position-time, velocity-time, and acceleration-time graphs. Understanding how these graphs relate to each other is essential for solving AP Physics 1 problems.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Position</strong></h4>
+  <p>Position is the specific location of an object relative to a reference point, such as the origin of a coordinate system. It is a vector quantity because it includes both distance and direction. Position is measured in units of meters (m) and represented as \(x\) in one-dimensional motion. A positive position means the object is located in the positive direction from the origin, while a negative position means it is located in the opposite direction. In AP Physics 1, position is often analyzed using position-time graphs, where the slope of the graph provides useful information about the object’s velocity.</p>
+  <ul class="bullet-list">
+    <li>Position is the location of an object relative to a chosen reference point.</li>
+    <li>It is a vector quantity that requires both distance and direction.</li>
+    <li>Often represented in coordinate systems for clarity.</li>
+    <li>On a position-time graph:
+      <ul>
+        <li>Slope = velocity of the object.</li>
+        <li>Positive slope = moving forward.</li>
+        <li>Negative slope = moving backward.</li>
+        <li>Zero slope = object at rest.</li>
+      </ul>
+    </li>
+    <li>The y-intercept represents the object’s initial position.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Velocity</strong></h4>
+  <p>Velocity is the rate of change of displacement with respect to time. Unlike speed, which only tells you how fast you are moving, velocity tells you both how fast and in what direction. It is a vector quantity, meaning it can be positive or negative depending on direction. The SI unit of velocity is meters per second (\(m/s\)). In a position-time graph, the slope represents the object’s velocity. An object moving with constant velocity will have a straight-line graph, while an object changing velocity will have a curved graph. Average velocity differs from instantaneous velocity, which is the velocity at a specific instant in time.</p>
+  <ul class="bullet-list">
+    <li>Velocity = \( v = \frac{\Delta x}{\Delta t} \), where \( \Delta x \) is displacement and \( \Delta t \) is time interval.</li>
+    <li>Vector quantity: includes magnitude and direction.</li>
+    <li>Positive velocity means motion in the positive direction; negative velocity means motion in the opposite direction.</li>
+    <li>Instantaneous velocity is the slope of the tangent line to a position-time graph at a given point.</li>
+    <li>Measured in meters per second (\( m/s \)).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Acceleration</strong></h4>
+  <p>Acceleration is the rate at which velocity changes with respect to time. Because it depends on changes in velocity, acceleration is also a vector quantity. It can occur when an object speeds up, slows down, or changes direction. The SI unit of acceleration is meters per second squared (\(m/s^2\)). In AP Physics 1, acceleration is especially important in analyzing free-fall motion, where objects accelerate downward at approximately \(9.8\ m/s^2\) near Earth’s surface. On a velocity-time graph, the slope of the line represents acceleration. Constant acceleration produces a straight-line graph, while changing acceleration produces a curved graph.</p>
+  <ul class="bullet-list">
+    <li>Acceleration = \( a = \frac{\Delta v}{\Delta t} \), where \( \Delta v \) is the change in velocity and \( \Delta t \) is the time interval.</li>
+    <li>Positive acceleration: object is speeding up in the positive direction.</li>
+    <li>Negative acceleration (deceleration): object is slowing down or moving opposite to its velocity.</li>
+    <li>Measured in meters per second squared (\( m/s^2 \)).</li>
+    <li>Uniform acceleration means velocity changes by equal amounts in equal time intervals.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Connecting Position, Velocity, and Acceleration Graphs</strong></h4>
+  <p>Graphs are powerful tools in kinematics because they show how position, velocity, and acceleration are related. A position-time graph’s slope reveals velocity, while a velocity-time graph’s slope reveals acceleration. Conversely, the area under a velocity-time graph gives displacement, and the area under an acceleration-time graph gives the change in velocity. This makes graphs essential for problem solving because they provide both geometric and analytical ways to interpret motion. Mastering how to read and interpret these graphs is a critical AP Physics 1 skill.</p>
+  <ul class="bullet-list">
+    <li><strong>Position-Time Graph</strong>: slope = velocity.</li>
+    <li><strong>Velocity-Time Graph</strong>: slope = acceleration; area under curve = displacement.</li>
+    <li><strong>Acceleration-Time Graph</strong>: area under curve = change in velocity.</li>
+    <li>Straight lines indicate constant velocity or acceleration; curves indicate changes.</li>
+    <li>Pay attention to positive vs. negative slopes and areas to determine direction of motion.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Speed vs. Velocity</strong></h3>
+  <p>Although the words “speed” and “velocity” are often used interchangeably in everyday language, in physics they have very different meanings. Speed is a scalar quantity, meaning it only tells us how fast something is moving without any regard for direction. Velocity, on the other hand, is a vector quantity that tells us both how fast an object is moving and in what direction. This distinction is extremely important in kinematics because two objects can have the same speed but very different velocities if they are traveling in opposite directions. Understanding the difference helps students avoid major mistakes when analyzing motion.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Speed</strong></h4>
+  <p>Speed describes the rate at which an object covers distance. Since it does not include direction, it cannot tell us whether the object is moving forward, backward, or in a circle. The SI unit of speed is meters per second (\(m/s\)), and it is usually calculated as the total distance traveled divided by the time it takes to travel that distance. While useful for everyday situations like driving, speed alone is insufficient for many physics problems because it ignores directional information that velocity includes.</p>
+  <ul class="bullet-list">
+    <li>Scalar quantity: only has magnitude, no direction.</li>
+    <li>Formula: \( S = \frac{D}{t} \), where \( D \) = distance traveled and \( t \) = time interval.</li>
+    <li>Measured in meters per second (\( m/s \)).</li>
+    <li>Always positive, since distance and time cannot be negative.</li>
+    <li><strong>Example:</strong> A car traveling 100 m in 5 seconds has an average speed of \( \frac{100}{5} = 20\ m/s \).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Velocity</strong></h4>
+  <p>Velocity describes the rate of change of displacement over time, making it a vector quantity. Unlike speed, velocity includes both magnitude and direction, so it can be positive or negative depending on which way the object is moving. Instantaneous velocity is the velocity at a single moment, while average velocity considers the total displacement divided by total time. The SI unit of velocity is meters per second (\(m/s\)). On a position-time graph, the slope represents velocity, while on a velocity-time graph, a horizontal line indicates constant velocity. Velocity is crucial in AP Physics 1 because it determines not just how fast something moves, but also how its position changes relative to a reference point.</p>
+  <ul class="bullet-list">
+    <li>Vector quantity: includes both magnitude and direction.</li>
+    <li>Formula: \( v = \frac{\Delta x}{\Delta t} \), where \( \Delta x \) = displacement and \( \Delta t \) = time interval.</li>
+    <li>Positive velocity indicates motion in the positive direction; negative velocity indicates the opposite direction.</li>
+    <li>Measured in meters per second (\( m/s \)).</li>
+    <li><strong>Example:</strong> If a runner moves 50 m east in 10 seconds, their velocity is \( \frac{50}{10} = 5\ m/s\) east.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Key Differences Between Speed and Velocity</strong></h4>
+  <p>Although speed and velocity are related, they are not interchangeable. Speed only measures how fast an object is moving, while velocity includes both speed and direction. This means two objects can have the same speed but very different velocities if they are traveling in different directions. On a position-time graph, the slope gives velocity (with direction), while speed is always considered positive. In AP Physics problems, it is essential to pay attention to whether the question is asking for speed or velocity because the answer may change depending on direction.</p>
+  <ul class="bullet-list">
+    <li><strong>Speed</strong> → scalar; ignores direction.</li>
+    <li><strong>Velocity</strong> → vector; includes direction.</li>
+    <li>Speed is always positive; velocity can be positive or negative.</li>
+    <li>Speed uses total distance; velocity uses displacement.</li>
+    <li>Graphs: slope of position-time gives velocity, not speed.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Acceleration</strong></h3>
+  <p>Acceleration is one of the most important concepts in kinematics because it tells us how velocity changes over time. While velocity measures how fast and in what direction an object is moving, acceleration measures how quickly that velocity increases, decreases, or changes direction. Acceleration is a vector quantity, meaning it has both magnitude and direction. It can be positive (speeding up in the positive direction), negative (slowing down in the positive direction, often called deceleration), or even involve changing direction without changing speed, such as when a car turns around a curve. The SI unit for acceleration is meters per second squared (\( m/s^2 \)), which means that for every second that passes, the velocity changes by a certain number of meters per second. Understanding acceleration allows us to predict motion in situations like free fall, car braking, and projectile motion.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Formula for Acceleration</strong></h4>
+  <ul class="bullet-list">
+    <li>The basic formula is: 
+      \[
+      a = \frac{\Delta v}{\Delta t}
+      \]
+      where \( \Delta v \) = change in velocity and \( \Delta t \) = time interval.
+    </li>
+    <li>Because acceleration depends on velocity, which is a vector, acceleration is also a vector.</li>
+    <li>Units: meters per second squared (\( m/s^2 \)).</li>
+    <li>Example: If a car’s velocity changes from 10 \( m/s \) to 20 \( m/s \) in 5 seconds, the acceleration is \(\frac{20 - 10}{5} = 2\ m/s^2\).</li>
+    <li>Instantaneous acceleration can be found using calculus, as the derivative of velocity with respect to time: \( a = \frac{dv}{dt} \).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Positive vs. Negative Acceleration</strong></h4>
+  <p>It is important to understand that positive acceleration does not always mean “speeding up,” and negative acceleration does not always mean “slowing down.” Whether the object speeds up or slows down depends on the relationship between the velocity’s direction and the acceleration’s direction. If acceleration and velocity point in the same direction, the object speeds up. If they point in opposite directions, the object slows down. This concept is especially important when interpreting velocity-time graphs in AP Physics 1.</p>
+  <ul class="bullet-list">
+    <li><strong>Positive Acceleration</strong>: Occurs when acceleration is in the same direction as velocity. The object speeds up in the positive direction.</li>
+    <li><strong>Negative Acceleration</strong>: Occurs when acceleration is in the opposite direction of velocity. The object slows down in the positive direction or speeds up in the negative direction.</li>
+    <li><strong>Example 1:</strong> A car moving east at 15 \( m/s \) increases to 25 \( m/s \) east in 5 seconds → positive acceleration.</li>
+    <li><strong>Example 2:</strong> A ball thrown upward slows down as it rises. Velocity is upward, but acceleration is downward due to gravity → negative acceleration.</li>
+    <li>Direction always matters: slowing down does not always mean negative acceleration; it depends on the coordinate system chosen.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Uniform Acceleration</strong></h4>
+  <p>Uniform acceleration means that an object’s acceleration remains constant throughout the motion. This type of motion is especially important in AP Physics 1 because it allows us to use the kinematic equations to predict displacement, velocity, and time. A common real-world example of uniform acceleration is free fall near Earth’s surface, where the acceleration due to gravity is approximately \( 9.8\ m/s^2 \) downward. When acceleration is uniform, velocity changes by equal amounts in equal time intervals, and position-time graphs form parabolas while velocity-time graphs form straight lines.</p>
+  <ul class="bullet-list">
+    <li>Uniform acceleration = constant acceleration throughout the motion.</li>
+    <li>Velocity changes by the same amount each second.</li>
+    <li>On a velocity-time graph, uniform acceleration produces a straight-line slope.</li>
+    <li>On a position-time graph, uniform acceleration produces a parabolic curve.</li>
+    <li>Example: An object dropped from rest accelerates at \( 9.8\ m/s^2 \) downward, increasing its speed by 9.8 m/s each second.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Graphs of Acceleration</strong></h4>
+  <p>Graphs provide a powerful way to visualize acceleration. On a velocity-time graph, the slope of the line gives the acceleration. If the line slopes upward, acceleration is positive; if it slopes downward, acceleration is negative. The area under the velocity-time graph gives displacement. On an acceleration-time graph, the area under the curve gives the change in velocity. These relationships allow us to extract motion details even without direct equations, which is a key skill on the AP Physics 1 exam.</p>
+  <ul class="bullet-list">
+    <li><strong>Velocity-Time Graph</strong>: slope = acceleration; area under curve = displacement.</li>
+    <li><strong>Acceleration-Time Graph</strong>: area under curve = change in velocity.</li>
+    <li>Straight horizontal line above the axis = constant positive acceleration.</li>
+    <li>Straight horizontal line below the axis = constant negative acceleration.</li>
+    <li>Curved lines indicate changing (non-uniform) acceleration.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Free Fall and the Acceleration Due to Gravity</strong></h3>
+  <p>Free fall is one of the most important examples of uniformly accelerated motion in AP Physics 1. It refers to the motion of any object that is moving only under the influence of gravity, with no other forces like air resistance acting significantly. In free fall near Earth’s surface, all objects experience the same constant acceleration downward, regardless of their mass. This acceleration, denoted as \( g \), has a magnitude of approximately \( 9.8\ m/s^2 \). This means that every second, the object’s velocity increases (in magnitude) by about 9.8 meters per second. Understanding free fall helps students see how acceleration, velocity, and displacement interact in real-world situations, such as dropping an object, throwing it upward, or analyzing projectile motion.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Key Characteristics of Free Fall</strong></h4>
+  <ul class="bullet-list">
+    <li>Acceleration due to gravity near Earth’s surface is \( g = 9.8\ m/s^2 \), directed downward.</li>
+    <li>Free fall occurs regardless of the object’s mass (ignoring air resistance).</li>
+    <li>Upward motion: object slows down as velocity decreases due to downward acceleration.</li>
+    <li>At the top of its path: instantaneous velocity = 0, but acceleration = \( 9.8\ m/s^2 \) downward.</li>
+    <li>Downward motion: object speeds up as velocity increases in the downward direction.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Common Misconceptions</strong></h4>
+  <p>Students often believe that heavier objects fall faster than lighter ones. In reality, ignoring air resistance, all objects accelerate at the same rate under gravity. Another misconception is that acceleration is zero at the top of a projectile’s path since the velocity is zero at that instant. However, acceleration remains constant and directed downward throughout the motion. Recognizing and correcting these misconceptions is essential for success on AP Physics 1 problems.</p>
+  <ul class="bullet-list">
+    <li>Heavier objects do not fall faster than lighter ones (Galileo’s famous experiment proved this).</li>
+    <li>Acceleration due to gravity is constant and always downward.</li>
+    <li>At the peak of a throw, velocity is zero but acceleration is still \( 9.8\ m/s^2 \) downward.</li>
+    <li>Objects thrown upward are still in free fall the entire time.</li>
+    <li>Air resistance is ignored in AP Physics 1 unless explicitly stated.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Example Problem</strong></h4>
+  <p><strong>Scenario:</strong> A ball is thrown straight up with an initial velocity of \( 20\ m/s \). How high does it go, and how long until it returns to the thrower’s hand (ignoring air resistance)?</p>
+  <ul class="bullet-list">
+    <li>At the top of its path: velocity = 0.</li>
+    <li>Use \( v^2 = v_0^2 + 2a\Delta y \).</li>
+    <li>\( 0 = (20)^2 + 2(-9.8)(\Delta y) \).</li>
+    <li>\( \Delta y = \frac{-400}{-19.6} ≈ 20.4\ m \).</li>
+    <li>Total time = up + down. Time up = \( t = \frac{v - v_0}{a} = \frac{0 - 20}{-9.8} ≈ 2.04\ s \). So total time = 4.08 s.</li>
+  </ul>
+  <p><strong>Answer:</strong> The ball reaches a maximum height of about 20.4 m and returns after about 4.08 s.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Kinematic Equations</strong></h3>
+  <p>The kinematic equations are a set of formulas used to describe the motion of objects under constant acceleration. They connect displacement, velocity, acceleration, and time, making them powerful tools for solving motion problems in AP Physics 1. These equations only apply when acceleration is uniform (constant). If acceleration is changing, other methods such as calculus or graphical analysis are required. Mastering these equations is essential because they appear in nearly every kinematics unit problem, especially those involving free fall, uniformly accelerated motion, and one-dimensional motion.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>The Four Main Kinematic Equations</strong></h4>
+
+    <p><strong>Displacement with Average Velocity:</strong><br>
+      \[
+      \Delta x = \frac{v + v_0}{2} \cdot t
+      \]
+      <br>This equation calculates displacement when the initial and final velocities are known. It is especially useful when acceleration is constant but not directly given.
+    </p><br>
+
+    <p><strong>Displacement with Initial Velocity and Acceleration:</strong><br>
+      \[
+      \Delta x = v_0 t + \frac{1}{2} a t^2
+      \]
+      <br>This formula is often used when the object starts with a known initial velocity and moves under constant acceleration for a given time.
+    </p><br>
+
+      <p><strong>Final Velocity from Initial Velocity and Acceleration:</strong><br>
+      \[
+      v = v_0 + a t
+      \]
+      <br>This equation provides the final velocity after accelerating for a certain time. It is one of the simplest and most commonly used in motion analysis.
+    </p><br>
+
+    <p><strong>Final Velocity and Displacement:</strong><br>
+      \[
+      v^2 = v_0^2 + 2 a \Delta x
+      \]
+      <br>This version eliminates time, making it especially useful when displacement and acceleration are known, but time is not provided.
+    </p>
+
+</div>
+
+<div class='note-section'>
+  <h4><strong>Important Notes About Usage</strong></h4>
+ 
+    <p><i>These equations only apply when acceleration is constant.</i></p>
+    <p><strong>Symbols:</strong></p>
+      <ul class="bullet-list">
+        <li>\( v \) = final velocity</li>
+        <li>\( v_0 \) = initial velocity</li>
+        <li>\( a \) = acceleration</li>
+        <li>\( t \) = time</li>
+        <li>\( \Delta x \) = displacement</li>
+      </ul>
+   
+<br>
+    <li>Displacement (\( \Delta x \)) can be positive or negative depending on direction.</li>
+    <li>Acceleration direction is crucial; always include its sign (+ or –) when substituting.</li>
+    <li>If motion involves free fall, use \( a = -g = -9.8\ m/s^2 \) when upward is positive.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Worked Examples Using Kinematic Equations</strong></h3>
+  <p>To master kinematics, it is essential not only to know the equations but also to practice applying them. Below are worked examples demonstrating how each of the four main kinematic equations is used. Notice how choosing the correct equation depends on which variables are known and which are unknown. Always begin by identifying the known quantities, choosing a coordinate system, and writing down what you are solving for.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Example 1: Displacement with Average Velocity</strong></h4>
+  <p><strong>Problem:</strong> A car accelerates from 10 m/s to 30 m/s in 5 seconds. How far does it travel in this time?</p>
+  <ol class="centered-list">
+    <li>Known: \( v_0 = 10\ m/s \), \( v = 30\ m/s \), \( t = 5\ s \).</li>
+    <li>Equation: 
+      \[
+      \Delta x = \frac{v + v_0}{2} \cdot t
+      \]
+    </li>
+    <li>\( \Delta x = \frac{30 + 10}{2} \cdot 5 = 20 \cdot 5 = 100\ m \).</li>
+    <li><strong>Answer:</strong> The car travels 100 meters.</li>
+  </ol>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Example 2: Displacement with Initial Velocity and Acceleration</strong></h4>
+  <p><strong>Problem:</strong> A ball is thrown upward with an initial velocity of 15 m/s. How high does it rise after 1.5 seconds?</p>
+  <ol class="centered-list">
+    <li>Known: \( v_0 = 15\ m/s \), \( a = -9.8\ m/s^2 \), \( t = 1.5\ s \).</li>
+    <li>Equation: 
+      \[
+      \Delta y = v_0 t + \frac{1}{2} a t^2
+      \]
+    </li>
+    <li>\( \Delta y = 15(1.5) + \frac{1}{2}(-9.8)(1.5^2) \).</li>
+    <li>\( \Delta y = 22.5 - 11.0 = 11.5\ m \).</li>
+    <li><strong>Answer:</strong> The ball rises about 11.5 meters after 1.5 seconds.</li>
+  </ol>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Example 3: Final Velocity from Initial Velocity and Acceleration</strong></h4>
+  <p><strong>Problem:</strong> A motorcycle starts at rest and accelerates at 4 m/s² for 8 seconds. What is its final velocity?</p>
+  <ol class="centered-list">
+    <li>Known: \( v_0 = 0 \), \( a = 4\ m/s^2 \), \( t = 8\ s \).</li>
+    <li>Equation: 
+      \[
+      v = v_0 + a t
+      \]
+    </li>
+    <li>\( v = 0 + (4)(8) = 32\ m/s \).</li>
+    <li><strong>Answer:</strong> The motorcycle’s final velocity is 32 m/s.</li>
+  </ol>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Example 4: Final Velocity and Displacement</strong></h4>
+  <p><strong>Problem:</strong> A car moving at 25 m/s comes to a stop after skidding 50 meters. What was the car’s acceleration?</p>
+  <ol class="centered-list">
+    <li>Known: \( v_0 = 25\ m/s \), \( v = 0 \), \( \Delta x = 50\ m \).</li>
+    <li>Equation: 
+      \[
+      v^2 = v_0^2 + 2 a \Delta x
+      \]
+    </li>
+    <li>\( 0 = (25)^2 + 2(a)(50) \).</li>
+    <li>\( 0 = 625 + 100a \) → \( a = \frac{-625}{100} = -6.25\ m/s^2 \).</li>
+    <li><strong>Answer:</strong> The car’s acceleration was -6.25 m/s² (negative indicates slowing down).</li>
+  </ol>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Projectile Motion</strong></h3>
+  <p>Projectile motion is a type of two-dimensional motion where an object is launched into the air and moves under the influence of gravity alone (ignoring air resistance). The motion can be broken down into two independent components: horizontal and vertical. Horizontally, the object moves with constant velocity since there is no horizontal acceleration. Vertically, the object accelerates downward at \( g = 9.8\ m/s^2 \). By analyzing these components separately, we can predict the object’s entire trajectory. Angled motion occurs when a projectile is launched at an angle instead of straight up or straight across, requiring both horizontal and vertical motion to be considered together.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Key Assumptions in Projectile Motion</strong></h4>
+  <ul class="bullet-list">
+    <li>Air resistance is ignored unless otherwise stated.</li>
+    <li>Horizontal velocity remains constant because no horizontal force acts on the object.</li>
+    <li>Vertical motion is uniformly accelerated due to gravity (\( a = -g \)).</li>
+    <li>Horizontal and vertical motions are independent of each other but happen simultaneously.</li>
+    <li>The path of a projectile is parabolic.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Horizontal Motion</strong></h4>
+  <p>The horizontal motion of a projectile is simple because there is no horizontal acceleration (ignoring air resistance). This means the horizontal velocity remains constant throughout the flight. The horizontal displacement, often called range, depends only on the initial horizontal velocity and the time the projectile is in the air.</p>
+
+    <p><strong>Equation:</strong>
+      \[
+      x = v_{x} \cdot t
+      \]
+      where \( v_{x} \) = horizontal velocity and \( t \) = total time of flight.
+    </p>
+    <li><strong>No horizontal acceleration</strong>: \( a_x = 0 \).</li>
+    <li><strong>Horizontal velocity is constant</strong>: \( v_x = v_0 \cos \theta \).</li>
+    <li>Range depends on both speed and launch angle.</li>
+    <li><strong>Example</strong>: Launching a ball at 20 m/s with an angle determines its range using \( v_x \) and time in the air.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Vertical Motion</strong></h4>
+  <p>Vertical motion in projectile problems is identical to free fall. The projectile accelerates downward at a constant rate of \( 9.8\ m/s^2 \), regardless of whether it is rising or falling. This means vertical velocity decreases on the way up, reaches zero at the top, and then increases downward on the way down.</p>
+
+      <p><strong>Equations (using kinematics):</strong><br>
+     
+        \( y = v_{y0} t + \frac{1}{2} a t^2 \)<br><br>
+     \( v_y = v_{y0} + at \)<br><br>
+       \( v_y^2 = v_{y0}^2 + 2a y \)
+      </p>
+ 
+    <li><strong>Acceleration is constant</strong>: \( a_y = -g = -9.8\ m/s^2 \).</li>
+    <li><strong>Vertical velocity at launch</strong>: \( v_{y0} = v_0 \sin \theta \).</li>
+    <li><strong>At the top of the path</strong>: \( v_y = 0 \), but acceleration = -9.8 m/s².</li>
+    <li>Flight time is determined by vertical motion.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Time of Flight, Range, and Maximum Height</strong></h4>
+  <p>Three important quantities in projectile motion are the total time in the air (time of flight), the maximum height reached, and the horizontal range. Each of these can be derived using the kinematic equations with vertical and horizontal components separated. Remember that the total flight time depends only on vertical motion, while horizontal range depends on both time and horizontal velocity.</p>
+
+    <p><strong>Time of Flight:</strong>
+      \[
+      t = \frac{2 v_0 \sin \theta}{g}
+      \]
+      (valid when the projectile lands at the same height it was launched).
+    </p>
+    <p><strong>Maximum Height:</strong>
+      \[
+      H = \frac{(v_0 \sin \theta)^2}{2g}
+      \]
+    </p>
+    <p><strong>Range:</strong>
+      \[
+      R = \frac{v_0^2 \sin(2\theta)}{g}
+      \]
+      (valid when landing height = launch height).
+    </p>
+    <li>When launch and landing heights differ, break the problem into vertical and horizontal components separately instead of using the shortcuts.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Common Mistakes in Projectile Motion</strong></h4>
+  <ul class="bullet-list">
+    <li>Forgetting that horizontal velocity remains constant (no \( a_x \)).</li>
+    <li>Using \( g = 9.8\ m/s^2 \) as positive instead of negative when upward is chosen as positive.</li>
+    <li>Assuming the projectile always lands at the same height it was launched from.</li>
+    <li>Mixing up sine and cosine when breaking initial velocity into components:<br>
+<ul>
+       <li> \( v_x = v_0 \cos \theta \)</li>
+     <li> \( v_y = v_0 \sin \theta \)</li>
+      </li>
+    </ul>
+    <li>Not separating motion into horizontal and vertical components.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Angled Projectile Motion</strong></h3>
+  <p>Angled projectile motion occurs when an object is launched with an initial velocity at some angle \( \theta \) above the horizontal. Unlike horizontal launches, where the object starts with only a horizontal velocity, angled launches have both horizontal and vertical components right from the start. The horizontal component determines how far the projectile travels, while the vertical component determines how long the projectile remains in the air and how high it rises. Together, these components create a parabolic path. Mastering angled projectile motion is essential for AP Physics 1 because it combines one-dimensional kinematics with vector decomposition.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Breaking Initial Velocity into Components</strong></h4>
+  <ul class="bullet-list">
+    <li>The initial velocity \( v_0 \) is split into horizontal and vertical components using trigonometry:
+      <ul>
+        <li>\( v_x = v_0 \cos \theta \) (horizontal component, constant throughout motion).</li>
+        <li>\( v_y = v_0 \sin \theta \) (vertical component, changes due to gravity).</li>
+      </ul>
+    </li>
+    <li>Horizontal velocity does not change (ignoring air resistance).</li>
+    <li>Vertical velocity decreases on the way up, reaches zero at the top, and increases downward on the way down.</li>
+    <li>Time of flight is determined entirely by vertical motion, since gravity controls how long the projectile stays in the air.</li>
+    <li>Horizontal distance (range) depends on both the horizontal velocity and total flight time.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Key Formulas for Angled Launches</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Time of Flight</strong> (when launch and landing heights are equal):
+      \[
+      t = \frac{2 v_0 \sin \theta}{g}
+      \]
+    </li>
+    <li><strong>Maximum Height</strong>:
+      \[
+      H = \frac{(v_0 \sin \theta)^2}{2g}
+      \]
+    </li>
+    <li><strong>Horizontal Range</strong>:
+      \[
+      R = \frac{v_0^2 \sin(2\theta)}{g}
+      \]
+    </li>
+    <li>If launch and landing heights differ, break the problem into vertical and horizontal motion instead of using the shortcut formulas.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Symmetry of Projectile Motion</strong></h4>
+  <p>Projectile motion is symmetrical when launch and landing occur at the same height. This means the time going up equals the time coming down, and the vertical speed at launch equals the vertical speed just before landing (but in the opposite direction). The horizontal distance covered in each half of the flight is the same, so the midpoint of the flight corresponds to maximum height. Understanding this symmetry allows students to quickly check answers and make predictions about motion without always doing full calculations.</p>
+  <ul class="bullet-list">
+    <li>Time up = Time down (when heights are equal).</li>
+    <li>Vertical velocity magnitude is the same at launch and just before landing.</li>
+    <li>Horizontal distance covered in first half = distance covered in second half.</li>
+    <li>The trajectory is parabolic and symmetric about the peak.</li>
+    <li>Example: Launching a ball at 30° and 60° with the same speed produces the same range (if landing height = launch height).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Effects of Launch Angle</strong></h4>
+  <p>The launch angle strongly influences how far and how high a projectile travels. A low angle produces a shorter, flatter path, while a high angle produces a taller, shorter-range path. The maximum horizontal range occurs when the projectile is launched at 45°, assuming level ground and no air resistance. Complementary angles (like 30° and 60°) produce the same range but different flight times and maximum heights.</p>
+  <ul class="bullet-list">
+    <li>Small angles (close to 0°): short flight time, small maximum height, longer horizontal speed.</li>
+    <li>Large angles (close to 90°): long flight time, large maximum height, small horizontal speed.</li>
+    <li>45° produces the greatest range on level ground.</li>
+    <li>Complementary angles (θ and 90° - θ) → same range, different trajectories.</li>
+    <li>Range decreases when angle is too small or too large.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Common Mistakes in Angled Motion</strong></h4>
+  <ul class="bullet-list">
+    <li>Using \( v_0 \) instead of breaking it into \( v_x \) and \( v_y \).</li>
+    <li>Forgetting that horizontal velocity remains constant.</li>
+    <li>Using the range formula when launch and landing heights differ (must use kinematics instead).</li>
+    <li>Mixing up sine and cosine when finding components.</li>
+    <li>Forgetting that acceleration is only vertical (no horizontal acceleration).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Reference Frames and Relative Motion</strong></h3>
+  <p>In physics, motion is always described relative to a chosen reference frame. A reference frame is simply a perspective from which motion is measured, usually defined by a coordinate system and a clock. The same object can have different velocities when observed from different frames of reference. For example, a passenger walking inside a moving train appears to move slowly when observed from inside the train, but an outside observer sees the passenger moving much faster because they combine the train’s velocity with the passenger’s velocity. Understanding reference frames is critical in AP Physics 1 because many problems require analyzing motion from different perspectives.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Key Ideas About Reference Frames</strong></h4>
+  <ul class="bullet-list">
+    <li>Motion is relative: there is no universal “at rest” perspective.</li>
+    <li>Reference frames are defined by an origin (starting point), axes (for direction), and a clock (for time).</li>
+    <li>An object’s velocity may appear different to observers in different frames.</li>
+    <li>All frames moving at constant velocity relative to each other are equally valid in classical physics.</li>
+    <li>Acceleration is the same in all inertial reference frames.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Relative Motion Equation</strong></h4>
+  <p>Relative velocity is calculated using a simple vector equation. If object A moves relative to object B, and B moves relative to the ground, then the velocity of A relative to the ground is:</p>
+  <p>
+    \[
+    v_{A/G} = v_{A/B} + v_{B/G}
+    \]
+  </p>
+  <ul class="bullet-list">
+    <li>\( v_{A/G} \) = velocity of A relative to the ground.</li>
+    <li>\( v_{A/B} \) = velocity of A relative to B.</li>
+    <li>\( v_{B/G} \) = velocity of B relative to the ground.</li>
+    <li>This vector addition must include direction, not just magnitude.</li>
+    <li><strong>Example:</strong> A person walks 2 m/s east inside a train moving 15 m/s east → total velocity = 17 m/s east relative to the ground.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Common Mistakes</strong></h4>
+  <ul class="bullet-list">
+    <li>Forgetting that velocities are vectors and require direction to be considered.</li>
+    <li>Adding or subtracting magnitudes without checking direction.</li>
+    <li>Assuming acceleration changes in different inertial frames (it does not).</li>
+    <li>Mixing up “relative to the ground” and “relative to another moving object.”</li>
+    <li>Not clearly labeling subscripts when writing velocity relationships.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Vectors and Motion in Two Dimensions</strong></h3>
+  <p>Many real-world motions cannot be described with a single straight line, so AP Physics 1 expands kinematics to two dimensions. In two-dimensional motion, vectors are used to describe quantities like displacement, velocity, and acceleration. Each vector can be broken down into horizontal (x) and vertical (y) components, which are treated independently. The key principle is that horizontal and vertical motions do not affect each other, except for sharing the same time of motion. Understanding how to add, subtract, and resolve vectors is essential for problems involving projectile motion, angled throws, and relative motion.</p>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Resolving Vectors into Components</strong></h4>
+  <ul class="bullet-list">
+    <li>Any vector can be broken into x- and y-components using trigonometry.</li>
+    <li>For a vector \( v_0 \) at angle \( \theta \):
+      <ul>
+        <li>\( v_x = v_0 \cos \theta \)</li>
+        <li>\( v_y = v_0 \sin \theta \)</li>
+      </ul>
+    </li>
+    <li>Components are treated separately in equations and recombined at the end.</li>
+    <li>Pythagorean theorem is used to find magnitude:
+      \[
+      v = \sqrt{v_x^2 + v_y^2}
+      \]
+    </li>
+    <li>Direction (angle) found with:
+      \[
+      \theta = \tan^{-1} \left( \frac{v_y}{v_x} \right)
+      \]
+    </li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Adding and Subtracting Vectors</strong></h4>
+  <ul class="bullet-list">
+    <li>Vectors are added graphically using the head-to-tail method or mathematically using components.</li>
+    <li>Component method:
+      <ul>
+        <li>Add x-components: \( R_x = A_x + B_x \).</li>
+        <li>Add y-components: \( R_y = A_y + B_y \).</li>
+        <li>Resultant vector: \( R = \sqrt{R_x^2 + R_y^2} \).</li>
+        <li>Direction: \( \theta = \tan^{-1}(R_y/R_x) \).</li>
+      </ul>
+    </li>
+    <li>Subtraction works the same, but one vector is reversed before addition.</li>
+    <li>Always include direction when reporting the result.</li>
+    <li><strong>Example:</strong> A plane flying 100 km/h north and 60 km/h east results in a resultant velocity found using Pythagorean theorem and inverse tangent.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h4><strong>Applications in Physics</strong></h4>
+  <ul class="bullet-list">
+    <li>Projectile motion: splitting launch velocity into horizontal and vertical components.</li>
+    <li>Relative motion: combining velocities of objects moving in different directions.</li>
+    <li>River crossing problems: a boat moves across a river while current pushes sideways.</li>
+    <li>Airplane navigation: correcting for wind drift using vector addition.</li>
+    <li>Analyzing forces in future units: resolving tension or gravity into perpendicular components.</li>
+  </ul>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

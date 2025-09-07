@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Precalculus | Free Study Materials</title>
+  <link rel="stylesheet" href="mathcoursepage.css" />
+</head>
+<body class="precalc-page">
+
+   <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+<i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+<i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+     <div class="dashboard">
+    <!-- Sidebar -->
+<div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Precalculus</h2>
+        <p>3 Units</p>
+      </div>
+      <ul class="unit-list">
+        <li><a href="apprecalcunit1les.html">Unit 1: Polynomial and Rational Functions</a></li>
+        <li><a href="apprecalcunit2les.html">Unit 2: Exponential and Logarithmic Functions</a></li>
+        <li><a href="apprecalcunit3les.html">Unit 3: Trigonometric and Polar Functions</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Unit 1 -->
+      <section class="unit-card active">
+        <div class="unit-header">
+          <h3><a href="apprecalcunit1les.html">Unit 1: Polynomial and Rational Functions</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+            <li>Describing how quantities change with respect to each other</li>
+            <li>Describing end behavior of polynomial and rational functions</li>
+            <li>Identifying asymptotes of and holes in the graphs of rational functions</li>
+            <li>Modeling aspects of scenarios using polynomial and rational functions</li>
+            <li>Identifying assumptions and limitations of function models</li>
+          </ul>
+          <a href="apprecalcunit1les.html" class="start-btn">Get started</a>
+        </div>
+      </section>
+
+      <!-- Unit 2 -->
+      <section class="unit-card">
+        <div class="unit-header">
+          <h3><a href="apprecalcunit2les.html">Unit 2: Exponential and Logarithmic Functions</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+            <li>Relating geometric sequences and exponential functions</li>
+            <li>Modeling data sets with exponential functions</li>
+            <li>Composing functions and finding inverses</li>
+            <li>Modeling scenarios with logarithmic functions</li>
+            <li>Validating a function model using a residual plot</li>
+          </ul>
+             <a href="apprecalcunit2les.html" class="start-btn">Get started</a>
+        </div>
+      </section>
+
+      <!-- Unit 3 -->
+      <section class="unit-card">
+        <div class="unit-header">
+          <h3><a href="apprecalcunit3les.html">Unit 3: Trigonometric and Polar Functions</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+            <li>Relating right triangle trigonometry to the sine, cosine, and tangent functions</li>
+            <li>Modeling data and scenarios with sinusoidal functions</li>
+            <li>Using inverse trigonometric functions to solve trigonometric equations</li>
+            <li>Graphing functions using polar coordinates</li>
+            <li>Describing how angles and radii change with respect to each other in a polar graph</li>
+          </ul>
+             <a href="apcalcabunit3les.html" class="start-btn">Get started</a>
+        </div>
+        </section>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>
+
+         </main>
+    </div>
+    </body>
+</html>
+          
+          
+
+
+      

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Physics 1 Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Physics 1</h2>
+        <p>8 Units</p>
+      </div>
+
+ <a href="apphysics1unit1les.html" class="unit-link">Unit 1: Kinematics</a>
+<a href="apphysic1sunit2les.html" class="unit-link">Unit 2: Force and Translational Dynamics</a>
+ <a href="apphysics1unit3les.html" class="unit-link">Unit 3: Work, Energy, and Power</a>
+ <a href="apphysics1unit4les.html" class="unit-link">Unit 4: Linear Momentum</a>
+ <div class="unit-list">
+  <div class="unit-static">
+        <h3>Unit 5: Torque and Rotational Dynamics</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apphysics1unit5les.html">Lesson</a>
+              <a href="apphysics1unit5.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apphysics1unit6les.html" class="unit-link">Unit 6: Energy and Momentum of Rotating Systems</a>
+ <a href="apphysics1unit7les.html" class="unit-link">Unit 7: Oscillations</a>
+<a href="apphysics1unit8les.html" class="unit-link">Unit 8: Fluids</a>
+      </div>
+    </aside>
+
+<!------- Notes ----->
+<div class="quiz">
+  <h1>Unit 5: Torque and Rotational Dynamics</h1>
+  <p>Unit 5 extends the principles of Newtonian mechanics to rotational systems. We study torque as the rotational analog of force, and moment of inertia as the rotational analog of mass. Newton’s Laws are applied in rotational form, and we explore equilibrium, rolling motion, and the conservation of angular momentum. Connecting linear and rotational motion is a key theme, as is understanding how mass distribution affects rotational inertia. These ideas explain phenomena such as spinning figure skaters, rolling spheres, and levers in equilibrium.</p>
+
+
+<div class='note-section'>
+    <h3><strong>Rotational Motion</strong></h3>
+  <p>
+    Rotational motion occurs when an object spins around an axis or a fixed point. Unlike linear motion, where an object translates in a straight path, rotational motion describes turning or spinning around a central axis. 
+    Many real-world systems—wheels, planets, gears, and turbines—are governed by rotational dynamics. 
+    To study this motion, we use angular quantities such as angular displacement, angular velocity, and angular acceleration, which are rotational counterparts to linear displacement, velocity, and acceleration.
+  </p>
+
+  <h4><strong>Key Angular Quantities</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Angular Displacement (θ):</strong> The angle through which an object rotates, measured in radians. One full revolution corresponds to \(2\pi\) radians. Angular displacement helps describe how much "turning" has occurred, with positive for counterclockwise and negative for clockwise directions.</li>
+
+    <li><strong>Angular Velocity (ω):</strong> The rate of change of angular displacement over time. Measured in radians per second, it shows how fast an object rotates. For example, a ceiling fan’s speed is its angular velocity, which remains constant when running steadily.</li>
+
+    <li><strong>Angular Acceleration (α):</strong> The rate of change of angular velocity. Measured in radians per second squared, it indicates whether an object is speeding up, slowing down, or changing its rotational direction. For instance, when a record player starts spinning, the angular acceleration determines how quickly it reaches its steady speed.</li>
+
+    <li><strong>Moment of Inertia (I):</strong> The rotational analog of mass. It measures an object’s resistance to changes in rotational motion and depends on both mass and how that mass is distributed relative to the axis. A figure skater pulling in her arms decreases her moment of inertia, causing her to spin faster due to conservation of angular momentum.</li>
+
+    <li><strong>Torque (τ):</strong> The measure of a force’s ability to cause rotation. Torque depends on both the magnitude of the force and its perpendicular distance from the axis of rotation. For example, pushing a door near its handle produces more torque than pushing close to its hinges.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Rotational Kinematics</strong></h3>
+  <p>
+    Rotational kinematics is the study of rotational motion without considering the forces that cause it. 
+    Just as in linear kinematics, there are four primary equations of motion (often called the “SUVAT” equations in linear motion). 
+    These rotational equations mirror the linear ones, with angular variables replacing linear variables.
+  </p>
+
+  <h4><strong>Rotational Kinematics Equations</strong></h4>
+  <ul class="bullet-list">
+    <li>\( \theta = \theta_0 + \omega_0 t + \tfrac{1}{2}\alpha t^2 \)  
+        Describes angular displacement after time \(t\), given initial angular velocity and angular acceleration.</li>
+    
+    <li>\( \omega = \omega_0 + \alpha t \)  
+        Gives final angular velocity after time \(t\), based on initial velocity and angular acceleration.</li>
+    
+    <li>\( \omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0) \)  
+        Relates angular velocity to angular displacement without requiring time explicitly.</li>
+    
+    <li>\( \theta - \theta_0 = \tfrac{1}{2}(\omega + \omega_0)t \)  
+        Provides angular displacement using average angular velocity over time \(t\).</li>
+  </ul>
+
+  <h4><strong>Relationship Between Linear and Angular Motion</strong></h4>
+  <ul class="bullet-list">
+    <li>Linear velocity of a point on a rotating object:  
+        \[ v = r\omega \]  
+        where \(r\) is the distance from the axis. This means that outer points on a rotating wheel move faster than inner points.</li>
+    
+    <li>Linear acceleration of a point on a rotating object:  
+        \[ a = r\alpha \]  
+        connecting angular acceleration with linear acceleration.</li>
+    
+    <li>This relationship allows us to solve problems that combine rotational and translational motion, such as rolling objects or planetary orbits.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Center of Mass</strong></h3>
+  <p>
+    The <strong>center of mass (COM)</strong> is the point in an object or system where its mass can be considered to be concentrated for analyzing motion. 
+    In physics problems, we often treat an entire object as if all its mass were located at the center of mass. 
+    This simplifies the study of both linear and rotational motion, especially when objects are irregularly shaped. 
+    The COM may lie inside, outside, or even in an empty region of an object depending on how mass is distributed.
+  </p>
+
+  <h4><strong>Properties of the Center of Mass</strong></h4>
+  <ul class="bullet-list">
+    <li>The center of mass of a <strong>symmetrical object</strong> with uniform density (such as a sphere or cube) is located at its geometric center. This makes predicting its motion straightforward.</li>
+    
+    <li>If the object has an <strong>uneven mass distribution</strong>, the COM shifts toward the heavier portion. For example, in a hammer, the COM is closer to the metal head than the wooden handle.</li>
+    
+    <li>The motion of an object can be analyzed as if <strong>all forces act at the COM</strong>. For example, when a ball is thrown, the COM follows a smooth parabolic trajectory even though the ball may spin or wobble in the air.</li>
+    
+    <li>The COM of a system of particles is calculated by weighting each particle’s position by its mass. This ensures heavier particles contribute more strongly to the overall COM position.</li>
+    
+    <li>The COM is conserved in the absence of external forces. In space, for instance, a system of interacting objects (like an astronaut and a tool) has a COM that moves in a straight line at constant velocity unless acted on by an external force.</li>
+  </ul>
+
+  <h4><strong>Formula for the Center of Mass</strong></h4>
+  <p>
+    For discrete masses along a line, the position of the center of mass is given by:
+  </p>
+  <p>\[
+  x_{COM} = \frac{m_1x_1 + m_2x_2 + \cdots + m_nx_n}{m_1 + m_2 + \cdots + m_n}
+  \]</p>
+  <p>
+    where \(m_i\) are the masses and \(x_i\) their positions. 
+    Similar formulas apply in two and three dimensions using coordinates \(y_{COM}\) and \(z_{COM}\).
+  </p>
+
+  <h3><strong>Example</strong></h3>
+  <p>
+    A 3 kg mass is placed at \(x = 0 \, m\), and a 5 kg mass at \(x = 4 \, m\).  
+    The center of mass is:
+  </p>
+  <p>\[
+  x_{COM} = \frac{(3)(0) + (5)(4)}{3 + 5} = \frac{20}{8} = 2.5 \, m
+  \]</p>
+  <p>
+    Thus, the system behaves as if all 8 kg were concentrated at 2.5 m from the origin.
+  </p>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Moment of Inertia</strong></h3>
+  <p>
+    The <strong>moment of inertia (I)</strong> is the rotational analog of mass in linear motion. 
+    It measures an object’s resistance to changes in its rotational motion about a specific axis. 
+    While mass alone determines resistance to linear acceleration, the moment of inertia depends on both mass and how that mass is distributed relative to the axis of rotation. 
+    Objects with more mass located farther from the axis have larger moments of inertia and are harder to spin or stop spinning.
+  </p>
+
+  <h4><strong>Key Ideas</strong></h4>
+  <ul class="bullet-list">
+    <li>The formula for a system of point masses is:
+      \[
+      I = \sum m_i r_i^2
+      \]
+      where \(m_i\) is each mass and \(r_i\) is its perpendicular distance from the axis of rotation. This weighting by the square of the radius shows why mass farther from the axis has a much greater effect.</li>
+    
+    <li>For continuous bodies, calculus is used to integrate over the object’s mass distribution. AP Physics 1 focuses on simpler shapes with known formulas (like rods, disks, hoops, and spheres).</li>
+    
+    <li>Moment of inertia depends strongly on the <strong>axis of rotation</strong>. For example, spinning a pencil around its length is easy (small \(I\)), but spinning it around its end is much harder (large \(I\)).</li>
+    
+    <li>Reducing the moment of inertia increases angular acceleration for the same torque. This is why figure skaters spin faster when pulling their arms in: mass moves closer to the axis, reducing \(I\).</li>
+    
+    <li>The SI unit of moment of inertia is \( \text{kg·m}^2 \).</li>
+  </ul>
+
+  <h4><strong>Common Moments of Inertia (about central axes)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Thin hoop or cylinder:</strong> 
+      \[
+      I = MR^2
+      \]</li>
+    <li><strong>Solid disk or cylinder:</strong> 
+      \[
+      I = \tfrac{1}{2}MR^2
+      \]</li>
+    <li><strong>Solid sphere:</strong> 
+      \[
+      I = \tfrac{2}{5}MR^2
+      \]</li>
+    <li><strong>Thin rod about center:</strong> 
+      \[
+      I = \tfrac{1}{12}ML^2
+      \]</li>
+    <li><strong>Thin rod about end:</strong> 
+      \[
+      I = \tfrac{1}{3}ML^2
+      \]</li>
+  </ul>
+
+  <h4><strong>Parallel-Axis Theorem</strong></h4>
+  <p>
+    If the axis of rotation is shifted parallel to a known axis by a distance \(d\), the moment of inertia is:
+  </p>
+  <p>\[
+  I = I_{cm} + Md^2
+  \]</p>
+  <p>
+    where \(I_{cm}\) is the moment of inertia through the center of mass and \(M\) is the total mass. 
+    This is often used for rods, plates, or disks rotating around points other than their center.
+  </p>
+
+  <h4><strong>Example</strong></h4>
+  <p>
+    A solid disk of mass 2.0 kg and radius 0.30 m spins about its center. Its moment of inertia is:
+  </p>
+  <p>\[
+  I = \tfrac{1}{2}MR^2 = \tfrac{1}{2}(2.0)(0.30^2) = 0.090 \, \text{kg·m}^2
+  \]</p>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Torque</strong></h3>
+  <p>
+    <strong>Torque</strong> is the measure of how much a force causes an object to rotate about an axis. 
+    In linear motion, force causes acceleration. In rotational motion, torque causes angular acceleration. 
+    The larger the torque, the greater the tendency for rotation. Torque depends not just on how much force is applied, but also on where and in what direction it is applied relative to the axis of rotation.
+  </p>
+
+  <h4><strong>Torque Formula</strong></h4>
+  <p>
+    The magnitude of torque \( \tau \) is calculated by:
+    \[
+    \tau = rF\sin\theta
+    \]
+    where:
+    <ul class="bullet-list">
+      <li>\(r\) is the distance from the axis of rotation to the point where the force is applied (the lever arm).</li>
+      <li>\(F\) is the magnitude of the force.</li>
+      <li>\(\theta\) is the angle between the force vector and the position vector (lever arm).</li>
+    </ul>
+  </p>
+
+  <h4><strong>Key Concepts of Torque</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Lever arm (perpendicular distance):</strong> Torque depends on the perpendicular distance from the axis to the line of action of the force. A longer lever arm increases torque, which is why doors open more easily when pushed at the edge rather than near the hinge.</li>
+    
+    <li><strong>Direction matters:</strong> Torque is a vector and can be clockwise or counterclockwise. Conventionally, counterclockwise torque is taken as positive and clockwise as negative. Always watch signs carefully in problems involving equilibrium or rotational motion.</li>
+    
+    <li><strong>Maximum torque:</strong> When the force is applied perpendicular to the lever arm (\(\theta = 90^\circ\)), torque is maximized because \(\sin(90^\circ) = 1\). If the force is parallel to the lever arm (\(\theta = 0^\circ\)), no torque is produced.</li>
+    
+    <li><strong>Torque and angular acceleration:</strong> Newton’s Second Law for rotation relates torque to moment of inertia:
+      \[
+      \tau = I\alpha
+      \]
+      where \(I\) is the moment of inertia and \(\alpha\) is angular acceleration. This is the rotational version of \(F = ma\).</li>
+    
+    <li><strong>Units:</strong> The SI unit of torque is Newton-meter (\( \text{N·m} \)). It is not the same as energy (also measured in Joules), because torque is a vector that causes rotation, not scalar energy.</li>
+  </ul>
+
+  <h4><strong>Right-Hand Rule</strong></h4>
+  <p>
+    Use the <strong>right-hand rule</strong> to determine the direction of torque:
+    Point your fingers in the direction of the position vector (\( \vec{r} \)), then curl them toward the force vector (\( \vec{F} \)). 
+    Your thumb points in the direction of the torque vector. If your thumb points out of the page, torque is positive (counterclockwise); if it points into the page, torque is negative (clockwise).
+  </p>
+
+  <h4><strong>Equilibrium Condition</strong></h4>
+  <p>
+    For an object to be in <strong>rotational equilibrium</strong>, the net torque must be zero:
+    \[
+    \sum \tau = 0
+    \]
+    This means the object is not accelerating rotationally — it may be at rest or rotating at constant angular velocity.
+  </p>
+
+  <h4><strong>Example</strong></h4>
+  <p>
+    A 20 N force is applied at the end of a 0.6 m long wrench at an angle of \(60^\circ\) from the handle. Find the torque produced about the bolt.
+    \[
+    \tau = rF\sin\theta = (0.6)(20)\sin(60^\circ) \approx (0.6)(20)(0.866) = 10.392 \, \text{N·m}
+    \]
+    The torque is approximately 10.4 N·m, and it will cause counterclockwise rotation.
+  </p>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Rotational Equilibrium</strong></h3>
+  <p>
+    An object is in <strong>rotational equilibrium</strong> when the net torque acting on it is zero. 
+    This means the object has no angular acceleration — it may either remain at rest or continue rotating at a constant angular velocity. 
+    Rotational equilibrium is the rotational counterpart of translational equilibrium, where the net force is zero. 
+    In many AP Physics 1 problems, both linear and rotational equilibrium conditions must be satisfied simultaneously.
+  </p>
+
+  <h4><strong>Conditions for Equilibrium</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>First condition (translational equilibrium):</strong> 
+      \[
+      \sum \vec{F} = 0
+      \] 
+      The vector sum of all external forces on the object must be zero. This ensures the center of mass does not accelerate linearly.</li>
+    
+    <li><strong>Second condition (rotational equilibrium):</strong> 
+      \[
+      \sum \tau = 0
+      \] 
+      The algebraic sum of all torques about any axis must be zero. This ensures the object does not angularly accelerate.</li>
+    
+    <li>Both conditions must be satisfied at the same time for <strong>static equilibrium</strong>, which means the object is completely at rest.</li>
+    
+    <li>Choosing a convenient pivot point often simplifies torque calculations because forces passing through the pivot exert no torque. This strategy is essential in solving AP-level equilibrium problems efficiently.</li>
+    
+    <li>Rotational equilibrium problems are common in AP exams, especially with beams, levers, or see-saws where multiple forces act at different points.</li>
+  </ul>
+
+  <h4><strong>Example</strong></h4>
+  <p>
+    A uniform 4 m long beam of mass 20 kg is supported at its center. A 40 N weight hangs 1 m from the right end. 
+    Find the upward force the support must provide.
+  </p>
+  <p>
+    Step 1: Place pivot at the beam’s center. Net torque = 0.<br>
+    Torque due to the weight: \( \tau = rF = (1.0)(40) = 40 \, \text{N·m} \).<br>
+    Torque due to beam’s weight cancels (acts at pivot).<br>
+    The support provides an equal and opposite torque to balance.<br>
+    So the support force = 40 N downward + beam’s own 196 N = 236 N upward.
+  </p>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Rotational Dynamics</strong></h3>
+  <p>
+    <strong>Rotational Dynamics</strong> is the study of how torques affect the rotational motion of objects.
+    Just as Newton’s Second Law describes how forces change linear motion, there’s a rotational equivalent:
+    \[
+    \tau_{\text{net}} = I\alpha
+    \]
+    where \( \tau_{\text{net}} \) is the net torque, \( I \) is the moment of inertia (rotational mass), and \( \alpha \) is the angular acceleration. This law helps us predict how an object’s rotation will change in response to external torques.
+  </p>
+
+  <h4><strong>Newton’s Second Law for Rotation</strong></h4>
+  <ul class="bullet-list">
+    <li>
+      <strong>Formula:</strong> \( \tau_{\text{net}} = I\alpha \) tells us that angular acceleration is directly proportional to net torque and inversely proportional to moment of inertia. This mirrors the linear relationship \( F = ma \).
+    </li>
+    <li>
+      <strong>Moment of inertia \(I\):</strong> The rotational equivalent of mass. Objects with more mass farther from the axis of rotation have a higher moment of inertia and are harder to spin. For example, a ring is harder to spin than a solid disc of the same mass and radius.
+    </li>
+    <li>
+      <strong>Angular acceleration \( \alpha \):</strong> The rate of change of angular velocity. It’s measured in radians per second squared (\( \text{rad/s}^2 \)) and only occurs when the net torque is nonzero.
+    </li>
+    <li>
+      <strong>Signs matter:</strong> Be careful with direction! Positive torque (counterclockwise) and negative torque (clockwise) follow the right-hand rule. Consistently track signs when summing torques or forces.
+    </li>
+    <li>
+      <strong>Rotational analogs:</strong> You can think of torque, moment of inertia, and angular acceleration as analogs to force, mass, and linear acceleration. They’re all connected through Newton’s laws in rotational motion.
+    </li>
+  </ul>
+
+  <h4><strong>Common Shapes and Moments of Inertia</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Solid disk or cylinder:</strong> \( I = \frac{1}{2}MR^2 \)</li>
+    <li><strong>Solid sphere:</strong> \( I = \frac{2}{5}MR^2 \)</li>
+    <li><strong>Thin hoop or ring (about center):</strong> \( I = MR^2 \)</li>
+    <li><strong>Rod about center:</strong> \( I = \frac{1}{12}ML^2 \)</li>
+    <li><strong>Rod about end:</strong> \( I = \frac{1}{3}ML^2 \)</li>
+  </ul>
+  <p>
+    These formulas will be provided on the AP equation sheet, but you must recognize which to use depending on where the axis is located.
+  </p>
+
+  <h4><strong>Example Problem</strong></h4>
+  <p>
+    A 0.5 kg solid disc with radius 0.2 m is acted on by a net torque of 0.1 N·m. What is its angular acceleration?
+  </p>
+  <p>
+    Step 1: Use moment of inertia of solid disc: \( I = \frac{1}{2}MR^2 = \frac{1}{2}(0.5)(0.2)^2 = 0.01 \, \text{kg·m}^2 \)<br>
+    Step 2: Apply \( \tau = I\alpha \): \( 0.1 = 0.01 \alpha \Rightarrow \alpha = 10 \, \text{rad/s}^2 \)<br>
+    The angular acceleration is \( 10 \, \text{rad/s}^2 \).
+  </p>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Connecting Linear and Rotational Motion</strong></h3>
+  <p>
+    Linear and rotational motion are deeply connected, and many equations from linear kinematics have rotational counterparts. 
+    When an object rotates around an axis, every point on the object also undergoes linear motion along a circular path. 
+    These connections allow us to translate between linear and angular variables, which is crucial in AP Physics 1 when solving rolling motion problems or analyzing rotating systems.
+  </p>
+
+  <h4><strong>Key Relationships</strong></h4>
+  <ul class="bullet-list">
+    <li>\( v = r\omega \) — The linear speed of a point at a distance \(r\) from the axis is proportional to angular velocity \( \omega \). Outer points on a wheel move faster than inner points.</li>
+    <li>\( a = r\alpha \) — The linear acceleration of a point at radius \(r\) is linked to angular acceleration \( \alpha \). This ensures that changes in rotational speed affect the linear speed of all points.</li>
+    <li>Arc length: \( s = r\theta \) — Linear displacement along the edge of a circle relates directly to angular displacement \( \theta \).</li>
+    <li>These relationships are valid only when \( \theta \) is measured in radians. Using degrees will give incorrect results because radians are defined directly from arc length.</li>
+    <li>This connection allows us to analyze problems where objects both rotate and translate, such as a rolling ball or a yo-yo unwinding.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Rotational Inertia</strong></h3>
+  <p>
+    <strong>Rotational inertia</strong>, another name for moment of inertia, describes how resistant an object is to changes in its rotational motion. 
+    Just as heavier objects resist changes in linear motion, objects with larger rotational inertia resist changes in angular motion. 
+    The distribution of mass is equally important: mass located farther from the axis increases rotational inertia dramatically.
+  </p>
+
+  <h4><strong>Key Points</strong></h4>
+  <ul class="bullet-list">
+    <li>The formula for discrete point masses is:
+      \[
+      I = \sum m_i r_i^2
+      \]
+      showing that distance from the axis is squared, making far-away mass much more impactful.</li>
+    <li>For continuous bodies, formulas are derived through integration, but the AP exam provides the most common ones for rods, disks, hoops, and spheres.</li>
+    <li>Objects with the same mass and radius can have very different rotational inertias. A hoop is harder to spin than a solid disk because more of its mass is located farther from the axis.</li>
+    <li>Rotational inertia is axis-dependent: rotating a rod about its end requires more torque than about its center, even though mass and length are unchanged.</li>
+    <li>Because torque equals \( I\alpha \), reducing rotational inertia increases angular acceleration. This principle explains why figure skaters spin faster when pulling their arms in.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+    <h3><strong>Newton’s First Law in Rotational Form</strong></h3>
+  <p>
+    Newton’s First Law applies to rotational motion as well: 
+    An object will continue rotating at a constant angular velocity (or remain at rest) unless acted upon by a net external torque. 
+    This law emphasizes inertia in rotational systems — objects resist changes in rotational motion just as they resist changes in linear motion.
+  </p>
+
+  <h4><strong>Applications</strong></h4>
+  <ul class="bullet-list">
+    <li>If the net torque on an object is zero, the object will not angularly accelerate. It may remain at rest or continue rotating steadily, similar to how an object moves at constant velocity in linear motion without a net force.</li>
+    <li>For example, a spinning top on a frictionless surface would spin indefinitely without slowing down, because no net torque acts on it.</li>
+    <li>In reality, friction and air resistance act as external torques, gradually slowing down rotating objects. These forces break the condition of zero net torque.</li>
+    <li>Newton’s First Law in rotational form highlights the importance of analyzing external torques. If no torque acts, angular momentum remains constant (a principle expanded in the conservation of angular momentum).</li>
+    <li>This law sets the foundation for equilibrium analysis: to keep a system stable, the net torque must equal zero, preventing angular acceleration.</li>
+  </ul>
+</div>
+
+
+<div class='note-section'>
+    <h3><strong>Rolling Motion Without Slipping</strong></h3>
+  <p>
+    <strong>Rolling motion without slipping</strong> occurs when a circular object, like a wheel or ball, rolls along a surface such that its point of contact is instantaneously at rest relative to the surface. 
+    This means there is no sliding or skidding. Rolling combines both translational and rotational motion, and friction plays a critical role in preventing slipping.
+  </p>
+
+  <h4><strong>Condition for Rolling Without Slipping</strong></h4>
+  <p>
+    The key condition is:
+    \[
+    v = r\omega
+    \]
+    where \( v \) is the linear velocity of the object’s center of mass, \( r \) is the radius, and \( \omega \) is the angular velocity.
+  </p>
+  
+  <ul class="bullet-list">
+    <li>When rolling without slipping, every point on the rim of the wheel traces a cycloidal path. The bottommost point has zero velocity relative to the ground at any instant, while the topmost point moves twice as fast as the center of mass.</li>
+    
+    <li>Static friction (not kinetic) is responsible for rolling without slipping. It prevents the object from sliding, but it does not do work if there is no slipping. This is why rolling motion can occur without continual energy loss to friction.</li>
+    
+    <li>The condition \( v = r\omega \) ensures that the rotational and translational motions are linked. If this condition fails, the object either slips forward (if \( v > r\omega \)) or skids backward (if \( v < r\omega \)).</li>
+    
+    <li>Acceleration also follows a similar relation:
+      \[
+      a = r\alpha
+      \]
+      where \( a \) is linear acceleration and \( \alpha \) is angular acceleration.</li>
+    
+    <li>In AP Physics, rolling motion often appears in problems with ramps, spheres, and cylinders. Moment of inertia is crucial here, since it affects how energy splits between rotational and translational forms.</li>
+  </ul>
+
+  <h4><strong>Energy in Rolling Motion</strong></h4>
+  <p>
+    The total kinetic energy of a rolling object is the sum of translational and rotational kinetic energy:
+    \[
+    KE_{total} = \tfrac{1}{2}mv^2 + \tfrac{1}{2}I\omega^2
+    \]
+    Using the rolling condition, both terms can be expressed in terms of either \(v\) or \(\omega\).
+  </p>
+
+  <h4><strong>Example</strong></h4>
+  <p>
+    A solid sphere (mass 2.0 kg, radius 0.10 m) rolls without slipping at 3.0 m/s. Find its total kinetic energy.
+  </p>
+  <p>
+      <strong>Step 1:</strong> Find moment of inertia for a solid sphere: \( I = \tfrac{2}{5}MR^2 = \tfrac{2}{5}(2.0)(0.10^2) = 0.008 \, \text{kg·m}^2 \).<br>
+      <strong>Step 2:</strong> Use rolling condition to find \(\omega\): \( \omega = v/r = 3.0 / 0.10 = 30 \, \text{rad/s} \).<br>
+      <strong>Step 3:</strong> Compute energy:  
+    \( KE = \tfrac{1}{2}(2.0)(3.0^2) + \tfrac{1}{2}(0.008)(30^2) = 9 + 3.6 = 12.6 \, J \).<br>
+    Total kinetic energy = 12.6 J.
+  </p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Multi-Step Challenge Problems for Unit 5: Torque & Rotational Dynamics</strong></h3>
+
+  <h4><strong>Problem 1: Torque and Angular Acceleration</strong></h4>
+  <p>
+    A uniform solid disk of mass 5.0 kg and radius 0.20 m is free to rotate about its central axis. 
+    A 10 N force is applied tangentially at its rim. Find: (a) the torque on the disk, 
+    (b) its angular acceleration, and (c) the angular speed after 4.0 s, assuming it starts from rest.
+  </p>
+  <p><strong>Solution:</strong></p>
+  <p>
+      <strong>Step 1:</strong> Torque: \( \tau = rF = 0.20 \times 10 = 2.0 \, \text{N·m} \).<br>
+      <strong>Step 2:</strong> Moment of inertia of solid disk: \( I = \tfrac{1}{2}MR^2 = 0.5(5.0)(0.20^2) = 0.10 \, \text{kg·m}^2 \).<br>
+      <strong>Step 3:</strong> Angular acceleration: \( \alpha = \tau/I = 2.0 / 0.10 = 20 \, \text{rad/s}^2 \).<br>
+      <strong>Step 4:</strong> Angular speed: \( \omega = \omega_0 + \alpha t = 0 + (20)(4.0) = 80 \, \text{rad/s} \).
+  </p>
+  <p><strong>Answer:</strong> (a) 2.0 N·m, (b) 20 rad/s², (c) 80 rad/s.</p>
+
+  <h4><strong>Problem 2: Rotational Equilibrium Beam</strong></h4>
+  <p>
+    A uniform 4.0 m long beam of mass 30 kg is supported at its left end. 
+    A 600 N student stands 3.0 m from the pivot. Find the upward force the pivot exerts to keep the beam in equilibrium.
+  </p>
+  <p><strong>Solution:</strong></p>
+  <p>
+      <strong>Step 1:</strong> Choose pivot at left end. The beam’s weight acts at its center (2.0 m).<br>
+     Beam weight: \( W_b = mg = 30(9.8) = 294 \, N \).<br>
+      <strong>Step 2:</strong> Calculate torques.<br>
+    Torque from beam: \( \tau_b = 294(2.0) = 588 \, N·m \).<br>
+  Torque from student: \( \tau_s = 600(3.0) = 1800 \, N·m \).<br>
+      <strong>Step 3: Total downward force:</strong> \( F_{down} = 294 + 600 = 894 \, N \).<br>
+    Since no vertical acceleration, upward pivot force = 894 N.<br>
+      <strong>Step 4:</strong> Net torque check → pivot provides equal upward torque balancing student + beam torque.
+  </p>
+  <p><strong>Answer:</strong> Pivot exerts an upward force of 894 N.</p>
+
+  <h4><strong>Problem 3: Rolling Motion Without Slipping</strong></h4>
+  <p>
+    A solid sphere of mass 2.0 kg and radius 0.10 m starts from rest and rolls without slipping down a 2.0 m high incline. 
+    Find: (a) the linear speed at the bottom, and (b) the angular speed at the bottom.
+  </p>
+  <p><strong>Solution:</strong></p>
+  <p>
+      <strong>Step 1:</strong> Use energy conservation: \( mgh = \tfrac{1}{2}mv^2 + \tfrac{1}{2}I\omega^2 \).<br>
+      <strong>Step 2:</strong> Moment of inertia of solid sphere: \( I = \tfrac{2}{5}MR^2 \). Rolling condition: \( v = r\omega \).<br>
+      <strong>Step 3:</strong> Substituting: \( mgh = \tfrac{1}{2}mv^2 + \tfrac{1}{2}(\tfrac{2}{5}MR^2)(v^2/R^2) \).<br>
+      <strong>Simplify:</strong> \( mgh = \tfrac{1}{2}mv^2 + \tfrac{1}{5}mv^2 = \tfrac{7}{10}mv^2 \).<br>
+      <strong>Step 4:</strong> Solve: \( v = \sqrt{\tfrac{10gh}{7}} = \sqrt{\tfrac{10(9.8)(2.0)}{7}} \approx 5.29 \, m/s \).<br>
+      <strong>Step 5:</strong> Angular speed: \( \omega = v/r = 5.29 / 0.10 = 52.9 \, rad/s \).
+  </p>
+  <p><strong>Answer:</strong> (a) 5.29 m/s, (b) 52.9 rad/s.</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Common Misconceptions in Unit 5: Torque & Rotational Dynamics</strong></h3>
+
+  <h4><strong>Torque</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Misconception:</strong> Torque only depends on the size of the force.<br>
+        <strong>Correction:</strong> Torque also depends on the perpendicular distance from the axis. A small force applied far from the pivot can produce more torque than a large force applied close to it.</li>
+    
+    <li><strong>Misconception:</strong> Torque and energy are the same because they both use N·m units.<br>
+        <strong>Correction:</strong> Torque is a vector causing rotation, while energy is a scalar quantity. Though units look the same, they represent different physical concepts.</li>
+  </ul>
+
+  <h4><strong>Rotational Inertia</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Misconception:</strong> Moment of inertia depends only on mass.<br>
+        <strong>Correction:</strong> It depends on both mass and its distribution. Mass farther from the axis contributes much more strongly due to the \( r^2 \) factor.</li>
+    
+    <li><strong>Misconception:</strong> Two objects with the same mass and radius always have the same moment of inertia.<br>
+        <strong>Correction:</strong> A hoop and a disk with identical mass and radius have different \(I\) values, because their mass is distributed differently.</li>
+  </ul>
+
+  <h4><strong>Rolling Motion</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Misconception:</strong> Rolling motion always requires kinetic friction doing work.<br>
+        <strong>Correction:</strong> In rolling without slipping, static friction prevents sliding but does no work. Energy remains mechanical (translational + rotational kinetic energy).</li>
+    
+    <li><strong>Misconception:</strong> The bottom point of a rolling wheel is moving.<br>
+        <strong>Correction:</strong> Relative to the ground, the bottom point is momentarily at rest when rolling without slipping.</li>
+  </ul>
+
+  <h4><strong>Newton’s First Law (Rotational)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Misconception:</strong> A rotating object must always have a net torque acting on it.<br>
+        <strong>Correction:</strong> If net torque is zero, an object can rotate indefinitely at constant angular velocity. A torque is only required to change rotational speed, not to maintain it.</li>
+  </ul>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

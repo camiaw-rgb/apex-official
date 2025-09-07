@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Microeconomics | Free Study Materials</title>
+  <link rel="stylesheet" href="historycoursepage.css" />
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="dashboard">
+    
+    <!-- Sidebar -->
+   <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Microeconomics</h2>
+        <p>6 Units</p>
+      </div>
+      <ul class="unit-list">
+        <li class="active"><a href="apmicrounit1les.html">Unit 1: Basic Economic Concepts</a></li>
+        <li><a href="apmicrounit2les.html">Unit 2: Supply and Demand</a></li>
+        <li><a href="apmicrounit3les.html">Unit 3: Production, Costm and the Perfect Competition Model</a></li>
+        <li><a href="apmicrounit4les.html">Unit 4: Imperfect Competition</a></li>
+          <li><a href="apmicrounit5les.html">Unit 5: Factor Markets</a></li>   
+          <li><a href="apmicrounit6les.html">Unit 6: Market Failure and the Role of Government</a></li> 
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Unit 1 -->
+      <section class="unit-card active">
+        <div class="unit-header">
+          <h3><a href="unit1.html">Unit 1: Basic Economic Concepts</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+              <li>Scarcity</li>
+              <li>Resource allocation and economic systems</li>
+              <li>The Production Possibilities Curve</li>
+              <li>Comparative advantage and gains from trade</li>
+              <li>Cost-benefit analysis</li>
+              <li>Marginal analysis and consumer choice</li>
+          </ul>
+          <a href="unit1.html" class="start-btn">Get started</a>
+        </div>
+      </section>
+
+      <!-- Unit 2 -->
+      <section class="unit-card">
+        <div class="unit-header">
+          <h3><a href="unit2.html">Unit 2: Supply and Demand</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+              <li>Demand</li>
+              <li>Supply</li>
+              <li>Elasticity</li>
+              <li>Market equilibrium, disequilibrium, and changes in equilibrium</li>
+              <li>The effects of government intervention in markets</li>
+              <li>International trade and public policy</li>
+          </ul>
+             <a href="unit2.html" class="start-btn">Get started</a>
+        </div>
+      </section>
+
+      <!-- Unit 3 -->
+      <section class="unit-card">
+        <div class="unit-header">
+          <h3><a href="unit3.html">Unit 3: Production, Cost, and the Perfect Competition Model</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+              <li>The production function</li>
+              <li>Short- and long-run production costs</li>
+              <li>Types of profit</li>
+              <li>Profit maximization</li>
+              <li>Perfect competition</li>
+          </ul>
+             <a href="unit3.html" class="start-btn">Get started</a>
+        </div>
+        </section>
+          
+          
+        <!-- Unit 4 -->
+      <section class="unit-card">
+        <div class="unit-header">
+          <h3><a href="unit4.html">Unit 4: Imperfect Competition</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+              <li>Monopoly</li>
+              <li>Price discrimination</li>
+              <li>Monopolistic competition</li>
+              <li>Oligopoly and game theory</li>
+          </ul>
+             <a href="" class="start-btn">Get started</a>
+        </div>
+      </section>
+        
+        <!-- Unit 5 -->
+      <section class="unit-card">
+        <div class="unit-header">
+          <h3><a href="unit5.html">Unit 5: Factor Markets</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+              <li>Introduction to factor markets</li>
+              <li>Changes in factor demand and factor supply</li>
+              <li>Profit-maximizing behavior in perfectly competitive factor markets</li>
+              <li>Monopsonistic markets</li>
+          </ul>
+             <a href="unit5.html" class="start-btn">Get started</a>
+        </div>
+      </section>
+
+      <!-- Unit 6 -->
+      <section class="unit-card">
+        <div class="unit-header">
+          <h3><a href="unit6.html">Unit 6: Market failure and the Role of Government</a></h3>
+        </div>
+        <div class="unit-topics">
+          <ul>
+              <li>Socially efficient and inefficient market outcomes</li>
+              <li>Externalities</li>
+              <li>Public and private goods</li>
+              <li>The effects of government intervention in different market structures</li>
+              <li>Income and wealth inequality</li>
+          </ul>
+             <a href="unit6.html" class="start-btn">Get started</a>
+        </div>
+      </section>
+        
+    
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

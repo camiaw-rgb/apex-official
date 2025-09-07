@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+     <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+      <a href="apstatsunit2les.html" class="unit-link">Unit 2: Exploring Two-Variable Data</a>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+   <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+      <div class="unit-list">
+          <div class="unit-static">
+        <h3>Unit 6: Inference for Categorical Data: Proportions</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit6les.html">Lesson</a>
+              <a href="apstatsunit6.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+        <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+
+<!-- Unit 5: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 6: Inference for Categorical Data: Proportions</h1>
+<p>This unit focuses on using sample data to draw conclusions about population proportions through confidence intervals and significance tests. You'll learn how to interpret and justify results using statistical reasoning and probability.</p>
+
+<div class="note-section">
+  <h3><strong>Constructing and Interpreting a Confidence Interval for a Population Proportion</strong></h3>
+  <p>A confidence interval estimates the true population proportion \( p \) using sample data.</p>
+ 
+    <p><strong>Conditions:</strong><br><strong>Random:</strong> Data must come from a random sample or randomized experiment.<br>
+        <strong>10% Condition:</strong> The sample size should be less than 10% of the population: \( n \leq 0.10N \).<br>
+        <strong>Large Counts:</strong> Both \( np \geq 10 \) and \( n(1 - p) \geq 10 \) must be true.</p>
+   
+   <p> <strong>Formula:</strong> The confidence interval is given by:
+      \[
+      \hat{p} \pm z^* \sqrt{ \frac{\hat{p}(1 - \hat{p})}{n} }
+      \]
+      where \( \hat{p} \) is the sample proportion, \( z^* \) is the critical value based on the confidence level, and \( n \) is the sample size.
+   </p>
+   <p><strong>Interpretation:</strong> "We are C% confident that the true population proportion lies between [lower bound] and [upper bound]."</p>
+
+  <p><strong>Tip:</strong> Use the <code>1-PropZInt</code> function on your calculator (TI-84).</p>
+</div>
+
+  <strong>Example</strong>:
+        <p>Survey: 128 of 200 students like Statistics → \(p̂ = 0.64\), \(n = 200\), for 95% CI, \(z^*=1.96\).<br>
+        SE = \(\sqrt{0.64(0.36)/200} ≈ 0.034\).<br>
+            CI = \(0.64 ± 1.96·0.034 = (0.574, 0.706)\).<br></p>
+        <p>Interpretation: “We are 95% confident that between 57.4% and 70.6% of students like Stats.”</p>
+     
+
+
+<div class="note-section">
+  <h3><strong>Setting Up and Carrying Out a Test for a Population Proportion</strong></h3>
+  <p>Significance tests assess whether sample results provide convincing evidence against a claim about a population proportion.</p>
+    <p><strong>Step 1: Hypotheses</strong><br>
+        Null Hypothesis: \( H_0: p = p_0 \)<br>
+        Alternative Hypothesis: \( H_a: p &lt; p_0 \), \( p &gt; p_0 \), or \( p \ne p_0 \)<br>
+   <strong>Step 2: Conditions</strong> (same as confidence intervals)<br>
+ <strong>Step 3: Test Statistic</strong>
+      \[
+      z = \frac{ \hat{p} - p_0 }{ \sqrt{ \frac{p_0(1 - p_0)}{n} } }
+      \]
+    <br>
+    <strong>Step 4: P-value</strong> (use normal distribution to find area under curve)<br>
+        <strong>Step 5: Conclusion</strong> (Compare p-value to \( \alpha \))<br></p>
+
+  <p><strong>Tip:</strong> Use the <code>1-PropZTest</code> function on your calculator.</p>
+</div>
+
+<div class="note-section">
+  <h3><strong>Interpreting a P-value and Justifying a Claim</strong></h3>
+
+    <p><strong>P-value:</strong> The probability, assuming \( H_0 \) is true, that the sample results are as extreme or more extreme than what was observed.<br>
+   <strong>Low p-value (≤ α):</strong> Reject \( H_0 \). There is convincing evidence for \( H_a \).<br>
+<strong>High p-value (&gt; α):</strong> Fail to reject \( H_0 \). There is not convincing evidence for \( H_a \).<br>
+<strong>Justification:</strong> Link your conclusion to context and whether evidence supports or does not support the claim.<br>
+    </p>
+  <p><strong>Example:</strong> If p-value = 0.03 and α = 0.05, conclude "Since 0.03 &lt; 0.05, we reject the null hypothesis. There is convincing evidence that..."</p>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Hypothesis Test for a Single Proportion</strong></h3>
+    <p><strong>State Hypotheses</strong>:
+      <br>
+        \(H_0: p = p_0\)<br>
+        \(H_a: p <, \ne, \text{or } > p_0\)<br></p>
+      
+    <strong>Conditions</strong>: random, independent, and \(np_0\ge10\), \(n(1-p_0)\ge10\)<br>
+   <strong>Test Statistic</strong>:
+      <p>\[
+      z = \frac{p̂ - p_0}{\sqrt{\frac{p_0(1 - p_0)}{n}}}
+      \]</p>
+    
+    <strong>p‑value</strong>: Use normal table — area beyond |z| (two‑sided) or tail in direction of \(H_a\).<br>
+    <strong>Decision</strong>: If p‑value ≤ α, reject \(H_0\); else fail to reject.<br>
+    <strong>Conclusion</strong>: Contextualize in terms of original claim.<br>
+    <p><strong>Example</strong>:<br>
+        Claim: 60% of students like Stats → \(H_0: p=0.60\); Sample: 128/200 → \(p̂=0.64\).<br>
+      Check: \(n p_0 = 200·0.60 = 120\ge10\); OK.<br>
+    SE = \(\sqrt{0.60·0.40/200} ≈ 0.0346\).<br>
+    z = \((0.64−0.60)/0.0346 ≈ 1.16\).<br>
+normalcdf(-1.16,1.16,0,1)= 0.751786<br>
+1-0.751786<br>
+     Two‑tailed p ≈ 0.248 → fail to reject at α=0.05; insufficient evidence that proportion ≠ 0.60.</p>
+    
+</div>
+
+<div class="note-section">
+  <h3><strong>Type I and Type II Errors</strong></h3>
+    <p><strong>Type I Error:</strong> Rejecting \( H_0 \) when it's actually true.<br>
+    <strong>Type II Error:</strong> Failing to reject \( H_0 \) when it's actually false.<br>
+    <strong>α (significance level):</strong> Probability of making a Type I error.<br>
+   <strong>Power of a test:</strong> The probability of correctly rejecting \( H_0 \) (1 - probability of Type II error).</p>
+ 
+  <p><strong>Tip:</strong> Think of courtroom analogy — Type I is convicting an innocent person, Type II is letting a guilty person go free.</p>
+</div>
+
+<div class="note-section">
+  <h3><strong>Inference for the Difference of Two Proportions</strong></h3>
+  <p>This is used to compare two population proportions \( p_1 \) and \( p_2 \) using samples.</p>
+    <p><strong>Conditions:</strong><br>
+        Both samples must be random and independent.<br>
+        10% condition for both samples.<br>
+        Large counts: \( n_1\hat{p}_1, n_1(1 - \hat{p}_1), n_2\hat{p}_2, n_2(1 - \hat{p}_2) \geq 10 \)</p>
+     
+    <strong>Confidence Interval:</strong>
+      \[
+      (\hat{p}_1 - \hat{p}_2) \pm z^* \sqrt{ \frac{ \hat{p}_1(1 - \hat{p}_1) }{ n_1 } + \frac{ \hat{p}_2(1 - \hat{p}_2) }{ n_2 } }
+      \]
+    
+    <strong>Significance Test (pooled):</strong>
+      
+        <p>Pooled proportion:
+        \[
+        \hat{p}_{\text{pooled}} = \frac{ x_1 + x_2 }{ n_1 + n_2 }
+        \]
+        </p>
+        <p>Test statistic:
+        \[
+        z = \frac{ (\hat{p}_1 - \hat{p}_2) }{ \sqrt{ \hat{p}_{\text{pooled}} (1 - \hat{p}_{\text{pooled}}) \left( \frac{1}{n_1} + \frac{1}{n_2} \right) } }
+        \]
+        </p>
+      
+    </li>
+  </ul>
+  <p><strong>Calculator Tip:</strong> Use <code>2-PropZInt</code> for confidence intervals and <code>2-PropZTest</code> for significance tests.</p>
+</div>
+
+   <strong>Example</strong>:
+        <p>Sample 1: 60/150 report success → \(p̂_1 = 0.40\); Sample 2: 80/200 → \(p̂_2 = 0.40\).<br>
+        Pooled: \((60+80)/(150+200) = 140/350 = 0.40\).<br>
+        SE = \(\sqrt{0.40·0.60(1/150 + 1/200)} ≈ 0.049\).<br>
+            z = \((0.40 - 0.40)/0.049 = 0\). p‑value = 1. Fail to reject → There isn't sufficient evidence to prove success.<br></p>
+      
+
+<div class='note-section'>
+  <h3>Summary Table</h3>
+  <table style="border-collapse: collapse;" cellpadding="8">
+    <thead>
+      <tr>
+        <th style="border: 1px solid black; padding: 8px;">Topic</th>
+        <th style="border: 1px solid black;">Calculator Function</th>
+        <th style="border: 1px solid black;">Key Formula</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid black; padding: 8px;">1-Proportion Confidence Interval</td>
+        <td style="border: 1px solid black; padding: 8px;"><code>1-PropZInt</code></td>
+        <td style="border: 1px solid black; padding: 8px;">
+          \( \hat{p} \pm z^* \sqrt{ \frac{ \hat{p}(1 - \hat{p}) }{ n } } \)
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black; padding: 8px;">1-Proportion z-Test</td>
+        <td style="border: 1px solid black; padding: 8px;"><code>1-PropZTest</code></td>
+        <td style="border: 1px solid black; padding: 8px;">
+          \( z = \frac{ \hat{p} - p_0 }{ \sqrt{ \frac{p_0(1 - p_0)}{n} } } \)
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black; padding: 8px;">2-Proportion Confidence Interval</td>
+        <td style="border: 1px solid black; padding: 8px;"><code>2-PropZInt</code></td>
+        <td style="border: 1px solid black; padding: 8px;">
+          \( (\hat{p}_1 - \hat{p}_2) \pm z^* \sqrt{ \frac{ \hat{p}_1(1 - \hat{p}_1) }{ n_1 } + \frac{ \hat{p}_2(1 - \hat{p}_2) }{ n_2 } } \)
+        </td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid black;">2-Proportion z-Test</td>
+        <td style="border: 1px solid black;"><code>2-PropZTest</code></td>
+        <td style="border: 1px solid black;">
+          \( z = \frac{ (\hat{p}_1 - \hat{p}_2) }{ \sqrt{ \hat{p}_{\text{pooled}} (1 - \hat{p}_{\text{pooled}}) \left( \frac{1}{n_1} + \frac{1}{n_2} \right) } } \)
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<div class='note-section'>
+  <h3><strong>Tips & Common Mistakes</strong></h3>
+    <p>-Always check conditions before computing unless the question states "All conditions have been met"<br>
+   -Use pooled vs. unpooled SE correctly for tests vs. CIs.<br>
+-Confidence level \(C\) relates to \(z^*\). For example:<br>
+        90%: \(z^* = 1.645\)<br>
+        95%: \(z^* = 1.96\)<br>
+        99%: \(z^* = 2.575\)<br></p>
+      
+    <p>CI measures precision; hypothesis test assesses evidence against \(H_0\).<br>
+    Don’t confuse margin of error (\(z^*·SE\)) with \(SE\) itself.</p>
+
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

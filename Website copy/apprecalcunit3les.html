@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Precalculus Notes | Free Study Materials</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+      <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Precalculus</h2>
+        <p>3 Units</p>
+      </div>
+
+ <a href="aprecalcunit1les.html" class="unit-link">Unit 1: Polynomial and Rational Functions</a>
+<a href="apprecalcunit2les.html" class="unit-link">Unit 2: Exponential and Logarithmic Functions</a>
+     <div class="unit-list">
+  <div class="unit-static">
+        <h3>Unit 3: Trigonometric and Polar Functions</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apprecalcunit3les.html">Lesson</a>
+              <a href="apprecalcunit3.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+      </div>
+    </aside>
+
+    <!-- Notes Section -->
+
+<div class="quiz">
+<h1><strong>Unit 3: Trigonometric and Polar Functions</strong></h1>
+<p>Students will model and explain periodic phenomena using transformations of trigonometric functions.</p>
+
+<div class='note-section'>
+  <h3><strong>Right Triangle Trigonometry and Definitions of Sine, Cosine, and Tangent</strong></h3>
+
+  <h4><strong>Defining the Trigonometric Ratios</strong></h4>
+  <ul class="bullet-list">
+    <li>In a right triangle, the sine of an angle is the ratio of the length of the opposite side to the hypotenuse. The cosine of an angle is the ratio of the adjacent side to the hypotenuse, while the tangent is the ratio of the opposite side to the adjacent side. These definitions form the basis of trigonometry and allow us to relate angles to side lengths in geometric problems.</li>
+    <li>These ratios are consistent for a given angle regardless of the triangle’s size because all right triangles with the same acute angle are similar. This similarity ensures that the side ratios remain constant, which is why trigonometric ratios are so powerful for modeling and solving problems.</li>
+    <li>The abbreviations sin, cos, and tan are used for these ratios, and they are often introduced using the mnemonic SOH-CAH-TOA: Sine = Opposite/Hypotenuse, Cosine = Adjacent/Hypotenuse, Tangent = Opposite/Adjacent. Remembering this helps in quickly identifying the correct ratio for a given problem.</li>
+    <li>In addition to acute angles in right triangles, these ratios can be extended to any angle using the unit circle definition. This extension is crucial for understanding periodic behavior and solving more advanced trigonometric problems beyond geometry.</li>
+    <li>Real-world applications include measuring inaccessible heights or distances, navigation, and engineering designs, where trigonometric ratios provide a bridge between measurements and calculations.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>The Unit Circle and Radian Measure</strong></h3>
+
+  <h4><strong>Understanding Radians</strong></h4>
+  <ul class="bullet-list">
+    <li>Radians measure angles based on arc length rather than degrees, with one radian being the angle that subtends an arc equal in length to the circle’s radius. This natural measure directly relates angles to the distance traveled along a circle, which makes it especially useful in calculus and advanced math.</li>
+    <li>The circumference of a circle is \(2\pi r\), so a full rotation corresponds to \(2\pi\) radians. This means that \(180^\circ\) is equivalent to \(\pi\) radians, and conversion between degrees and radians uses the ratio \(\pi \text{ rad} = 180^\circ\).</li>
+    <li>Radians are dimensionless because they represent a ratio of two lengths (arc length divided by radius). This property allows radian measure to appear naturally in trigonometric function derivatives and integrals without extra conversion factors.</li>
+    <li>Using radians simplifies many formulas in physics, such as \(s = r\theta\) for arc length and \(A = \frac{1}{2} r^2 \theta\) for sector area, where \(\theta\) is in radians. This is why higher-level math and science courses almost always use radians instead of degrees.</li>
+    <li>In trigonometric graphs, radians make period and frequency calculations more straightforward. For example, the sine function has a period of \(2\pi\) radians, which connects directly to the unit circle definition.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Graphs of Sine, Cosine, and Tangent Functions</strong></h3>
+
+  <h4><strong>Basic Shape and Key Features</strong></h4>
+  <ul class="bullet-list">
+    <li>The sine function starts at zero, rises to a maximum of 1, drops to a minimum of -1, and returns to zero over a period of \(2\pi\) radians. The cosine function has the same shape but starts at a maximum value of 1 at \(x=0\). Both functions are smooth and continuous, modeling periodic motion in many real-world contexts.</li>
+    <li>The amplitude of sine and cosine functions is the maximum absolute value from the midline, and it determines the “height” of the wave. The period is the length of one full cycle, calculated as \(\frac{2\pi}{B}\) when the function is in the form \(y = A \sin(Bx)\) or \(y = A \cos(Bx)\).</li>
+    <li>The tangent function is periodic with period \(\pi\) radians and has vertical asymptotes where \(\cos(x) = 0\), such as at \(x = \frac{\pi}{2} + n\pi\). Its graph repeats up and down between asymptotes, making it useful for modeling ratios that can become unbounded.</li>
+    <li>Phase shifts move the graph left or right, while vertical shifts move it up or down. These transformations are essential for fitting sinusoidal models to data in science and engineering.</li>
+    <li>Recognizing symmetry is helpful: sine is an odd function (\(\sin(-x) = -\sin(x)\)), cosine is even (\(\cos(-x) = \cos(x)\)), and tangent is odd. These properties allow for quick graphing and simplification in problem solving.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Amplitude, Period, and Phase Shift of Trigonometric Functions</strong></h3>
+
+  <h4><strong>Understanding Transformations</strong></h4>
+  <ul class="bullet-list">
+    <li>The amplitude of a sinusoidal function, given by the absolute value of \(A\) in \(y = A \sin(Bx + C) + D\) or \(y = A \cos(Bx + C) + D\), measures how far the graph extends above and below its midline. A larger amplitude stretches the graph vertically, while a smaller amplitude compresses it, which is essential when fitting models to real-world data with larger or smaller fluctuations.</li>
+    <li>The period, determined by \(\frac{2\pi}{B}\) for sine and cosine, describes how long it takes for the function to complete one full cycle. Changing \(B\) compresses or stretches the graph horizontally, which changes the frequency — the number of cycles that occur within a fixed interval.</li>
+    <li>The phase shift, given by \(-\frac{C}{B}\), moves the graph left or right along the x-axis. This is especially important when modeling data that doesn’t start at a typical peak, trough, or midline crossing but is offset in time or space.</li>
+    <li>Vertical shifts, determined by \(D\), move the entire graph up or down without changing its shape. This allows sinusoidal functions to model oscillations around values other than zero, such as average temperatures or sea levels.</li>
+    <li>Understanding how \(A\), \(B\), \(C\), and \(D\) interact allows you to take a real-world periodic scenario and create an accurate mathematical model. This skill is vital in physics, engineering, and environmental science where accurate prediction depends on capturing the correct shape, scale, and timing of a cycle.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Modeling Data and Scenarios with Sinusoidal Functions</strong></h3>
+
+  <h4><strong>From Data to Equation</strong></h4>
+  <ul class="bullet-list">
+    <li>To model real-world periodic data, such as daylight hours or tidal heights, identify the amplitude, period, vertical shift, and phase shift from the given data points. Amplitude is found by halving the difference between the maximum and minimum values, while the vertical shift is the midpoint between them.</li>
+    <li>The period can be calculated by finding the time or distance between two consecutive peaks or troughs in the data. Once the period is known, \(B\) is computed using the formula \(B = \frac{2\pi}{\text{Period}}\), which controls the horizontal stretching or compression of the function.</li>
+    <li>The phase shift aligns the function with the starting point of the data. If the first maximum occurs at \(x = p\), for a cosine model, the phase shift is \(p\); for a sine model starting at the midline rising upward, adjust accordingly so that the function matches the initial data trend.</li>
+    <li>Choosing between sine and cosine often depends on the starting position of the cycle: cosine starts at a peak, sine starts at the midline moving upward. This flexibility allows you to choose the simplest form for your specific dataset.</li>
+    <li>Once the model is constructed, it can be used to make predictions, interpolate missing data points, and analyze long-term behavior. The ability to translate a set of measurements into a precise sinusoidal equation is a core AP Precalculus modeling skill.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Using Inverse Trigonometric Functions to Solve Trigonometric Equations</strong></h3>
+
+  <h4><strong>Solving for Angles</strong></h4>
+  <ul class="bullet-list">
+    <li>Inverse trigonometric functions, denoted \(\sin^{-1}(x)\), \(\cos^{-1}(x)\), and \(\tan^{-1}(x)\), return the angle whose trigonometric value is \(x\). They are essential for working backwards from a ratio to find the corresponding angle measure in both degrees and radians.</li>
+    <li>Since trigonometric functions are periodic, inverse trig functions are restricted to specific principal value ranges to make them one-to-one. For example, \(\sin^{-1}(x)\) returns values in \([-\frac{\pi}{2}, \frac{\pi}{2}]\) while \(\cos^{-1}(x)\) returns values in \([0, \pi]\).</li>
+    <li>When solving equations like \(\sin(\theta) = 0.5\), use the inverse function to find the principal solution (\(\theta = \frac{\pi}{6}\)), then add multiples of the period to find all solutions: \(\theta = \frac{\pi}{6} + 2n\pi\) and \(\theta = \pi - \frac{\pi}{6} + 2n\pi\) for integers \(n\).</li>
+    <li>For tangent equations, the general solution has the form \(\theta = \tan^{-1}(x) + n\pi\) because the tangent function repeats every \(\pi\) radians. Recognizing these periods is key to finding all solutions in a given interval.</li>
+    <li>Inverse trig functions are also used in applied contexts, such as finding angles of elevation or depression, determining bearings in navigation, or working with oscillations in physics when given displacement ratios and needing to find time or phase.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Law of Sines and Law of Cosines Applications</strong></h3>
+
+  <h4><strong>Applying the Laws in Real-World and Mathematical Contexts</strong></h4>
+  <ul class="bullet-list">
+    <li>The Law of Sines states \(\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}\) for any triangle, where \(a, b, c\) are sides opposite angles \(A, B, C\). This is particularly useful when solving non-right triangles in situations such as navigation, surveying, and physics applications involving forces at angles.</li>
+    <li>The Law of Cosines, \(c^2 = a^2 + b^2 - 2ab\cos C\), generalizes the Pythagorean theorem for any triangle, allowing you to find a missing side when two sides and the included angle are known, or to find an unknown angle when all three sides are given. It is critical when the Law of Sines cannot be applied directly, such as in SAS and SSS cases.</li>
+    <li>Both laws often require identifying whether the given information is SSA, ASA, AAS, SAS, or SSS, since this determines which law is applicable. The SSA case can lead to the ambiguous case in the Law of Sines, where zero, one, or two triangles may satisfy the conditions.</li>
+    <li>In applied contexts, these laws are frequently used to break down vector quantities into components or to determine distances and angles in engineering and architecture. Mastery of these formulas makes you versatile in handling problems where no right angles are present.</li>
+    <li>Connecting to earlier trigonometry topics, both laws are grounded in the definitions of sine and cosine on the unit circle, so understanding those foundations makes memorization unnecessary — you can derive them from geometry if needed.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Polar Coordinates and Graphing Polar Equations</strong></h3>
+
+  <h4><strong>Understanding the Polar System</strong></h4>
+  <ul class="bullet-list">
+    <li>In the polar coordinate system, each point is defined by a radius \(r\) and an angle \(\theta\), where \(r\) measures the distance from the origin (pole) and \(\theta\) measures the counterclockwise angle from the positive x-axis. This contrasts with Cartesian coordinates, which use horizontal and vertical distances.</li>
+    <li>Polar graphs often reveal symmetries not visible in Cartesian graphs, such as rose curves, cardioids, and limacons. Recognizing symmetry about the polar axis (\(\theta = 0\)), the line \(\theta = \frac{\pi}{2}\), or the pole can make graphing much faster and more accurate.</li>
+    <li>Equations like \(r = a\cos\theta\) or \(r = a\sin\theta\) produce simple curves such as circles, while more complex equations \(r = a \pm b\cos\theta\) can create limacons with or without inner loops. Understanding parameter roles allows quick predictions of graph shape.</li>
+    <li>Negative \(r\) values place points in the opposite direction from the terminal side of \(\theta\), which means each point in polar coordinates can have multiple representations, such as \((r, \theta)\) and \((-r, \theta + \pi)\).</li>
+    <li>Polar coordinates are especially useful in physics and engineering problems involving circular motion, waves, and fields because they naturally align with radial symmetries and simplify equations that would be cumbersome in Cartesian form.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Types of Polar Graphs and Rose Curves</strong></h3>
+
+  <h4><strong>Common Polar Graph Shapes</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Rose curves</strong> are given by equations of the form \(r = a\sin(n\theta)\) or \(r = a\cos(n\theta)\). If \(n\) is odd, the curve has \(n\) petals; if \(n\) is even, it has \(2n\) petals. The value of \(a\) controls the petal length, and the sine vs. cosine form determines orientation.</li>
+    <li><strong>Cardioids</strong> are heart-shaped curves given by \(r = a \pm a\cos\theta\) or \(r = a \pm a\sin\theta\). They occur in situations with equal contributions from two circular sources, such as signal strength patterns in antenna theory.</li>
+    <li><strong>Limacons</strong> have the form \(r = a \pm b\cos\theta\) or \(r = a \pm b\sin\theta\). When \(a &lt; b\), they form an inner loop; when \(a = b\), they form a cardioid; and when \(a &gt; b\), they bulge outward without looping.</li>
+    <li><strong>Circles</strong> in polar form are simple: \(r = a\cos\theta\) represents a circle centered on the x-axis, and \(r = a\sin\theta\) is centered on the y-axis. The value of \(a\) is the diameter, not the radius.</li>
+    <li><strong>Spirals</strong> such as the Archimedean spiral are given by \(r = a + b\theta\), where the radius increases (or decreases) steadily as \(\theta\) changes. These curves model growth patterns, radar sweeps, and certain physical motions.</li>
+  </ul>
+
+<div class='note-section'>
+  <h3><strong>How to Draw Cardioids, Limacons, and Spirals (Step-by-Step)</strong></h3>
+
+  <h4><strong>Cardioids: \(r = a \pm a\cos\theta\) or \(r = a \pm a\sin\theta\)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Identify parameters and orientation.</strong> In a cardioid, the coefficients match (\(a=a\)), which guarantees a single cusp and no inner loop. The “\(+\cos\theta\)” form places the cusp at \(\theta=\pi\) and the bulge to the right; “\(-\cos\theta\)” flips left, while “\(+\sin\theta\)” points the cusp at \(\theta=\frac{3\pi}{2}\) and “\(-\sin\theta\)” points it at \(\theta=\frac{\pi}{2}\). Knowing the orientation lets you predict where the cusp and maximum radius will appear before plotting.</li>
+    <li><strong>Find key radii quickly.</strong> Evaluate \(r\) at \(\theta=0,\ \frac{\pi}{2},\ \pi,\ \frac{3\pi}{2}\) to locate the extreme points and cusp. For \(r=a(1+\cos\theta)\), you get \(r_{\max}=2a\) at \(\theta=0\) and the cusp at \(r=0\) when \(\theta=\pi\). These checkpoints anchor the overall shape and ensure your sketch is properly scaled.</li>
+    <li><strong>Create a focused \(\theta\)-table.</strong> Use increments like \(0,\ \frac{\pi}{6},\ \frac{\pi}{3},\ \frac{\pi}{2},\ \dots,\ 2\pi\) to compute \(r\) values, emphasizing angles where \(\cos\theta\) or \(\sin\theta\) are special. Record sign changes in \(r\) and note that negative \(r\) flips the plotted point by \(\pi\) radians. Keeping a compact but informative table helps you draw a smooth, accurate curve.</li>
+    <li><strong>Leverage symmetry to reduce work.</strong> Cardioids are symmetric about the axis indicated by the trig function: \(\cos\)-forms are symmetric about the polar axis, \(\sin\)-forms about \(\theta=\frac{\pi}{2}\). Plot one symmetric half carefully, then reflect across the symmetry line to complete the curve. This halves the plotting and prevents cumulative arithmetic errors.</li>
+    <li><strong>Plot and connect smoothly, watching the cusp.</strong> Begin at the maximum radius, trace toward the cusp as \(\theta\) advances, and ensure the curve meets itself with a sharp point at \(r=0\). Do not overshoot the cusp; if your points suggest a gap or overlap, re-check the \(\theta\) where \(r=0\). A clean, single cusp is the defining visual of a cardioid.</li>
+  </ul>
+
+  <h4><strong>Limacons: \(r = a \pm b\cos\theta\) or \(r = a \pm b\sin\theta\)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Classify the shape using \(a\) and \(b\).</strong> If \(a=b\), you get a cardioid; if \(a>b\), you get a dimpled limacon without an inner loop; if \(a&lt;b\), you get a limacon with an inner loop. This single comparison dictates whether you must plot a loop near the pole. Always write the equation in the standard \(a\pm b(\text{trig})\) form to read parameters correctly.</li>
+    <li><strong>Map essential features before filling in.</strong> Compute where \(r=0\) by solving \(a\pm b\cos\theta=0\) (or with \(\sin\theta\)), which reveals cusp-like touches or loop crossings at the pole. Evaluate \(r\) at the four quadrantal angles to locate the farthest and nearest points relative to the axis of symmetry. These checks tell you where the outer bulge and any inner loop will sit.</li>
+    <li><strong>Build a denser \(\theta\)-table near the loop region.</strong> When \(a&lt;b\), choose more angles around solutions of \(r=0\) to resolve the inner loop accurately. Track the sign of \(r\) to know when points flip across the origin. Missing these details is the most common reason student sketches misplace the inner loop.</li>
+    <li><strong>Use symmetry to guide the sketch.</strong> As with cardioids, \(\cos\)-limacons are symmetric about the polar axis, and \(\sin\)-limacons about \(\theta=\frac{\pi}{2}\). Sketch one side carefully, then mirror it across the symmetry line to maintain proportion. This prevents asymmetrical bulges that can distort the shape.</li>
+    <li><strong>Draw in the correct order and check continuity.</strong> Start from a clear maximum radius and increase \(\theta\), tracing the outer dimple and any loop smoothly. If you see a jagged corner, you likely skipped an intermediate \(\theta\) where \(r\) changed quickly; add a few more plotted points there. A proper limacon flows continuously, even where it pinches near the pole.</li>
+  </ul>
+
+  <h4><strong>Spirals (e.g., Archimedean): \(r = a + b\theta\)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Understand the linear radius growth.</strong> In an Archimedean spiral, \(r\) increases (or decreases) linearly with \(\theta\), so each additional turn adds a constant spacing between arms. The sign of \(b\) controls whether the spiral moves outward (\(b&gt;0\)) or inward (\(b&lt;0\)) as \(\theta\) grows. This linearity makes prediction of arm spacing straightforward.</li>
+    <li><strong>Choose a practical \(\theta\)-range.</strong> Decide how many turns you need to display (e.g., \(0 \le \theta \le 4\pi\)) and compute \(r\) at regular increments such as every \(\frac{\pi}{6}\) or \(\frac{\pi}{4}\). Larger steps sketch the overall shape; smaller steps smooth the curve near the origin. Make sure to include \(\theta\) where \(r=0\) to mark the pole crossing if applicable.</li>
+    <li><strong>Plot points in order and maintain spacing.</strong> Begin at the smallest \(\theta\) and proceed monotonically, placing each point at distance \(r\) along angle \(\theta\). The near-constant gap between turns is a visual check that your increments are consistent with the linear rule. If gaps compress or expand erratically, refine the angle steps.</li>
+    <li><strong>Note behavior for negative \(r\) or negative \(\theta\).</strong> If \(a+b\theta\) becomes negative, flip the plotted point by \(\pi\) radians because negative radii reverse direction. For negative \(\theta\), the spiral traces the opposite sense of rotation, which is sometimes required to complete a symmetric picture. Keeping track of these sign conventions prevents a spiral that suddenly “jumps.”</li>
+    <li><strong>Annotate key features for accuracy.</strong> Mark where \(r=0\) and one or two radii peaks to show scale and growth rate. If comparing two spirals with different \(b\), label the arm spacing so viewers can see which spiral expands faster. These annotations are especially helpful on assessments where clarity counts.</li>
+  </ul>
+</div>
+
+
+
+  <h4><strong>Rose Curve Details</strong></h4>
+  <ul class="bullet-list">
+    <li>For \(r = a\cos(n\theta)\), the first petal lies along the polar axis (positive x-axis) if \(n\) is odd, and petals are evenly spaced around the circle. For \(r = a\sin(n\theta)\), the first petal is rotated by \(\frac{\pi}{2n}\) radians.</li>
+    <li>The petal count rule (odd \(n\) → \(n\) petals, even \(n\) → \(2n\) petals) is due to how sine and cosine repeat their values within \(0 \leq \theta &lt; 2\pi\), producing symmetry in the polar plot.</li>
+    <li>The amplitude \(a\) determines the length of each petal, so doubling \(a\) doubles the size without changing the number of petals. Scaling \(a\) is one of the simplest polar transformations.</li>
+    <li>Rose curves are often used in physics and engineering to model periodic patterns in radiation fields, light interference fringes, and cyclic motion where distance varies sinusoidally with angle.</li>
+    <li>Understanding rose curves builds intuition for more advanced polar graphing, since they combine concepts of sinusoidal variation, symmetry, and angular repetition in a single visual structure.</li>
+  </ul>
+
+  <h4><strong>How to Draw Rose Curves (Step-by-Step)</strong></h4>
+  <ul class="bullet-list">
+    <li><strong>Step 1:</strong> Identify the equation and determine \(a\) (petal length) and \(n\) (petal count). Apply the petal count rule: odd \(n\) → \(n\) petals, even \(n\) → \(2n\) petals.</li>
+    <li><strong>Step 2:</strong> Create a table of values for \(\theta\) from \(0\) to \(2\pi\) (or \(\pi\) if symmetry allows). Pick key angles where sine or cosine values are \(0, \pm 1, \pm \frac{\sqrt{2}}{2}\) for accuracy.</li>
+    <li><strong>Step 3:</strong> For each \(\theta\), compute \(r\) using the equation. Remember that negative \(r\) values mean the point is plotted in the opposite direction (add \(\pi\) to the angle).</li>
+    <li><strong>Step 4:</strong> Plot the points on polar graph paper, connecting them smoothly in the order of increasing \(\theta\). The petals will naturally form through symmetry.</li>
+    <li><strong>Step 5:</strong> Use symmetry shortcuts: for cosine curves, petals are symmetric about the polar axis; for sine curves, petals are symmetric about the vertical line \(\theta = \frac{\pi}{2}\). This reduces plotting time.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Converting Between Polar and Cartesian Coordinates</strong></h3>
+
+  <h4><strong>Formulas and Applications</strong></h4>
+  <ul class="bullet-list">
+    <li>To convert from polar to Cartesian coordinates, use \(x = r\cos\theta\) and \(y = r\sin\theta\). This translates the radial and angular description of a point into its horizontal and vertical components, which can then be used in standard algebraic equations.</li>
+    <li>To convert from Cartesian to polar coordinates, use \(r = \sqrt{x^2 + y^2}\) for the radius and \(\theta = \tan^{-1}\left(\frac{y}{x}\right)\) for the angle. Adjustments to \(\theta\) may be necessary depending on the quadrant of the point to ensure correct placement.</li>
+    <li>When converting entire equations, replace \(x\) and \(y\) with \(r\cos\theta\) and \(r\sin\theta\) respectively. For example, the Cartesian equation \(x^2 + y^2 = 9\) becomes \(r^2 = 9\) in polar form, representing a circle of radius 3 centered at the origin.</li>
+    <li>This conversion is essential for switching between different modeling approaches. Problems involving circular symmetry may be easier in polar form, while those requiring linear algebra or rectangular geometry may be more straightforward in Cartesian form.</li>
+    <li>Being fluent in both systems and knowing when to switch allows for more efficient problem solving in physics, navigation, and calculus, particularly when integrating over circular regions or describing spiral motions.</li>
+  </ul>
+    </div>
+
+<div class='note-section'>
+  <h3><strong>Relating Right Triangle Trigonometry to the Sine, Cosine, and Tangent Functions</strong></h3>
+
+  <h4><strong>Defining the Primary Trigonometric Ratios</strong></h4>
+  <ul class="bullet-list">
+    <li>The sine function for an acute angle in a right triangle is defined as the ratio of the length of the opposite side to the hypotenuse: \(\sin \theta = \frac{\text{opposite}}{\text{hypotenuse}}\). This ratio is constant for a given angle, regardless of the triangle’s size.</li>
+    <li>The cosine function is the ratio of the adjacent side to the hypotenuse: \(\cos \theta = \frac{\text{adjacent}}{\text{hypotenuse}}\). Cosine measures how much of the hypotenuse lies along the horizontal direction for that angle.</li>
+    <li>The tangent function is the ratio of the opposite side to the adjacent side: \(\tan \theta = \frac{\text{opposite}}{\text{adjacent}}\). It can also be expressed as \(\tan \theta = \frac{\sin \theta}{\cos \theta}\), linking it directly to the other two ratios.</li>
+    <li>These definitions are grounded in similarity of right triangles: any right triangles sharing the same acute angle will have proportional side lengths, so their ratios remain constant.</li>
+    <li>Understanding these definitions is essential before expanding trigonometric functions to non-acute angles, as these right-triangle ratios form the foundation for unit circle definitions.</li>
+  </ul>
+
+  <h4><strong>Connecting to the Unit Circle</strong></h4>
+  <ul class="bullet-list">
+    <li>In the unit circle, each point corresponds to \((\cos \theta, \sin \theta)\) where \(\theta\) is measured from the positive x-axis. This provides a way to define sine and cosine for all real angles, not just acute ones.</li>
+    <li>For angles beyond \(0^\circ\) to \(90^\circ\), signs of sine and cosine values depend on the quadrant. Tangent remains defined as \(\frac{\sin \theta}{\cos \theta}\) wherever \(\cos \theta \neq 0\).</li>
+    <li>This approach allows angles greater than \(90^\circ\) and negative angles to be interpreted consistently, expanding trigonometric functions beyond right triangles.</li>
+    <li>The unit circle connects trigonometry to circular motion, periodic behavior, and more advanced applications like polar coordinates and oscillatory models.</li>
+    <li>Recognizing the connection between right-triangle ratios and unit circle coordinates is key for transitioning into graphing trigonometric functions and solving equations.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Modeling Data and Scenarios with Sinusoidal Functions</strong></h3>
+
+  <h4><strong>Structure of a Sinusoidal Model</strong></h4>
+  <ul class="bullet-list">
+    <li>A general sinusoidal model can be written as \(y = A \sin(B(x - C)) + D\) or \(y = A \cos(B(x - C)) + D\). Each parameter controls a different aspect of the graph’s shape and position.</li>
+    <li>The amplitude \(A\) measures half the distance between the maximum and minimum values of the function. It represents the strength or intensity of the oscillation.</li>
+    <li>The period is given by \(P = \frac{2\pi}{B}\), controlling how quickly the wave repeats. A larger \(B\) means more cycles fit into the same horizontal distance.</li>
+    <li>The phase shift \(C\) moves the graph left or right, aligning the wave’s peaks or troughs with specific points in time or space for modeling purposes.</li>
+    <li>The vertical shift \(D\) moves the entire graph up or down, adjusting for scenarios where the oscillation is centered around a value other than zero.</li>
+  </ul>
+
+  <h4><strong>Real-World Applications</strong></h4>
+  <ul class="bullet-list">
+    <li>Sinusoidal functions are ideal for modeling periodic phenomena such as tides, sound waves, alternating current in electricity, and seasonal temperature changes.</li>
+    <li>When fitting a sinusoidal model to data, identifying amplitude, period, phase shift, and vertical shift from key points allows accurate prediction and analysis.</li>
+    <li>In physics, sinusoidal models describe harmonic motion, linking trigonometry to velocity, acceleration, and energy relationships.</li>
+    <li>In economics, sinusoidal patterns can model cyclical trends like business cycles or seasonal sales fluctuations.</li>
+    <li>Careful parameter adjustments make sinusoidal models versatile tools for a wide range of scenarios involving oscillation or rotation.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Using Inverse Trigonometric Functions to Solve Trigonometric Equations</strong></h3>
+
+  <h4><strong>Definition and Notation</strong></h4>
+  <ul class="bullet-list">
+    <li>Inverse trigonometric functions allow us to find angles given a trigonometric ratio. For example, \(\arcsin(x)\) returns the angle whose sine is \(x\) within the restricted range \([-\frac{\pi}{2}, \frac{\pi}{2}]\).</li>
+    <li>Similarly, \(\arccos(x)\) returns the angle whose cosine is \(x\) in the range \([0, \pi]\), and \(\arctan(x)\) returns the angle whose tangent is \(x\) in the range \((-\frac{\pi}{2}, \frac{\pi}{2})\).</li>
+    <li>These restricted ranges ensure that each inverse function is well-defined and passes the horizontal line test, making them true functions.</li>
+    <li>Inverse trig functions are especially useful in solving equations where the variable is inside a trig function, allowing us to isolate the angle.</li>
+    <li>It’s important to remember that inverse trig functions return the principal value; other solutions may be found by adding multiples of the period for that trig function.</li>
+  </ul>
+
+  <h4><strong>Solving Trigonometric Equations</strong></h4>
+  <ul class="bullet-list">
+    <li>To solve equations like \(\sin \theta = k\), first find the principal angle using \(\theta = \arcsin(k)\), then use symmetry and periodicity to find all possible solutions.</li>
+    <li>For cosine equations, \(\theta = \arccos(k)\) gives the first solution, and the second solution can be found as \(\theta = 2\pi - \arccos(k)\) (or using symmetry in degrees).</li>
+    <li>For tangent equations, solutions repeat every \(\pi\) radians, so after finding the principal angle with \(\arctan(k)\), add integer multiples of \(\pi\) to find others.</li>
+    <li>When solving in applied contexts, ensure solutions fall within the domain or time frame specified in the problem.</li>
+    <li>Graphing the trig function and the constant line \(y = k\) can visually confirm the number and location of solutions, reinforcing the analytical process.</li>
+  </ul>
+</div>
+<div class='note-section'>
+  <h3><strong>Graphing Functions Using Polar Coordinates</strong></h3>
+
+  <h4><strong>Understanding Polar Coordinates</strong></h4>
+  <ul class="bullet-list">
+    <li>In polar coordinates, each point is defined by a radius \( r \) and an angle \( \theta \), where \( r \) is the distance from the origin and \( \theta \) is measured counterclockwise from the positive x-axis. This system is ideal for representing curves with circular or spiral symmetry.</li>
+    <li>Unlike Cartesian coordinates, a single point can be represented by multiple pairs \((r, \theta)\), since adding \(2\pi\) to \( \theta \) or using a negative \( r \) value points to the same location.</li>
+    <li>To graph polar equations like \( r = f(\theta) \), plot points by choosing several \( \theta \) values, computing the corresponding \( r \) values, and marking the location in polar form.</li>
+    <li>Polar coordinate graphs often reveal symmetries: symmetry about the polar axis (x-axis), line \(\theta = \frac{\pi}{2}\) (y-axis), or the origin, which can reduce the amount of computation needed.</li>
+    <li>Many polar graphs (e.g., roses, limacons, cardioids, spirals) have unique features that become more apparent when graphed using small increments of \( \theta \) for smooth curves.</li>
+  </ul>
+
+  <h4><strong>Converting Between Polar and Cartesian</strong></h4>
+  <ul class="bullet-list">
+    <li>To convert from polar to Cartesian coordinates, use \(x = r \cos \theta\) and \(y = r \sin \theta\). This allows polar curves to be plotted on standard x-y graphs when necessary.</li>
+    <li>To convert from Cartesian to polar, use \(r = \sqrt{x^2 + y^2}\) and \(\theta = \arctan\left(\frac{y}{x}\right)\), being mindful of quadrant adjustments for \(\theta\).</li>
+    <li>Understanding conversions is essential for analyzing curves in both forms, especially in calculus when finding derivatives or areas.</li>
+    <li>Some problems may be easier to solve in one system than the other, so switching between forms is a valuable skill.</li>
+    <li>Recognizing patterns in polar form can save time in problem solving, particularly in identifying curve types and symmetries before graphing.</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Describing How Angles and Radii Change with Respect to Each Other in a Polar Graph</strong></h3>
+
+  <h4><strong>Relationship Between \( r \) and \( \theta \)</strong></h4>
+  <ul class="bullet-list">
+    <li>In a polar equation \( r = f(\theta) \), the radius changes as the angle changes, determining the curve’s shape. For example, in \( r = 2\cos\theta \), \( r \) is maximum at \(\theta = 0\) and zero at \(\theta = \frac{\pi}{2}\).</li>
+    <li>The rate of change of \( r \) with respect to \( \theta \) can indicate how quickly the graph spirals or expands. Large changes in \( r \) over small changes in \( \theta \) create sharp bends in the curve.</li>
+    <li>When \( r \) is negative, the point lies in the opposite direction of the angle \(\theta\), creating petals or loops in certain graphs like rose curves.</li>
+    <li>Graphs may pass through the pole (origin) when \( r = 0 \), which often occurs multiple times per cycle depending on the function’s symmetry.</li>
+    <li>Understanding how \( r \) changes as \( \theta \) changes helps identify key points such as maxima, minima, and intercepts, which are essential for accurate graph sketching.</li>
+  </ul>
+
+  <h4><strong>Applications and Interpretation</strong></h4>
+  <ul class="bullet-list">
+    <li>In physics, \( r \)-\(\theta\) relationships are used to describe orbits, radar sweeps, and rotating systems, making polar graph interpretation a real-world skill.</li>
+    <li>In navigation, polar coordinates describe bearings and distances, where changes in \( \theta \) represent turning and changes in \( r \) represent movement toward or away from a target.</li>
+    <li>In engineering, polar graphs model antenna radiation patterns, where peaks indicate directions of maximum signal strength.</li>
+    <li>Analyzing how \( r \) changes with \( \theta \) can reveal periodicity, symmetry, and looping behavior in complex curves, making prediction possible without plotting every point.</li>
+    <li>This understanding also supports calculus concepts like computing arc length or area in polar coordinates, which depend on the precise relationship between \( r \) and \( \theta \).</li>
+  </ul>
+</div>
+
+<div class='note-section'>
+  <h3><strong>Practice Problems</strong></h3>
+
+  <h4><strong>Problem 1: Modeling with Sinusoidal Functions</strong></h4>
+  <ul class="bullet-list">
+    <li>The height of a Ferris wheel seat above the ground can be modeled by \( h(t) = 30\sin\left(\frac{\pi}{15}t - \frac{\pi}{2}\right) + 35 \), where \(t\) is time in seconds. Determine the amplitude, period, phase shift, and vertical shift, and explain what each represents in the context of the Ferris wheel.</li>
+  </ul>
+  <p><strong>Solution:</strong>  
+  - Amplitude \(A = 30\): The seat moves 30 ft above and below its center height.  
+  - Period \(P = \frac{2\pi}{\pi/15} = 30\) seconds: The wheel completes one revolution every 30 seconds.  
+  - Phase shift \(= \frac{\pi/2}{\pi/15} = 7.5\) seconds: The motion is shifted right so that at \(t = 0\), the seat starts at its maximum height.  
+  - Vertical shift \(D = 35\): The center of the wheel is 35 ft above the ground.  
+  These parameters tell us the exact motion of the seat relative to time, allowing predictions of height at any moment.</p>
+
+  <h4><strong>Problem 2: Polar Graph Analysis</strong></h4>
+  <ul class="bullet-list">
+    <li>Graph \( r = 4\cos(2\theta) \). Identify the number of petals, petal length, and any symmetries.</li>
+  </ul>
+  <p><strong>Solution:</strong>  
+  - The form \( r = a\cos(n\theta) \) produces a rose curve.  
+  - Since \(n = 2\) is even, the graph has \(2n = 4\) petals.  
+  - Each petal has a maximum length of \( |a| = 4 \).  
+  - The graph is symmetric about the polar axis (x-axis) and the line \(\theta = \frac{\pi}{2}\).  
+  - By plotting values of \( \theta \) from \(0\) to \(\pi\), we can see all petals, as the pattern repeats every \(\pi\) radians.</p>
+</div>
+
+
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>

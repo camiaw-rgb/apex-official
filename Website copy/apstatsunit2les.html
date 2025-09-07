@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Statistics Notes | Free Study Materials</</title>
+  <link rel="stylesheet" href="lesson.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']]
+    }
+  };
+</script>
+<script async id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+
+ <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" class="logo"></a>
+            <div class="navlinks" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    </section>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+   <div class="pull-tab" onclick="toggleSidebar()">≡</div>
+
+    <aside class="sidebar" id="sidebar">
+ <button class="close-sidebar" onclick="toggleSidebar()">×</button>
+      <div class="sidebar-header">
+        <h2>AP Statistics</h2>
+        <p>9 Units</p>
+      </div>
+
+
+      <div class="unit-list">
+        <a href="apstatsunit1les.html" class="unit-link">Unit 1: Exploring One-Variable Data</a>
+          <div class="unit-static">
+        <h3>Unit 2: Exploring Two-Variable Data</h3>
+        <div class="lesson-list">
+          <div class="lesson-dropdown">
+            <button class="lesson-btn active-dropdown">Start ▾</button>
+            <div class="subtopic-list">
+              <a href="apstatsunit2les.html">Lesson</a>
+              <a href="apstatsunit2.html">Practice</a>
+            </div>
+          </div>   
+        </div>
+      </div>
+        <a href="apstatsunit3les.html" class="unit-link">Unit 3: Collecting Data</a>
+        <a href="apstatsunit4les.html" class="unit-link">Unit 4: Probability, Random Variables, and Probability Distributions</a>
+        <a href="apstatsunit5les.html" class="unit-link">Unit 5: Sampling Distributions</a>
+        <a href="apstatsunit6les.html" class="unit-link">Unit 6: Inference for Categorical Data: Proportions</a>
+        <a href="apstatsunit7les.html" class="unit-link">Unit 7: Inference for Quantitative Data: Means</a>
+        <a href="apstatsunit8les.html" class="unit-link">Unit 8: Inference for Categorical Data: Chi-Square</a>
+        <a href="apstatsunit9les.html" class="unit-link">Unit 9: Inference for Quantitative Data: Slopes</a>
+      </div>
+    </aside>
+
+
+<!-- Unit 2: Exploring Two-Variable Data -->
+<div class="quiz">
+    <h1>Unit 2: Exploring Two-Variable Data</h1>
+
+    <p>In this unit, we will build on what we've learned by representing two-variable data, comparing distributions, describing relationships between variables, and using models to make predictions.</p>
+
+  <!-- Unit 2: Exploring Two-Variable Data -->
+
+
+  <h3><strong>Explanatory vs. Response Variables</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>Explanatory variable (x):</strong> Predicts or influences the response.</li>
+    <li><strong>Response variable (y):</strong> Measures the outcome of interest.</li>
+  </ul>
+  <div class="example">
+    <strong>Example:</strong> Studying hours (x) vs. exam score (y)<br>
+    → Hours studied is explanatory; exam score is response.
+  </div>
+
+
+
+  <h3><strong>Scatterplots</strong></h3>
+  <p>Used to display the relationship between two quantitative variables.</p>
+    <p>Each point represents one individual</p>
+    <p>Put explanatory variable on x-axis, response on y-axis</p>
+    <p>Describe overall pattern with <strong>FODS</strong>:</p>
+<ul class="bullet-list">
+   <li><strong>F</strong>orm: linear or nonlinear</li>
+      <li><strong>O</strong>utliers: any points that fall outside the trend</li>
+   <li><strong>D</strong>irection: positive or negative</li>
+      <li><strong>S</strong>trength: strong, moderate, weak</li>
+    </ul>
+  </ul>
+<p><strong>Example:</strong><br><img src="https://i.ibb.co/5Xsff1z9/Screen-Shot-2025-07-20-at-3-09-39-AM.png" width="400"><br>This scatterplot shows a strong, negative, linear association between age of drivers and number of accidents. There don't appear to be any outliers in the data.</p>
+
+
+
+  <h3><strong>Correlation (r)</strong></h3>
+  <p>Measures the strength and direction of a linear relationship between two variables.</p>
+  <ul class="bullet-list">
+    <li>\( -1 \leq r \leq 1 \)</li>
+    <li>\( r > 0 \): positive association</li>
+    <li>\( r < 0 \): negative association</li>
+    <li>\( r = 0 \): no linear association</li>
+    <li>\( r \) is unitless and not affected by changes in center or scale</li>
+  </ul>
+  <div class="tip"><strong>💡 Tip:</strong> Correlation does not imply causation!</div>
+
+
+<h3><strong>Least-Squares Regression Line (LSRL)</strong></h3>
+  <p>The line that minimizes the sum of squared residuals.</p>
+  <p><strong>Equation form:</strong> \( \hat{y} = a + bx \)</p>
+  <ul class="bullet-list">
+    <li>\( \hat{y} \): Predicted value</li>
+    <li>\( a \): y-intercept → Predicted \( y \) when \( x = 0 \)</li>
+    <li>\( b \): Slope → Change in \( y \) for a 1-unit increase in \( x \)</li>
+  </ul>
+  <p><strong>Example:</strong> \( \hat{y} = 45 + 5x \)<br>
+  Each additional hour studied predicts 5 more points. When \( x = 0 \), \( \hat{y} = 45 \).</p>
+
+  <h3>Interpreting Computer Output</h3>
+  <p><strong>Example</strong><br><img src="https://i.ibb.co/5WmbR0yk/Screen-Shot-2025-07-20-at-3-37-09-AM.png" width="400">
+  <ul class="bullet-list">
+    <li><strong>Constant:</strong> y-intercept \( a \)</li>
+    <li><strong>x coefficient:</strong> slope \( b \)</li>
+    <li><strong>SE Coef:</strong> standard error of the coefficient</li>
+    <li><strong>t, p:</strong> used for significance testing (more on this in later units)</li>
+  </ul>
+
+  <h3>Calculating the Regression Line by Calculator</h3>
+  <ol>
+    <li>Enter data into Lists (STAT → Edit → L1, L2).</li>
+    <li>STAT → CALC → LinReg(ax+b)</li>
+    <li>Store RegEQ to Y₁: VARS → Y-VARS → Function → Y₁</li>
+    <li>View scatterplot: 2nd → Y= → Turn on plot; ZoomStat</li>
+  </ol>
+
+  <h3><strong>Interpreting Slope and Y-Intercept</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>Slope:</strong> For each additional [unit of x], the predicted [y] increases/decreases by [b].</li>
+    <li><strong>Y-intercept:</strong> When [x = 0], the predicted [y] is [a].</li>
+  </ul>
+  <div class="example">
+    <strong>Example:</strong> \( \hat{y} = 45 + 5x \)<br>
+    Slope: Each additional hour studied predicts 5 more points on the test.<br>
+    Intercept: A student who studies 0 hours is predicted to score 45.
+  </div>
+
+
+
+  <h3><strong>Residuals</strong></h3>
+  <p>Residual = Actual y − Predicted y</p>
+  <p>
+    \[
+    \text{Residual} = y - \hat{y}
+    \]
+  </p>
+  <ul class="bullet-list">
+    <li>Positive residual: prediction was too low</li>
+    <li>Negative residual: prediction was too high</li>
+  </ul>
+
+
+
+  <h3><strong>Residual Plots</strong></h3>
+  <p>A scatterplot of residuals vs. x (or predicted y)</p>
+  <ul class="bullet-list">
+    <li>If the plot shows no pattern (random scatter), the linear model is appropriate.</li>
+    <li>If you see curves, funnels, or structure → linear model is <strong>not</strong> appropriate.</li>
+  </ul>
+
+<h3><strong>Understanding \( \hat{y} \), \( a \), \( b \), \( r^2 \), and \( s \)</strong></h3>
+  <ul class="bullet-list">
+    <li>\( \hat{y} \): The predicted value of y for a given x.</li>
+    <li>\( a \): y-intercept → Starting value when \( x = 0 \)</li>
+    <li>\( b \): Slope → For each 1-unit increase in \( x \), \( y \) changes by \( b \)</li>
+    <li>\( r^2 \): Coefficient of determination → Proportion of variability in \( y \) explained by the LSRL</li>
+    <li>\( s \): Standard deviation of residuals → Average prediction error in units of y</li>
+  </ul>
+
+  <p><strong>Example:</strong> If \( r^2 = 0.82 \), then 82% of variation in test scores is explained by study hours. If \( s = 2.5 \), predictions are typically off by 2.5 points.</p>
+
+
+ <h3><strong>Outliers vs. Leverage vs. Influential Points</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>Outliers:</strong> Points with large residuals (far from regression line vertically)</li>
+    <li><strong>Leverage points:</strong> Points far from mean of \( x \), may not have large residuals</li>
+    <li><strong>Influential points:</strong> Points that, if removed, significantly change the LSRL</li>
+  </ul>
+
+  <h3><strong>Coefficient of Determination (\( r^2 \))</strong></h3>
+  <p>\( r^2 \) tells us the proportion of variability in y explained by the linear relationship with x.</p>
+  <div class="example">
+    <strong>Example:</strong> \( r^2 = 0.85 \) → 85% of the variation in y is explained by the model.
+  </div>
+
+
+
+  <h3><strong>Cautions in Regression</strong></h3>
+  <ul class="bullet-list">
+    <li><strong>Correlation ≠ Causation:</strong> Just because two variables are related does not mean one causes the other.</li>
+    <li><strong>Extrapolation:</strong> Predicting beyond the domain of the data is risky and unreliable.</li>
+    <li><strong>Outliers and influential points:</strong> Always check plots before trusting models.</li>
+  </ul>
+
+
+
+  <h3><strong>Calculator Tips and Hacks</strong></h3>
+  <ul class="bullet-list">
+    <li>Use LinReg(ax+b) to get equation, r, r² (enable diagnostics: 2nd → 0 → "DIAGNOSTIC ON")</li>
+    <li>Store RegEQ directly into Y₁ to graph the line</li>
+    <li>View predicted values: plug x into Y₁ using the table or by VARS → Y₁</li>
+    <li>Use RESID list: 2nd → STAT → RESID to graph or analyze residuals</li>
+  </ul>
+</div>
+
+<script>
+function toggleSidebar() {
+  document.getElementById("sidebar").classList.toggle("open");
+}
+</script>
